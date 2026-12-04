@@ -2831,11 +2831,11 @@ storyImages[40] = [
   },
   {
     "after": 105,
-    "src": "story40/panels/s40p22.webp"
+    "src": "story40/panels/s40p22-v2.webp"
   },
   {
     "after": 107,
-    "src": "story40/panels/s40p23.webp"
+    "src": "story40/panels/s40p23-v2.webp"
   },
   {
     "after": 108,
