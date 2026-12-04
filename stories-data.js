@@ -2729,3 +2729,121 @@ storyImages[39] = [
   }
 ];
 storyCardTextGr[39] = storyText[39].gr.text;
+
+// Story 40 — The Jungle’s First Christmas
+audioFiles[40] = {"en":"story40/story40_en.mp3?v=1","gr":"story40/story40_gr.aac?v=1"};
+storyText[40] = {
+  "en": {
+    "title": "The Jungle’s First Christmas",
+    "textFile": "story40/story40_en.txt?v=1",
+    "text": "The boys discover that their jungle friends have never heard of Christmas. With homemade decorations, letters to Santa and a thousand bananas on the wish list, they get ready for a magical first Christmas."
+  },
+  "gr": {
+    "title": "Τα Πρώτα Χριστούγεννα της Ζούγκλας",
+    "textFile": "story40/story40_gr.txt?v=1",
+    "text": "Τα παιδιά ανακαλύπτουν πως οι φίλοι τους στη ζούγκλα δεν έχουν ακούσει ποτέ για τα Χριστούγεννα. Με χειροποίητα στολίδια, γράμματα στον Άγιο Βασίλη και χίλιες μπανάνες στη λίστα των δώρων, ετοιμάζονται για τα πρώτα τους μαγικά Χριστούγεννα."
+  }
+};
+storyImages[40] = [
+  {
+    "after": 3,
+    "src": "story40/panels/s40p01.webp"
+  },
+  {
+    "after": 5,
+    "src": "story40/panels/s40p02.webp"
+  },
+  {
+    "after": 11,
+    "src": "story40/panels/s40p03.webp"
+  },
+  {
+    "after": 20,
+    "src": "story40/panels/s40p04.webp"
+  },
+  {
+    "after": 24,
+    "src": "story40/panels/s40p05.webp"
+  },
+  {
+    "after": 27,
+    "src": "story40/panels/s40p06.webp"
+  },
+  {
+    "after": 31,
+    "src": "story40/panels/s40p07.webp"
+  },
+  {
+    "after": 32,
+    "src": "story40/panels/s40p08.webp"
+  },
+  {
+    "after": 38,
+    "src": "story40/panels/s40p09.webp"
+  },
+  {
+    "after": 49,
+    "src": "story40/panels/s40p10.webp"
+  },
+  {
+    "after": 49,
+    "src": "story40/panels/s40p11.webp"
+  },
+  {
+    "after": 49,
+    "src": "story40/panels/s40p12.webp"
+  },
+  {
+    "after": 54,
+    "src": "story40/panels/s40p13.webp"
+  },
+  {
+    "after": 60,
+    "src": "story40/panels/s40p14.webp"
+  },
+  {
+    "after": 63,
+    "src": "story40/panels/s40p15.webp"
+  },
+  {
+    "after": 65,
+    "src": "story40/panels/s40p16.webp"
+  },
+  {
+    "after": 71,
+    "src": "story40/panels/s40p17.webp"
+  },
+  {
+    "after": 82,
+    "src": "story40/panels/s40p18.webp"
+  },
+  {
+    "after": 94,
+    "src": "story40/panels/s40p19.webp"
+  },
+  {
+    "after": 99,
+    "src": "story40/panels/s40p20.webp"
+  },
+  {
+    "after": 100,
+    "src": "story40/panels/s40p21.webp"
+  },
+  {
+    "after": 105,
+    "src": "story40/panels/s40p22.webp"
+  },
+  {
+    "after": 107,
+    "src": "story40/panels/s40p23.webp"
+  },
+  {
+    "after": 108,
+    "src": "story40/panels/s40p24.webp"
+  },
+  {
+    "after": 109,
+    "src": "story40/panels/s40p25.webp"
+  }
+];
+storyCardTextGr[40] = storyText[40].gr.text;
