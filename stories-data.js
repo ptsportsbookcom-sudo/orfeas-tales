@@ -2619,3 +2619,113 @@ storyImages[38] = [
   }
 ];
 storyCardTextGr[38] = storyText[38].gr.text;
+
+// Story 39 — The Birthday Riddles
+audioFiles[39] = {"en":"story39/story39_en.mp3?v=1","gr":"story39/story39_gr.aac?v=1"};
+storyText[39] = {
+  "en": {
+    "title": "The Birthday Riddles",
+    "textFile": "story39/story39_en.txt?v=1",
+    "text": "Theotokis thinks everyone has forgotten his birthday. A mysterious box sends him on a trail of riddles, daring challenges and hidden doors, while his friends prepare the biggest surprise of all."
+  },
+  "gr": {
+    "title": "Οι Γρίφοι των Γενεθλίων",
+    "textFile": "story39/story39_gr.txt?v=1",
+    "text": "Ο Θεοτόκης νομίζει πως όλοι ξέχασαν τα γενέθλιά του. Ένα μυστηριώδες κουτί τον οδηγεί σε γρίφους, δύσκολες δοκιμασίες και κρυφές πόρτες, ενώ οι φίλοι του ετοιμάζουν τη μεγαλύτερη έκπληξη."
+  }
+};
+storyImages[39] = [
+  {
+    "after": 2,
+    "src": "story39/panels/s39p01.webp"
+  },
+  {
+    "after": 12,
+    "src": "story39/panels/s39p02.webp"
+  },
+  {
+    "after": 18,
+    "src": "story39/panels/s39p03.webp"
+  },
+  {
+    "after": 21,
+    "src": "story39/panels/s39p04.webp"
+  },
+  {
+    "after": 22,
+    "src": "story39/panels/s39p05.webp"
+  },
+  {
+    "after": 25,
+    "src": "story39/panels/s39p06.webp"
+  },
+  {
+    "after": 30,
+    "src": "story39/panels/s39p07.webp"
+  },
+  {
+    "after": 36,
+    "src": "story39/panels/s39p08.webp"
+  },
+  {
+    "after": 38,
+    "src": "story39/panels/s39p09.webp"
+  },
+  {
+    "after": 41,
+    "src": "story39/panels/s39p10.webp"
+  },
+  {
+    "after": 44,
+    "src": "story39/panels/s39p11.webp"
+  },
+  {
+    "after": 46,
+    "src": "story39/panels/s39p12.webp"
+  },
+  {
+    "after": 47,
+    "src": "story39/panels/s39p13.webp"
+  },
+  {
+    "after": 50,
+    "src": "story39/panels/s39p14.webp"
+  },
+  {
+    "after": 55,
+    "src": "story39/panels/s39p15.webp"
+  },
+  {
+    "after": 57,
+    "src": "story39/panels/s39p16.webp"
+  },
+  {
+    "after": 60,
+    "src": "story39/panels/s39p17.webp"
+  },
+  {
+    "after": 64,
+    "src": "story39/panels/s39p18.webp"
+  },
+  {
+    "after": 69,
+    "src": "story39/panels/s39p19.webp"
+  },
+  {
+    "after": 72,
+    "src": "story39/panels/s39p20.webp"
+  },
+  {
+    "after": 81,
+    "src": "story39/panels/s39p21.webp"
+  },
+  {
+    "after": 83,
+    "src": "story39/panels/s39p22.webp"
+  },
+  {
+    "after": 85,
+    "src": "story39/panels/s39p23.webp"
+  }
+];
+storyCardTextGr[39] = storyText[39].gr.text;
