@@ -2847,3 +2847,117 @@ storyImages[40] = [
   }
 ];
 storyCardTextGr[40] = storyText[40].gr.text;
+
+// Story 41 — Everything’s Under Control!
+audioFiles[41] = {"en":"story41/story41_en.mp3?v=1","gr":"story41/story41_gr.aac?v=1"};
+storyText[41] = {
+  "en": {
+    "title": "Everything’s Under Control!",
+    "textFile": "story41/story41_en.txt?v=1",
+    "text": "Aristotelis promises a fun boat trip with everything under control. But when a gigantic whale carries their speedboat out of the water, Theotokis, Rillas and Rilaki must find a way back to shore."
+  },
+  "gr": {
+    "title": "Όλα υπό Έλεγχο!",
+    "textFile": "story41/story41_gr.txt?v=1",
+    "text": "Ο Αριστοτέλης υπόσχεται μια διασκεδαστική βαρκάδα με όλα υπό έλεγχο. Όταν όμως μια τεράστια φάλαινα σηκώνει το ταχύπλοό τους από το νερό, ο Θεοτόκης, ο Ρίλλας και ο Ριλάκης πρέπει να βρουν τρόπο να επιστρέψουν στη στεριά."
+  }
+};
+storyImages[41] = [
+  {
+    "after": 3,
+    "src": "story41/panels/s41p01.webp"
+  },
+  {
+    "after": 12,
+    "src": "story41/panels/s41p02.webp"
+  },
+  {
+    "after": 28,
+    "src": "story41/panels/s41p03.webp"
+  },
+  {
+    "after": 31,
+    "src": "story41/panels/s41p04.webp"
+  },
+  {
+    "after": 33,
+    "src": "story41/panels/s41p05.webp"
+  },
+  {
+    "after": 35,
+    "src": "story41/panels/s41p06.webp"
+  },
+  {
+    "after": 36,
+    "src": "story41/panels/s41p07.webp"
+  },
+  {
+    "after": 38,
+    "src": "story41/panels/s41p08.webp"
+  },
+  {
+    "after": 39,
+    "src": "story41/panels/s41p09.webp"
+  },
+  {
+    "after": 42,
+    "src": "story41/panels/s41p10.webp"
+  },
+  {
+    "after": 48,
+    "src": "story41/panels/s41p11.webp"
+  },
+  {
+    "after": 52,
+    "src": "story41/panels/s41p12.webp"
+  },
+  {
+    "after": 55,
+    "src": "story41/panels/s41p13.webp"
+  },
+  {
+    "after": 60,
+    "src": "story41/panels/s41p14.webp"
+  },
+  {
+    "after": 64,
+    "src": "story41/panels/s41p15.webp"
+  },
+  {
+    "after": 77,
+    "src": "story41/panels/s41p16.webp"
+  },
+  {
+    "after": 80,
+    "src": "story41/panels/s41p17.webp"
+  },
+  {
+    "after": 92,
+    "src": "story41/panels/s41p18.webp"
+  },
+  {
+    "after": 98,
+    "src": "story41/panels/s41p19.webp"
+  },
+  {
+    "after": 102,
+    "src": "story41/panels/s41p20.webp"
+  },
+  {
+    "after": 103,
+    "src": "story41/panels/s41p21.webp"
+  },
+  {
+    "after": 108,
+    "src": "story41/panels/s41p22.webp"
+  },
+  {
+    "after": 109,
+    "src": "story41/panels/s41p23.webp"
+  },
+  {
+    "after": 113,
+    "src": "story41/panels/s41p24.webp"
+  }
+];
+storyCardTextGr[41] = storyText[41].gr.text;
