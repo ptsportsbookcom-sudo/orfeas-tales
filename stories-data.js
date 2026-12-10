@@ -2961,3 +2961,117 @@ storyImages[41] = [
   }
 ];
 storyCardTextGr[41] = storyText[41].gr.text;
+
+// Story 42 — Banana Maths!
+audioFiles[42] = {"en":"story42/story42_en.mp3?v=1","gr":"story42/story42_gr.aac?v=1"};
+storyText[42] = {
+  "en": {
+    "title": "Banana Maths!",
+    "textFile": "story42/story42_en.txt?v=1",
+    "text": "Aristotelis is worried about his maths test. Theotokis and their jungle friends turn bananas into a funny lesson, while Rillas tries to protect every last one!"
+  },
+  "gr": {
+    "title": "Μαθηματικά με Μπανάνες!",
+    "textFile": "story42/story42_gr.txt?v=1",
+    "text": "Ο Αριστοτέλης αγχώνεται για το διαγώνισμα στα μαθηματικά. Ο Θεοτόκης και οι φίλοι τους στη ζούγκλα μετατρέπουν τις μπανάνες σε ένα αστείο μάθημα, ενώ ο Ρίλλας προσπαθεί να τις προστατέψει όλες!"
+  }
+};
+storyImages[42] = [
+  {
+    "after": 2,
+    "src": "story42/panels/s42p01.webp"
+  },
+  {
+    "after": 8,
+    "src": "story42/panels/s42p02.webp"
+  },
+  {
+    "after": 19,
+    "src": "story42/panels/s42p03.webp"
+  },
+  {
+    "after": 23,
+    "src": "story42/panels/s42p04.webp"
+  },
+  {
+    "after": 33,
+    "src": "story42/panels/s42p05.webp"
+  },
+  {
+    "after": 37,
+    "src": "story42/panels/s42p06.webp"
+  },
+  {
+    "after": 39,
+    "src": "story42/panels/s42p07.webp"
+  },
+  {
+    "after": 45,
+    "src": "story42/panels/s42p08.webp"
+  },
+  {
+    "after": 47,
+    "src": "story42/panels/s42p09.webp"
+  },
+  {
+    "after": 49,
+    "src": "story42/panels/s42p10.webp"
+  },
+  {
+    "after": 52,
+    "src": "story42/panels/s42p11.webp"
+  },
+  {
+    "after": 53,
+    "src": "story42/panels/s42p12.webp"
+  },
+  {
+    "after": 69,
+    "src": "story42/panels/s42p13.webp"
+  },
+  {
+    "after": 75,
+    "src": "story42/panels/s42p14.webp"
+  },
+  {
+    "after": 82,
+    "src": "story42/panels/s42p15.webp"
+  },
+  {
+    "after": 104,
+    "src": "story42/panels/s42p16.webp"
+  },
+  {
+    "after": 105,
+    "src": "story42/panels/s42p17.webp"
+  },
+  {
+    "after": 106,
+    "src": "story42/panels/s42p18.webp"
+  },
+  {
+    "after": 111,
+    "src": "story42/panels/s42p19.webp"
+  },
+  {
+    "after": 120,
+    "src": "story42/panels/s42p20.webp"
+  },
+  {
+    "after": 123,
+    "src": "story42/panels/s42p21.webp"
+  },
+  {
+    "after": 125,
+    "src": "story42/panels/s42p22.webp"
+  },
+  {
+    "after": 127,
+    "src": "story42/panels/s42p23.webp"
+  },
+  {
+    "after": 127,
+    "src": "story42/panels/s42p24.webp"
+  }
+];
+storyCardTextGr[42] = storyText[42].gr.text;
