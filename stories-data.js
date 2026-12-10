@@ -2978,59 +2978,59 @@ storyText[42] = {
 };
 storyImages[42] = [
   {
-    "after": 3,
+    "after": 2,
     "src": "story42/panels/s42p01.webp"
   },
   {
-    "after": 9,
+    "after": 8,
     "src": "story42/panels/s42p02.webp"
   },
   {
-    "after": 20,
+    "after": 19,
     "src": "story42/panels/s42p03.webp"
   },
   {
-    "after": 24,
+    "after": 23,
     "src": "story42/panels/s42p04.webp"
   },
   {
-    "after": 34,
+    "after": 33,
     "src": "story42/panels/s42p05.webp"
   },
   {
-    "after": 38,
+    "after": 37,
     "src": "story42/panels/s42p06.webp"
   },
   {
-    "after": 40,
+    "after": 39,
     "src": "story42/panels/s42p07.webp"
   },
   {
-    "after": 46,
+    "after": 45,
     "src": "story42/panels/s42p08.webp"
   },
   {
-    "after": 48,
+    "after": 47,
     "src": "story42/panels/s42p09.webp"
   },
   {
-    "after": 50,
+    "after": 49,
     "src": "story42/panels/s42p10.webp"
   },
   {
-    "after": 53,
+    "after": 52,
     "src": "story42/panels/s42p11.webp"
   },
   {
-    "after": 54,
+    "after": 53,
     "src": "story42/panels/s42p12.webp"
   },
   {
-    "after": 70,
+    "after": 69,
     "src": "story42/panels/s42p13.webp"
   },
   {
-    "after": 76,
+    "after": 75,
     "src": "story42/panels/s42p14.webp"
   },
   {
@@ -3038,15 +3038,15 @@ storyImages[42] = [
     "src": "story42/panels/s42p15.webp"
   },
   {
-    "after": 102,
+    "after": 104,
     "src": "story42/panels/s42p16.webp"
   },
   {
-    "after": 103,
+    "after": 105,
     "src": "story42/panels/s42p17.webp"
   },
   {
-    "after": 104,
+    "after": 106,
     "src": "story42/panels/s42p18.webp"
   },
   {
@@ -3058,7 +3058,7 @@ storyImages[42] = [
     "src": "story42/panels/s42p20.webp"
   },
   {
-    "after": 122,
+    "after": 123,
     "src": "story42/panels/s42p21.webp"
   },
   {
