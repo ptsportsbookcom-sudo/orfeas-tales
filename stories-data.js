@@ -3075,3 +3075,117 @@ storyImages[42] = [
   }
 ];
 storyCardTextGr[42] = storyText[42].gr.text;
+
+// Story 43 — The Time Machine!
+audioFiles[43] = {"en":"story43/story43_en.mp3?v=1","gr":"story43/story43_gr.aac?v=1"};
+storyText[43] = {
+  "en": {
+    "title": "The Time Machine!",
+    "textFile": "story43/story43_en.txt?v=1",
+    "text": "Theotokis builds a time machine, and Aristotelis cannot wait to meet the dinosaurs. But their prehistoric adventure soon becomes a race to get home—with help from a very strong new friend!"
+  },
+  "gr": {
+    "title": "Η Μηχανή του Χρόνου!",
+    "textFile": "story43/story43_gr.txt?v=1",
+    "text": "Ο Θεοτόκης φτιάχνει μια μηχανή του χρόνου και ο Αριστοτέλης ανυπομονεί να δει τους δεινόσαυρους. Όμως η προϊστορική τους περιπέτεια γίνεται αγώνας για να γυρίσουν σπίτι, με τη βοήθεια ενός πολύ δυνατού νέου φίλου!"
+  }
+};
+storyImages[43] = [
+  {
+    "after": 4,
+    "src": "story43/panels/s43p01.webp"
+  },
+  {
+    "after": 11,
+    "src": "story43/panels/s43p02.webp"
+  },
+  {
+    "after": 15,
+    "src": "story43/panels/s43p03.webp"
+  },
+  {
+    "after": 43,
+    "src": "story43/panels/s43p04.webp"
+  },
+  {
+    "after": 44,
+    "src": "story43/panels/s43p05.webp"
+  },
+  {
+    "after": 51,
+    "src": "story43/panels/s43p06.webp"
+  },
+  {
+    "after": 56,
+    "src": "story43/panels/s43p07.webp"
+  },
+  {
+    "after": 59,
+    "src": "story43/panels/s43p08.webp"
+  },
+  {
+    "after": 65,
+    "src": "story43/panels/s43p09.webp"
+  },
+  {
+    "after": 70,
+    "src": "story43/panels/s43p10.webp"
+  },
+  {
+    "after": 73,
+    "src": "story43/panels/s43p11.webp"
+  },
+  {
+    "after": 75,
+    "src": "story43/panels/s43p12.webp"
+  },
+  {
+    "after": 78,
+    "src": "story43/panels/s43p13.webp"
+  },
+  {
+    "after": 84,
+    "src": "story43/panels/s43p14.webp"
+  },
+  {
+    "after": 85,
+    "src": "story43/panels/s43p15.webp"
+  },
+  {
+    "after": 89,
+    "src": "story43/panels/s43p16.webp"
+  },
+  {
+    "after": 93,
+    "src": "story43/panels/s43p17.webp"
+  },
+  {
+    "after": 99,
+    "src": "story43/panels/s43p18.webp"
+  },
+  {
+    "after": 112,
+    "src": "story43/panels/s43p19.webp"
+  },
+  {
+    "after": 115,
+    "src": "story43/panels/s43p20.webp"
+  },
+  {
+    "after": 130,
+    "src": "story43/panels/s43p21.webp"
+  },
+  {
+    "after": 146,
+    "src": "story43/panels/s43p22.webp"
+  },
+  {
+    "after": 148,
+    "src": "story43/panels/s43p23.webp"
+  },
+  {
+    "after": 156,
+    "src": "story43/panels/s43p24.webp"
+  }
+];
+storyCardTextGr[43] = storyText[43].gr.text;
