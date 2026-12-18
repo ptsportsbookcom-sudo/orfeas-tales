@@ -3,42 +3,42 @@
 
 // ── CHARACTER DATA ──────────────────────────────────────────
 const characters = [
-  { id:1,  name:"Aristotelis", role:"Human Adventurer",    file:"characters/6_Aristotelis.webp",  unlocked:true,
+  { id:1,  name:"Aristotelis", role:"Human Adventurer",    file:"characters/portraits-20261218/aristotelis.webp",  unlocked:true,
     desc:"A brave and curious human boy who loves exploring. He is Theotokis's best friend and the heart of the group — always the first to leap into adventure." },
-  { id:2,  name:"Theotokis",   role:"Child Prodigy",       file:"characters/7_Thetokis.webp",     unlocked:true,
+  { id:2,  name:"Theotokis",   role:"Child Prodigy",       file:"characters/portraits-20261218/theotokis.webp",     unlocked:true,
     desc:"The smartest kid around — Theotokis thinks faster, solves problems quicker, and always knows what to do. He is Aristotelis's best friend and the brains behind every adventure." },
-  { id:3,  name:"Rilas",       role:"Gorilla — The Escape Artist",file:"characters/rillas.webp",   unlocked:true,
+  { id:3,  name:"Rilas",       role:"Gorilla — The Escape Artist",file:"characters/portraits-20261218/rillas.webp",   unlocked:true,
     desc:"Rillas is the friendliest gorilla you'll ever meet. Trapped in a zoo for years, he secretly taught himself to speak by listening to humans — and the first thing he did with that skill was make two best friends. He loves bananas, tall trees, and a very clever plan." },
-  { id:4,  name:"Rilena",      role:"Gorilla — Kind & Graceful", file:"characters/rilena_ref.webp",      unlocked:true,
+  { id:4,  name:"Rilena",      role:"Gorilla — Kind & Graceful", file:"characters/portraits-20261218/rilena.webp",      unlocked:true,
     desc:"A kind and graceful female gorilla, freed from the Poachers' cage in Story 5. She has a warm smile that made Rillas's ears go red." },
-  { id:5,  name:"Rilaki",      role:"Gorilla Son",         file:"characters/rilaki_ref.webp?v=4",       unlocked:true,
+  { id:5,  name:"Rilaki",      role:"Gorilla Son",         file:"characters/portraits-20261218/rilaki.webp",       unlocked:true,
     desc:"Rillas and Rilena's son — born in Story 10. Grows up with his dad's confident grin and love of tactical gear, and a wild spiky hairdo all his own." },
-  { id:6,  name:"Maimudakis",  role:"Monkey — The Father", file:"characters/maimudakis_ref.webp",  unlocked:true,
+  { id:6,  name:"Maimudakis",  role:"Monkey — The Father", file:"characters/portraits-20261218/maimoudakis.webp",  unlocked:true,
     desc:"A wise and steady spider monkey — a father figure through and through. Freed from the Poachers' cage in Story 5, he was quick to say yes when Rillas asked to be friends." },
-  { id:7,  name:"Maimudakena", role:"Monkey — The Mother", file:"characters/maimudakena_ref.webp",  unlocked:true,
+  { id:7,  name:"Maimudakena", role:"Monkey — The Mother", file:"characters/portraits-20261218/maimoudakena.webp",  unlocked:true,
     desc:"A playful, confident monkey who wandered into Rillas and Rilena's wedding party, drawn in by the music. Maimudakis fell for her on the spot — she's now their newest friend." },
-  { id:8,  name:"Dakis",       role:"First Son — Older",   file:"characters/dakis_ref.webp",        unlocked:true,
+  { id:8,  name:"Dakis",       role:"First Son — Older",   file:"characters/portraits-20261218/dakis.webp",        unlocked:true,
     desc:"Maimudakis and Maimudakena's older son — introduced in Story 11. A cheeky spiky-haired monkey with a soft spot for a good banana fight, once he decides you're a friend." },
-  { id:9,  name:"Akis",        role:"Second Son — Younger",file:"characters/akis_ref.webp",         unlocked:true,
+  { id:9,  name:"Akis",        role:"Second Son — Younger",file:"characters/portraits-20261218/akis.webp",         unlocked:true,
     desc:"Maimudakis and Maimudakena's younger son — introduced in Story 11. Just as mischievous as his big brother, with a grin that gives away every prank before it happens." },
-  { id:10, name:"Arxigeas",    role:"Alien — The Leader",  file:"characters/arxigeas_ref.webp",    unlocked:true,
+  { id:10, name:"Arxigeas",    role:"Alien — The Leader",  file:"characters/portraits-20261218/arxigeas.webp",    unlocked:true,
     desc:"The sly, grinning leader of an alien species from the planet Aphrodite — met on the moon in Story 17. He loves diamonds (his species eats them!), owns three spaceships, and quickly became the animals' newest, most unexpected friend." },
-  { id:11, name:"Arxigeena",   role:"Alien — Planetary Guard", file:"characters/Arxigeena.webp", unlocked:true,
+  { id:11, name:"Arxigeena",   role:"Alien — Planetary Guard", file:"characters/portraits-20261218/arxigeena.webp", unlocked:true,
     desc:"A fearless planetary guard from Planet 650. Arxigeena first met the friends when their spaceship landed on her rainy world by mistake. After they helped with her chores, she safely flew everyone to Aphrodite — where she immediately caught Arxigeas's eye." },
-  { id:12, name:"Geas",        role:"Twin Son — Older",    file:"characters/Geas.png?v=20261124",          unlocked:true, desc:"Arxigeas and Arxigeena’s firstborn twin son, born on Planet 650 in Story 36. His arrival makes his nervous dad happier than ever." },
-  { id:13, name:"Eas",         role:"Twin Son — Younger",  file:"characters/Eas.png?v=20261124",           unlocked:true, desc:"Arxigeas and Arxigeena’s younger twin son, born just minutes after Geas in Story 36. His delighted dad almost gives him his own name!" },
-  { id:14, name:"Geena",       role:"The Daughter",        file:"characters/5_Geena.webp",         unlocked:false, desc:"" },
-  { id:15, name:"Kakeas",      role:"The Villain",         file:"characters/kakeas_ref.webp",       unlocked:true, villain:true,
+  { id:12, name:"Geas",        role:"Twin Son — Older",    file:"characters/portraits-20261218/geas.webp",          unlocked:true, desc:"Arxigeas and Arxigeena’s firstborn twin son, born on Planet 650 in Story 36. His arrival makes his nervous dad happier than ever." },
+  { id:13, name:"Eas",         role:"Twin Son — Younger",  file:"characters/portraits-20261218/eas.webp",           unlocked:true, desc:"Arxigeas and Arxigeena’s younger twin son, born just minutes after Geas in Story 36. His delighted dad almost gives him his own name!" },
+  { id:14, name:"Geena",       role:"The Daughter",        file:"characters/portraits-20261218/geena.webp",         unlocked:false, desc:"" },
+  { id:15, name:"Kakeas",      role:"The Villain",         file:"characters/portraits-20261218/kakeas.webp",       unlocked:true, villain:true,
     desc:"A boastful space villain who steals planets and adores his enormous, sparkling sword. When he captures Planet 650, Arxigeas challenges him under the Law of the Duel — and Kakeas learns that a beautiful weapon is no substitute for practice." },
-  { id:16, name:"Gorillatsos", role:"Gorilla — Rillas's Cousin", file:"characters/gorillatsas_ref.webp", unlocked:true,
+  { id:16, name:"Gorillatsos", role:"Gorilla — Rillas's Cousin", file:"characters/portraits-20261218/rilatsos.webp", unlocked:true,
     desc:"Rillas's young cousin — full of energy and mischief. Captured by Poachers before Story 5 begins, he was rescued by Rillas and the boys and couldn't be happier to be free." },
-  { id:17, name:"The Dragon", role:"Treasure Guardian", file:"characters/dragon_ref.webp", unlocked:true,
+  { id:17, name:"The Dragon", role:"Treasure Guardian", file:"characters/portraits-20261218/the-dragon.webp", unlocked:true,
     desc:"A mighty fire-breathing dragon who guards a magical treasure meadow behind a riddle-locked door. His fearsome roar hides a lonely heart, and Rilaki's kindness helps him discover that friendship is worth more than all the gold he protects." },
-  { id:18, name:"Ntakis", role:"The Lost Little Elephant", file:"characters/ntakis_ref.webp", unlocked:true,
+  { id:18, name:"Ntakis", role:"The Lost Little Elephant", file:"characters/portraits-20261218/ntakis.webp", unlocked:true,
     desc:"A brave little elephant with enormous ears and an even bigger heart. After getting separated from his herd and falling into a deep jungle hole, he learns that help can arrive from the most unexpected friends." },
-  { id:19, name:"Elephanteas", role:"Leader of the Elephant Herd", file:"characters/elephanteas_ref.webp", unlocked:true,
+  { id:19, name:"Elephanteas", role:"Leader of the Elephant Herd", file:"characters/portraits-20261218/elephanteas.webp", unlocked:true,
     desc:"The wise and steady leader of the jungle's elephant herd. When Ntakis is in danger, Elephanteas brings the whole herd together and puts their tremendous strength to work." },
-  { id:20, name:"Ntina", role:"Ntakis's Mother", file:"characters/ntina_ref.webp", unlocked:true,
+  { id:20, name:"Ntina", role:"Ntakis's Mother", file:"characters/portraits-20261218/ntina.webp", unlocked:true,
     desc:"Ntakis's gentle and protective mother. She never gives up searching for her lost son and is overjoyed when the friends bring him safely back to the herd." },
 ];
 
@@ -1559,7 +1559,7 @@ storyImages[30] = [
 storyCardTextGr[30] = storyText[30].gr.text;
 
 // Story 31 — The Great Banana Contest
-characters.push(...[{"id": 21, "name": "King Kong", "role": "Gorilla — The Strongest Rival", "file": "characters/king_kong_ref.webp", "unlocked": true, "desc": "A huge black gorilla who first crossed paths with the boys in Story 4. Proud of his strength and very fond of bananas, he challenges Rillas to a contest and learns that sharing makes everyone a winner."}, {"id": 22, "name": "Old Evripidis", "role": "Gorilla — The Wise Judge", "file": "characters/evripidis_ref.webp", "unlocked": true, "desc": "A wise elderly gorilla with a white beard and a wooden walking stick. He judges the Great Banana Contest and helps Rillas and King Kong learn to share."}]);
+characters.push(...[{"id": 21, "name": "King Kong", "role": "Gorilla — The Strongest Rival", "file": "characters/portraits-20261218/king-kong.webp", "unlocked": true, "desc": "A huge black gorilla who first crossed paths with the boys in Story 4. Proud of his strength and very fond of bananas, he challenges Rillas to a contest and learns that sharing makes everyone a winner."}, {"id": 22, "name": "Old Evripidis", "role": "Gorilla — The Wise Judge", "file": "characters/portraits-20261218/old-euripidis.webp", "unlocked": true, "desc": "A wise elderly gorilla with a white beard and a wooden walking stick. He judges the Great Banana Contest and helps Rillas and King Kong learn to share."}]);
 Object.assign(characterTextGr, {"21": {"name": "Βασιλιάς Κονγκ", "role": "Γορίλλας — Ο Δυνατός Αντίπαλος", "desc": "Ένας τεράστιος μαύρος γορίλλας που συνάντησε πρώτη φορά τα παιδιά στην Ιστορία 4. Περήφανος για τη δύναμή του και λάτρης της μπανάνας, προκαλεί τον Ρίλλα σε διαγωνισμό και μαθαίνει την αξία του μοιράσματος."}, "22": {"name": "Γέροντας Ευριπίδης", "role": "Γορίλλας — Ο Σοφός Κριτής", "desc": "Ένας σοφός ηλικιωμένος γορίλλας με άσπρη γενειάδα και ξύλινο μπαστούνι. Κρίνει τον μεγάλο διαγωνισμό και βοηθά τον Ρίλλα και τον Βασιλιά Κονγκ να μάθουν να μοιράζονται."}});
 audioFiles[31] = {"en": "story31/story31_en.mp3?v=1", "gr": "story31/story31_gr.aac?v=1"};
 storyText[31] = {
