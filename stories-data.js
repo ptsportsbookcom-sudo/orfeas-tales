@@ -3365,7 +3365,7 @@ storyImages[45] = [
   },
   {
     "after": 54,
-    "src": "story45/panels/s45p13.webp"
+    "src": "story45/panels/s45p13.webp?v=2"
   },
   {
     "after": 56,
@@ -3385,7 +3385,7 @@ storyImages[45] = [
   },
   {
     "after": 68,
-    "src": "story45/panels/s45p18.webp"
+    "src": "story45/panels/s45p18.webp?v=2"
   },
   {
     "after": 71,
@@ -3393,7 +3393,7 @@ storyImages[45] = [
   },
   {
     "after": 73,
-    "src": "story45/panels/s45p20.webp"
+    "src": "story45/panels/s45p20.webp?v=2"
   },
   {
     "after": 74,
@@ -3405,7 +3405,7 @@ storyImages[45] = [
   },
   {
     "after": 87,
-    "src": "story45/panels/s45p23.webp"
+    "src": "story45/panels/s45p23.webp?v=2"
   },
   {
     "after": 89,
