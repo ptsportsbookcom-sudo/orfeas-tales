@@ -107,6 +107,7 @@ function characterCopy(c) {
 
 function openModal(c) {
   const copy = characterCopy(c);
+  document.querySelector('.modal-portrait').dataset.characterId = String(c.id);
   document.getElementById('modal-img').src = c.file;
   document.getElementById('modal-name').textContent = c.name;
   document.getElementById('modal-role').textContent = copy.role;
@@ -139,6 +140,7 @@ function buildCharacters() {
   characters.forEach(c => {
     const copy = characterCopy(c);
     const card = document.createElement('div');
+    card.dataset.characterId = String(c.id);
     card.className = 'char-card' + (c.unlocked ? ' unlocked' : ' locked') + (c.villain ? ' villain' : '');
     if (c.unlocked) card.addEventListener('click', () => openModal(c));
     card.innerHTML = `
