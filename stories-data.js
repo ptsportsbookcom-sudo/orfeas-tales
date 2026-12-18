@@ -3299,3 +3299,117 @@ storyImages[44] = [
   }
 ];
 storyCardTextGr[44] = storyText[44].gr.text;
+
+// Story 45 — Kakeas Comes to Earth!
+audioFiles[45] = {"en":"story45/story45_en.mp3?v=1","gr":"story45/story45_gr.aac?v=1"};
+storyText[45] = {
+  "en": {
+    "title": "Kakeas Comes to Earth!",
+    "textFile": "story45/story45_en.txt?v=1",
+    "text": "Kakeas is coming to conquer Earth! With Arxigeas’s warning, Aristotelis’s idea and Theotokis’s inventions, the friends race to build a secret defence before the villain arrives."
+  },
+  "gr": {
+    "title": "Ο Κακέας Έρχεται στη Γη!",
+    "textFile": "story45/story45_gr.txt?v=1",
+    "text": "Ο Κακέας έρχεται να κατακτήσει τη Γη! Με την προειδοποίηση του Αρχηγέα, την ιδέα του Αριστοτέλη και τις εφευρέσεις του Θεοτόκη, οι φίλοι προσπαθούν να φτιάξουν μια μυστική άμυνα πριν φτάσει ο κακός."
+  }
+};
+storyImages[45] = [
+  {
+    "after": 1,
+    "src": "story45/panels/s45p01.webp"
+  },
+  {
+    "after": 6,
+    "src": "story45/panels/s45p02.webp"
+  },
+  {
+    "after": 13,
+    "src": "story45/panels/s45p03.webp"
+  },
+  {
+    "after": 19,
+    "src": "story45/panels/s45p04.webp"
+  },
+  {
+    "after": 30,
+    "src": "story45/panels/s45p05.webp"
+  },
+  {
+    "after": 31,
+    "src": "story45/panels/s45p06.webp"
+  },
+  {
+    "after": 36,
+    "src": "story45/panels/s45p07.webp"
+  },
+  {
+    "after": 39,
+    "src": "story45/panels/s45p08.webp"
+  },
+  {
+    "after": 44,
+    "src": "story45/panels/s45p09.webp"
+  },
+  {
+    "after": 44,
+    "src": "story45/panels/s45p10.webp"
+  },
+  {
+    "after": 45,
+    "src": "story45/panels/s45p11.webp"
+  },
+  {
+    "after": 48,
+    "src": "story45/panels/s45p12.webp"
+  },
+  {
+    "after": 54,
+    "src": "story45/panels/s45p13.webp"
+  },
+  {
+    "after": 56,
+    "src": "story45/panels/s45p14.webp"
+  },
+  {
+    "after": 58,
+    "src": "story45/panels/s45p15.webp"
+  },
+  {
+    "after": 59,
+    "src": "story45/panels/s45p16.webp"
+  },
+  {
+    "after": 67,
+    "src": "story45/panels/s45p17.webp"
+  },
+  {
+    "after": 68,
+    "src": "story45/panels/s45p18.webp"
+  },
+  {
+    "after": 71,
+    "src": "story45/panels/s45p19.webp"
+  },
+  {
+    "after": 73,
+    "src": "story45/panels/s45p20.webp"
+  },
+  {
+    "after": 74,
+    "src": "story45/panels/s45p21.webp"
+  },
+  {
+    "after": 86,
+    "src": "story45/panels/s45p22.webp"
+  },
+  {
+    "after": 87,
+    "src": "story45/panels/s45p23.webp"
+  },
+  {
+    "after": 89,
+    "src": "story45/panels/s45p24.webp"
+  }
+];
+storyCardTextGr[45] = storyText[45].gr.text;
