@@ -7,7 +7,7 @@ const characters = [
     desc:"A brave and curious human boy who loves exploring. He is Theotokis's best friend and the heart of the group — always the first to leap into adventure." },
   { id:2,  name:"Theotokis",   role:"Child Prodigy",       file:"characters/portraits-20261218/theotokis.webp",     unlocked:true,
     desc:"The smartest kid around — Theotokis thinks faster, solves problems quicker, and always knows what to do. He is Aristotelis's best friend and the brains behind every adventure." },
-  { id:3,  name:"Rilas",       role:"Gorilla — The Escape Artist",file:"characters/portraits-20261218/rillas.webp",   unlocked:true,
+  { id:3,  name:"Rillas",       role:"Gorilla — The Escape Artist",file:"characters/portraits-20261218/rillas.webp",   unlocked:true,
     desc:"Rillas is the friendliest gorilla you'll ever meet. Trapped in a zoo for years, he secretly taught himself to speak by listening to humans — and the first thing he did with that skill was make two best friends. He loves bananas, tall trees, and a very clever plan." },
   { id:4,  name:"Rilena",      role:"Gorilla — Kind & Graceful", file:"characters/portraits-20261218/rilena.webp",      unlocked:true,
     desc:"A kind and graceful female gorilla, freed from the Poachers' cage in Story 5. She has a warm smile that made Rillas's ears go red." },
