@@ -345,6 +345,7 @@ function renderDynamicComicPages(storyId, pagePrefix, gridClass) {
       const panelNumber = ((page - 1) * pageSize) + index + 1;
       const panel = document.createElement('div');
       panel.className = 'comic-panel';
+      if (storyId === 45 || storyId === 46) panel.classList.add('nano-panel-frame');
 
       const img = document.createElement('img');
       img.src = image.src;
@@ -804,7 +805,10 @@ async function _renderStoryReader(storyId, lang) {
     html += '<p>' + p.replace(/\n/g, '<br>') + '</p>';
     if (imgAt[i] !== undefined) {
       imgAt[i].forEach(function (src) {
+        const framed = storyId === 45 || storyId === 46;
+        if (framed) html += '<div class="story-illustration-frame nano-panel-frame">';
         html += '<img class="story-illustration" src="' + src + '" alt="" loading="lazy" decoding="async">';
+        if (framed) html += '</div>';
       });
     }
   });
