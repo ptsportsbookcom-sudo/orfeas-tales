@@ -323,6 +323,10 @@ function hideComicNavs() {
   });
 }
 
+function panelFrameZoom(image) {
+  return String(Math.min(1.3, Math.max(1, Number(image.frameZoom) || 1)));
+}
+
 function renderDynamicComicPages(storyId, pagePrefix, gridClass) {
   clearDynamicComicPages();
   const reader = document.querySelector('#page-comic .comic-reader');
@@ -345,7 +349,10 @@ function renderDynamicComicPages(storyId, pagePrefix, gridClass) {
       const panelNumber = ((page - 1) * pageSize) + index + 1;
       const panel = document.createElement('div');
       panel.className = 'comic-panel';
-      if (storyId === 45 || storyId === 46) panel.classList.add('nano-panel-frame');
+      if (storyId === 45 || storyId === 46) {
+        panel.classList.add('nano-panel-frame');
+        panel.style.setProperty('--panel-zoom', panelFrameZoom(image));
+      }
 
       const img = document.createElement('img');
       img.src = image.src;
@@ -797,16 +804,17 @@ async function _renderStoryReader(storyId, lang) {
   const imgAt = {};
   imgs.forEach(function (im) {
     if (!imgAt[im.after]) imgAt[im.after] = [];
-    imgAt[im.after].push(im.src);
+    imgAt[im.after].push(im);
   });
   const paragraphs = data.text.split('\n\n');
   let html = '<h2>' + data.title + '</h2>';
   paragraphs.forEach(function (p, i) {
     html += '<p>' + p.replace(/\n/g, '<br>') + '</p>';
     if (imgAt[i] !== undefined) {
-      imgAt[i].forEach(function (src) {
+      imgAt[i].forEach(function (image) {
+        const src = image.src;
         const framed = storyId === 45 || storyId === 46;
-        if (framed) html += '<div class="story-illustration-frame nano-panel-frame">';
+        if (framed) html += '<div class="story-illustration-frame nano-panel-frame" style="--panel-zoom: ' + panelFrameZoom(image) + '">';
         html += '<img class="story-illustration" src="' + src + '" alt="" loading="lazy" decoding="async">';
         if (framed) html += '</div>';
       });
