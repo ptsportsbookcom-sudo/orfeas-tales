@@ -3413,3 +3413,153 @@ storyImages[45] = [
   }
 ];
 storyCardTextGr[45] = storyText[45].gr.text;
+
+// Story 46 — Save the Moon!
+audioFiles[46] = {"en":"story46/story46_en.mp3?v=1","gr":"story46/story46_gr.aac?v=1"};
+storyText[46] = {
+  "en": {
+    "title": "Save the Moon!",
+    "textFile": "story46/story46_en.txt?v=1",
+    "text": "Kakeas plans to destroy the Moon! Aristotelis, Theotokis and their friends race into space to build a clever trap, while Arxigeas leads the villain into a daring chase."
+  },
+  "gr": {
+    "title": "Σώστε το Φεγγάρι!",
+    "textFile": "story46/story46_gr.txt?v=1",
+    "text": "Ο Κακέας σχεδιάζει να καταστρέψει το φεγγάρι! Ο Αριστοτέλης, ο Θεοτόκης και οι φίλοι τους ταξιδεύουν στο διάστημα για να στήσουν μια έξυπνη παγίδα, ενώ ο Αρχηγέας παρασύρει τον κακό σε μια τολμηρή καταδίωξη."
+  }
+};
+storyImages[46] = [
+  {
+    "after": 3,
+    "src": "story46/panels/s46p01.webp"
+  },
+  {
+    "after": 5,
+    "src": "story46/panels/s46p02.webp"
+  },
+  {
+    "after": 13,
+    "src": "story46/panels/s46p03.webp"
+  },
+  {
+    "after": 30,
+    "src": "story46/panels/s46p04.webp"
+  },
+  {
+    "after": 32,
+    "src": "story46/panels/s46p05.webp"
+  },
+  {
+    "after": 33,
+    "src": "story46/panels/s46p06.webp"
+  },
+  {
+    "after": 36,
+    "src": "story46/panels/s46p07.webp"
+  },
+  {
+    "after": 37,
+    "src": "story46/panels/s46p08.webp"
+  },
+  {
+    "after": 37,
+    "src": "story46/panels/s46p09.webp"
+  },
+  {
+    "after": 39,
+    "src": "story46/panels/s46p10.webp"
+  },
+  {
+    "after": 40,
+    "src": "story46/panels/s46p11.webp"
+  },
+  {
+    "after": 46,
+    "src": "story46/panels/s46p12.webp"
+  },
+  {
+    "after": 47,
+    "src": "story46/panels/s46p13.webp"
+  },
+  {
+    "after": 49,
+    "src": "story46/panels/s46p14.webp"
+  },
+  {
+    "after": 54,
+    "src": "story46/panels/s46p15.webp"
+  },
+  {
+    "after": 54,
+    "src": "story46/panels/s46p16.webp"
+  },
+  {
+    "after": 54,
+    "src": "story46/panels/s46p17.webp"
+  },
+  {
+    "after": 60,
+    "src": "story46/panels/s46p18.webp"
+  },
+  {
+    "after": 61,
+    "src": "story46/panels/s46p19.webp"
+  },
+  {
+    "after": 63,
+    "src": "story46/panels/s46p20.webp"
+  },
+  {
+    "after": 64,
+    "src": "story46/panels/s46p21.webp"
+  },
+  {
+    "after": 65,
+    "src": "story46/panels/s46p22.webp"
+  },
+  {
+    "after": 68,
+    "src": "story46/panels/s46p23.webp"
+  },
+  {
+    "after": 73,
+    "src": "story46/panels/s46p24.webp"
+  },
+  {
+    "after": 81,
+    "src": "story46/panels/s46p25.webp"
+  },
+  {
+    "after": 82,
+    "src": "story46/panels/s46p26.webp"
+  },
+  {
+    "after": 84,
+    "src": "story46/panels/s46p27.webp"
+  },
+  {
+    "after": 85,
+    "src": "story46/panels/s46p28.webp"
+  },
+  {
+    "after": 95,
+    "src": "story46/panels/s46p29.webp"
+  },
+  {
+    "after": 95,
+    "src": "story46/panels/s46p30.webp"
+  },
+  {
+    "after": 96,
+    "src": "story46/panels/s46p31.webp"
+  },
+  {
+    "after": 98,
+    "src": "story46/panels/s46p32.webp"
+  },
+  {
+    "after": 98,
+    "src": "story46/panels/s46p33.webp"
+  }
+];
+storyCardTextGr[46] = storyText[46].gr.text;
