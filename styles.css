@@ -1244,7 +1244,7 @@ body.comic-fullscreen .planet {
 }
 
 /* Hide the thin baked-in light edges on the supplied Story 45/46 artwork. */
-.nano-panel-frame img { transform: scale(1.04); }
+.nano-panel-frame img { transform: scale(var(--panel-zoom, 1)); }
 .story-illustration-frame {
   width: 100%; max-width: 520px; margin: 1.8rem auto;
   overflow: hidden; border-radius: 12px;
