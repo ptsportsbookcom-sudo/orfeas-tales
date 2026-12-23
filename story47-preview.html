@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>The Flower of Life! — Orfeas Tales preview</title>
+  <link rel="stylesheet" href="story47-preview.css">
+  <script defer src="story47-preview-data.js"></script>
+  <script defer src="story47-preview.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="https://orfeastales.pantelistheocharides.com/">✦ Orfeas Tales</a>
+    <span class="preview-label">Story 47 preview</span>
+    <nav aria-label="Narration language"><button id="en" aria-pressed="true">English</button><button id="gr" aria-pressed="false" lang="el">Ελληνικά</button></nav>
+  </header>
+  <main>
+    <div class="heading"><h1 id="title">The Flower of Life!</h1><p id="intro">One scene at a time. Follow the adventure.</p></div>
+    <section id="player" aria-label="Story player">
+      <div id="stage" tabindex="0" aria-label="Current story illustration">
+        <img id="still" src="story47/panels/s47p01.webp" alt="Rilaki rests in bed while his parents look after him.">
+        <video id="animation" muted playsinline preload="none" aria-hidden="true" disablepictureinpicture></video>
+        <span id="scene-badge"></span>
+      </div>
+      <div class="player-bottom">
+        <div class="timeline"><span id="elapsed">0:00</span><input id="seek" type="range" min="0" max="100" value="0" step="0.05" aria-label="Story position"><span id="duration">0:00</span></div>
+        <div class="transport">
+          <div class="step-buttons"><button id="prev" aria-label="Previous scene">◀</button><button id="play" class="play">▶ Play story</button><button id="next" aria-label="Next scene">▶</button></div>
+          <span id="position" aria-live="polite"></span>
+          <button id="fullscreen" aria-pressed="false">⛶ Fullscreen</button>
+        </div>
+        <p id="status" role="status">Press Play to begin.</p>
+      </div>
+    </section>
+    <section class="extras" aria-label="Preview options">
+      <div class="jump-list"><span id="jump-label">Try an animated scene</span><button data-jump="9">Quad bikes</button><button data-jump="17">Cerberus</button><button data-jump="22">The tiger</button></div>
+      <label class="animation-option"><input id="motion" type="checkbox" checked> <span id="motion-label">Play animations</span></label>
+      <details><summary id="text-label">Read this part</summary><p id="scene-text"></p><p id="text-note" class="subtle"></p></details>
+    </section>
+  </main>
+  <audio id="narration" preload="metadata"></audio>
+</body>
+</html>
