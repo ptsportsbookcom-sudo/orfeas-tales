@@ -1,0 +1,408 @@
+[
+  {
+    "panel": 1,
+    "source": "Gemini_Generated_Image.jpeg",
+    "after": 1,
+    "src": "story47/panels/s47p01.webp",
+    "frameZoom": 1.068,
+    "edges": {
+      "left": 12,
+      "right": 12,
+      "top": 11,
+      "bottom": 11
+    },
+    "sha256": "064e3fd19c6ea654913fb7ffe7cc174bd1859bf89a03e7df8b95aea58a4723dd"
+  },
+  {
+    "panel": 2,
+    "source": "Gemini_Generated_Image (1).jpeg",
+    "after": 2,
+    "src": "story47/panels/s47p02.webp",
+    "frameZoom": 1.013,
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "sha256": "fc4a4eb85d8981ebacfb8670127dd6b5ded4bc018ed344319c68975392cbfc2d"
+  },
+  {
+    "panel": 3,
+    "source": "Gemini_Generated_Image (2).jpeg",
+    "after": 5,
+    "src": "story47/panels/s47p03.webp",
+    "frameZoom": 1.013,
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "sha256": "0d0b03d0847231c32c81451a4b6c9478ffca7d4516ff01bbd9051854c3abd9e9"
+  },
+  {
+    "panel": 4,
+    "source": "Gemini_Generated_Image (3).jpeg",
+    "after": 11,
+    "src": "story47/panels/s47p04.webp",
+    "frameZoom": 1.013,
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "sha256": "b05d6346d72ba2a2541d32d10ba92342f6f1a59a9e8b16aff724610e1ee36dcd"
+  },
+  {
+    "panel": 5,
+    "source": "Gemini_Generated_Image (4).jpeg",
+    "after": 19,
+    "src": "story47/panels/s47p05.webp",
+    "frameZoom": 1.013,
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "sha256": "6b6ea6029d79be376f6fdbc7878ce89e71a6e4f4cd77d35cbe08368ce0a54561"
+  },
+  {
+    "panel": 6,
+    "source": "Gemini_Generated_Image (5).jpeg",
+    "after": 26,
+    "src": "story47/panels/s47p06.webp",
+    "frameZoom": 1.049,
+    "edges": {
+      "left": 9,
+      "right": 10,
+      "top": 6,
+      "bottom": 4
+    },
+    "sha256": "3f00746b41ac5044f6d9cb1e0e21b57c1c049eeffd5cb21cc98f6d498786ec45"
+  },
+  {
+    "panel": 7,
+    "source": "Gemini_Generated_Image (6).jpeg",
+    "after": 29,
+    "src": "story47/panels/s47p07.webp",
+    "frameZoom": 1.049,
+    "edges": {
+      "left": 10,
+      "right": 10,
+      "top": 6,
+      "bottom": 4
+    },
+    "sha256": "58a317ea01a6f7f30181d0844ab4c3f49181bad3b4d743bc8c2b63e6e8661c54"
+  },
+  {
+    "panel": 8,
+    "source": "Gemini_Generated_Image (7).jpeg",
+    "after": 31,
+    "src": "story47/panels/s47p08.webp",
+    "frameZoom": 1.049,
+    "edges": {
+      "left": 10,
+      "right": 10,
+      "top": 6,
+      "bottom": 4
+    },
+    "sha256": "871c411e8ef921313e82560fd4b33d8f1e23f6a6f809fa1dab199b14889a9f7a"
+  },
+  {
+    "panel": 9,
+    "source": "Gemini_Generated_Image (8).jpeg",
+    "after": 32,
+    "src": "story47/panels/s47p09.webp",
+    "frameZoom": 1.052,
+    "edges": {
+      "left": 8,
+      "right": 8,
+      "top": 7,
+      "bottom": 8
+    },
+    "sha256": "6dacd7c09dd55efa99969e95be1640b20b8ec0d62b43e47fc9347aa363c2cb10"
+  },
+  {
+    "panel": 10,
+    "source": "Gemini_Generated_Image (9).jpeg",
+    "after": 41,
+    "src": "story47/panels/s47p10.webp",
+    "frameZoom": 1.049,
+    "edges": {
+      "left": 10,
+      "right": 10,
+      "top": 6,
+      "bottom": 5
+    },
+    "sha256": "048c186fe52db26f40fb98582448eb6a3c87961d6ee7da5cee30b813e1b255fd"
+  },
+  {
+    "panel": 11,
+    "source": "Gemini_Generated_Image (10).jpeg",
+    "after": 43,
+    "src": "story47/panels/s47p11.webp",
+    "frameZoom": 1.057,
+    "edges": {
+      "left": 10,
+      "right": 10,
+      "top": 9,
+      "bottom": 8
+    },
+    "sha256": "7fda8f360bec8767a69ce783ac8aa8be3888cf17bd38d81a87a9d85a41b9699c"
+  },
+  {
+    "panel": 12,
+    "source": "Gemini_Generated_Image (11).jpeg",
+    "after": 47,
+    "src": "story47/panels/s47p12.webp",
+    "frameZoom": 1.068,
+    "edges": {
+      "left": 12,
+      "right": 11,
+      "top": 11,
+      "bottom": 11
+    },
+    "sha256": "956a426645f29f543eb6f53065ea47f7211ae8c2d288f4792bb5bd07ccdb59f8"
+  },
+  {
+    "panel": 13,
+    "source": "Gemini_Generated_Image (12).jpeg",
+    "after": 48,
+    "src": "story47/panels/s47p13.webp",
+    "frameZoom": 1.068,
+    "edges": {
+      "left": 12,
+      "right": 12,
+      "top": 11,
+      "bottom": 11
+    },
+    "sha256": "68d34d1bf573844f2a1b71e4a835cfb34ab4c758c950378f7371d1ff46fb5839"
+  },
+  {
+    "panel": 14,
+    "source": "Gemini_Generated_Image (13).jpeg",
+    "after": 50,
+    "src": "story47/panels/s47p14.webp",
+    "frameZoom": 1.047,
+    "edges": {
+      "left": 9,
+      "right": 8,
+      "top": 7,
+      "bottom": 6
+    },
+    "sha256": "a440a32fa2fbf349a051a4cc0d726b9b27ce4343670b6fd6a6d7190e13b4a4de"
+  },
+  {
+    "panel": 15,
+    "source": "Gemini_Generated_Image (14).jpeg",
+    "after": 54,
+    "src": "story47/panels/s47p15.webp",
+    "frameZoom": 1.013,
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "sha256": "cf05f8c94bdce4a335984650e600d154a4b862998241d461dbfe53b79514c509"
+  },
+  {
+    "panel": 16,
+    "source": "Gemini_Generated_Image (15).jpeg",
+    "after": 56,
+    "src": "story47/panels/s47p16.webp",
+    "frameZoom": 1.052,
+    "edges": {
+      "left": 8,
+      "right": 8,
+      "top": 8,
+      "bottom": 8
+    },
+    "sha256": "ebad5fd553157aff4a79012ec36fd5b682b6546006bd96fc8cbc276d3e808c24"
+  },
+  {
+    "panel": 17,
+    "source": "Gemini_Generated_Image (16).jpeg",
+    "after": 58,
+    "src": "story47/panels/s47p17.webp",
+    "frameZoom": 1.013,
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "sha256": "f83f5cf62190a60b6341bd1e49378612d86e15d47e3a8731ce006a3dd56fe522"
+  },
+  {
+    "panel": 18,
+    "source": "Gemini_Generated_Image (17).jpeg",
+    "after": 67,
+    "src": "story47/panels/s47p18.webp",
+    "frameZoom": 1.013,
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "sha256": "0ec347e28a15c5967c87b03fce9287862e5b266df7dd7f0d4087c29261413611"
+  },
+  {
+    "panel": 19,
+    "source": "Gemini_Generated_Image (18).jpeg",
+    "after": 77,
+    "src": "story47/panels/s47p19.webp",
+    "frameZoom": 1.013,
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "sha256": "5b78bdc594f8ce18f2a9e769381a209b28a11f7636862260e3ab7e0a66704bed"
+  },
+  {
+    "panel": 20,
+    "source": "Gemini_Generated_Image (19).jpeg",
+    "after": 80,
+    "src": "story47/panels/s47p20.webp",
+    "frameZoom": 1.042,
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 6,
+      "bottom": 4
+    },
+    "sha256": "2de8b344c8d41a8e2dc9cde620aaea62c8a249d09731bb28546add2ce1850bdd"
+  },
+  {
+    "panel": 21,
+    "source": "Gemini_Generated_Image (20).jpeg",
+    "after": 85,
+    "src": "story47/panels/s47p21.webp",
+    "frameZoom": 1.049,
+    "edges": {
+      "left": 10,
+      "right": 10,
+      "top": 6,
+      "bottom": 5
+    },
+    "sha256": "e797c27cef3f9c157dee9687a61808b6d6bff9597ed2c0dc97538be9fa6dbada"
+  },
+  {
+    "panel": 22,
+    "source": "Gemini_Generated_Image (21).jpeg",
+    "after": 87,
+    "src": "story47/panels/s47p22.webp",
+    "frameZoom": 1.013,
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "sha256": "843de565a1e6507ade4e28229bb6d7fbe5be91cbf50c10c43a99e966fb2b4fa2"
+  },
+  {
+    "panel": 23,
+    "source": "Gemini_Generated_Image (22).jpeg",
+    "after": 88,
+    "src": "story47/panels/s47p23.webp",
+    "frameZoom": 1.073,
+    "edges": {
+      "left": 12,
+      "right": 12,
+      "top": 12,
+      "bottom": 12
+    },
+    "sha256": "3a244c7aae1286211fe2f8d531b41424cf8dc5a517cd5852e199d70edcd75b4d"
+  },
+  {
+    "panel": 24,
+    "source": "Gemini_Generated_Image (23).jpeg",
+    "after": 89,
+    "src": "story47/panels/s47p24.webp",
+    "frameZoom": 1.052,
+    "edges": {
+      "left": 9,
+      "right": 9,
+      "top": 8,
+      "bottom": 8
+    },
+    "sha256": "ba4dac2ae637d0381e24592d31a258c1d60a34ade37302ac98e9bc8dd7d2f7f4"
+  },
+  {
+    "panel": 25,
+    "source": "Gemini_Generated_Image (24).jpeg",
+    "after": 92,
+    "src": "story47/panels/s47p25.webp",
+    "frameZoom": 1.013,
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "sha256": "92f17752cc2022af09aca655df6783524bbdc7fb5b5366a54f4459347a11c1c7"
+  },
+  {
+    "panel": 26,
+    "source": "Gemini_Generated_Image (25).jpeg",
+    "after": 96,
+    "src": "story47/panels/s47p26.webp",
+    "frameZoom": 1.049,
+    "edges": {
+      "left": 10,
+      "right": 10,
+      "top": 6,
+      "bottom": 5
+    },
+    "sha256": "75c2b8af89b9151a4feeffb13dd3d9a91d37090a671cf39f09b192db4ba0864d"
+  },
+  {
+    "panel": 27,
+    "source": "Gemini_Generated_Image (26).jpeg",
+    "after": 102,
+    "src": "story47/panels/s47p27.webp",
+    "frameZoom": 1.013,
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "sha256": "6453f0d732cdd8776666c118a858e88b861bd2d780750fe4651ea2d728520919"
+  },
+  {
+    "panel": 28,
+    "source": "Gemini_Generated_Image (27).jpeg",
+    "after": 104,
+    "src": "story47/panels/s47p28.webp",
+    "frameZoom": 1.013,
+    "edges": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "sha256": "798f458c23c68a2d30958c312815cf779e2128b47443c2aa4f894a3d14db360b"
+  },
+  {
+    "panel": 29,
+    "source": "Gemini_Generated_Image (28).jpeg",
+    "after": 111,
+    "src": "story47/panels/s47p29.webp",
+    "frameZoom": 1.049,
+    "edges": {
+      "left": 10,
+      "right": 10,
+      "top": 6,
+      "bottom": 5
+    },
+    "sha256": "e1df2de545a2f565c92d21101cbac3d073b90fdbdad112d7c29d98286d859e18"
+  }
+]

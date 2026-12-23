@@ -302,7 +302,7 @@ function usesDynamicWalStory(storyId) {
 }
 
 function episodeNumeral(storyId) {
-  return ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII', 'XXVIII', 'XXIX', 'XXX', 'XXXI', 'XXXII', 'XXXIII', 'XXXIV', 'XXXV', 'XXXVI', 'XXXVII', 'XXXVIII', 'XXXIX', 'XL', 'XLI', 'XLII', 'XLIII', 'XLIV', 'XLV', 'XLVI'][storyId] || String(storyId);
+  return ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII', 'XXVIII', 'XXIX', 'XXX', 'XXXI', 'XXXII', 'XXXIII', 'XXXIV', 'XXXV', 'XXXVI', 'XXXVII', 'XXXVIII', 'XXXIX', 'XL', 'XLI', 'XLII', 'XLIII', 'XLIV', 'XLV', 'XLVI', 'XLVII'][storyId] || String(storyId);
 }
 
 function storyDisplayTitle(storyId, lang = 'en') {
@@ -349,7 +349,7 @@ function renderDynamicComicPages(storyId, pagePrefix, gridClass) {
       const panelNumber = ((page - 1) * pageSize) + index + 1;
       const panel = document.createElement('div');
       panel.className = 'comic-panel';
-      if (storyId === 45 || storyId === 46) {
+      if (storyId === 45 || storyId === 46 || storyId === 47) {
         panel.classList.add('nano-panel-frame');
         panel.style.setProperty('--panel-zoom', panelFrameZoom(image));
       }
@@ -813,7 +813,7 @@ async function _renderStoryReader(storyId, lang) {
     if (imgAt[i] !== undefined) {
       imgAt[i].forEach(function (image) {
         const src = image.src;
-        const framed = storyId === 45 || storyId === 46;
+        const framed = storyId === 45 || storyId === 46 || storyId === 47;
         if (framed) html += '<div class="story-illustration-frame nano-panel-frame" style="--panel-zoom: ' + panelFrameZoom(image) + '">';
         html += '<img class="story-illustration" src="' + src + '" alt="" loading="lazy" decoding="async">';
         if (framed) html += '</div>';

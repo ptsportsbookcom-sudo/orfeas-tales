@@ -3620,3 +3620,166 @@ storyImages[46] = [
   }
 ];
 storyCardTextGr[46] = storyText[46].gr.text;
+
+// Story 47 — The Flower of Life!
+audioFiles[47] = {"en":"story47/story47_en.mp3?v=1","gr":"story47/story47_gr.aac?v=1"};
+storyText[47] = {
+  "en": {
+    "title": "The Flower of Life!",
+    "textFile": "story47/story47_en.txt?v=1",
+    "text": "Rilaki is terribly sick, and only the Flower of Life can help him. Rillas, Aristotelis and Theotokis cross the jungle and desert to face Cerberus, the three-headed guardian, and his difficult tests."
+  },
+  "gr": {
+    "title": "Το Λουλούδι της Ζωής!",
+    "textFile": "story47/story47_gr.txt?v=1",
+    "text": "Ο Ριλάκης είναι πολύ άρρωστος και μόνο το Λουλούδι της Ζωής μπορεί να τον βοηθήσει. Ο Ρίλλας, ο Αριστοτέλης και ο Θεοτόκης διασχίζουν τη ζούγκλα και την έρημο για να αντιμετωπίσουν τον Κέρβερο, τον τρικέφαλο φύλακα, και τις δύσκολες δοκιμασίες του."
+  }
+};
+storyImages[47] = [
+  {
+    "after": 1,
+    "src": "story47/panels/s47p01.webp",
+    "frameZoom": 1.068
+  },
+  {
+    "after": 2,
+    "src": "story47/panels/s47p02.webp",
+    "frameZoom": 1.013
+  },
+  {
+    "after": 5,
+    "src": "story47/panels/s47p03.webp",
+    "frameZoom": 1.013
+  },
+  {
+    "after": 11,
+    "src": "story47/panels/s47p04.webp",
+    "frameZoom": 1.013
+  },
+  {
+    "after": 19,
+    "src": "story47/panels/s47p05.webp",
+    "frameZoom": 1.013
+  },
+  {
+    "after": 26,
+    "src": "story47/panels/s47p06.webp",
+    "frameZoom": 1.049
+  },
+  {
+    "after": 29,
+    "src": "story47/panels/s47p07.webp",
+    "frameZoom": 1.049
+  },
+  {
+    "after": 31,
+    "src": "story47/panels/s47p08.webp",
+    "frameZoom": 1.049
+  },
+  {
+    "after": 32,
+    "src": "story47/panels/s47p09.webp",
+    "frameZoom": 1.052
+  },
+  {
+    "after": 41,
+    "src": "story47/panels/s47p10.webp",
+    "frameZoom": 1.049
+  },
+  {
+    "after": 43,
+    "src": "story47/panels/s47p11.webp",
+    "frameZoom": 1.057
+  },
+  {
+    "after": 47,
+    "src": "story47/panels/s47p12.webp",
+    "frameZoom": 1.068
+  },
+  {
+    "after": 48,
+    "src": "story47/panels/s47p13.webp",
+    "frameZoom": 1.068
+  },
+  {
+    "after": 50,
+    "src": "story47/panels/s47p14.webp",
+    "frameZoom": 1.047
+  },
+  {
+    "after": 54,
+    "src": "story47/panels/s47p15.webp",
+    "frameZoom": 1.013
+  },
+  {
+    "after": 56,
+    "src": "story47/panels/s47p16.webp",
+    "frameZoom": 1.052
+  },
+  {
+    "after": 58,
+    "src": "story47/panels/s47p17.webp",
+    "frameZoom": 1.013
+  },
+  {
+    "after": 67,
+    "src": "story47/panels/s47p18.webp",
+    "frameZoom": 1.013
+  },
+  {
+    "after": 77,
+    "src": "story47/panels/s47p19.webp",
+    "frameZoom": 1.013
+  },
+  {
+    "after": 80,
+    "src": "story47/panels/s47p20.webp",
+    "frameZoom": 1.042
+  },
+  {
+    "after": 85,
+    "src": "story47/panels/s47p21.webp",
+    "frameZoom": 1.049
+  },
+  {
+    "after": 87,
+    "src": "story47/panels/s47p22.webp",
+    "frameZoom": 1.013
+  },
+  {
+    "after": 88,
+    "src": "story47/panels/s47p23.webp",
+    "frameZoom": 1.073
+  },
+  {
+    "after": 89,
+    "src": "story47/panels/s47p24.webp",
+    "frameZoom": 1.052
+  },
+  {
+    "after": 92,
+    "src": "story47/panels/s47p25.webp",
+    "frameZoom": 1.013
+  },
+  {
+    "after": 96,
+    "src": "story47/panels/s47p26.webp",
+    "frameZoom": 1.049
+  },
+  {
+    "after": 102,
+    "src": "story47/panels/s47p27.webp",
+    "frameZoom": 1.013
+  },
+  {
+    "after": 104,
+    "src": "story47/panels/s47p28.webp",
+    "frameZoom": 1.013
+  },
+  {
+    "after": 111,
+    "src": "story47/panels/s47p29.webp",
+    "frameZoom": 1.049
+  }
+];
+storyCardTextGr[47] = storyText[47].gr.text;
