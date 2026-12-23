@@ -553,7 +553,12 @@ function showComicFromStory() {
 }
 
 // ── WATCH & LISTEN ───────────────────────────────────────────
-function showWatchAndListen(storyId) {
+function showWatchAndListen(storyId, options = {}) {
+  if (Number(storyId) === 47 && !options.classic) {
+    const language = (currentLang && currentLang[47]) === 'gr' ? 'gr' : 'en';
+    location.href = 'story47.html?lang=' + language;
+    return;
+  }
   walStoryId = storyId;
   walLang = (currentLang && currentLang[storyId]) || 'en';
   showComicFromStory();
@@ -867,3 +872,11 @@ document.addEventListener('click', function (e) {
     case 'close-modal':        closeModalDirect(); break;
   }
 });
+
+// The dedicated Story 47 player retains an immediate classic-reader escape.
+if (initialPage === 'comic' && initialStoryId === 47) {
+  currentLang[47] = initialParams.get('lang') === 'gr' ? 'gr' : 'en';
+  const classic = initialParams.get('classic') === '1';
+  showWatchAndListen(47, {classic});
+  if (classic) history.replaceState({orfeasPage:'comic',storyId:47}, '', 'index.html?page=comic&story=47&classic=1&lang=' + currentLang[47]);
+}

@@ -38,3 +38,14 @@ test('path traversal stops a deployment', () => {
 test('stale output is rejected without deleting any files', () => {
   const f=fixture(); f.put('site-dist/keep.txt','keep'); const result=f.run(); assert.notEqual(result.status,0); assert.match(result.stderr,/already exists/); assert.equal(fs.readFileSync(path.join(f.root,'site-dist/keep.txt'),'utf8'),'keep');
 });
+
+
+test('story player includes video and indexed audio while retaining legacy audio', () => {
+  const f=fixture();f.put('app.js',"const page='story47.html?lang=en';");f.put('story47.html','<script src="story47-player-data.js?v=1"></script>');f.put('story47-player-data.js',"window.player={clip:'story47/clip.mp4',audio:'story47/greek.m4a'};");
+  for(const name of ['story47/clip.mp4','story47/greek.m4a'])f.put(name,'exact media bytes '+name);
+  const r=f.run();assert.equal(r.status,0,r.stderr);for(const name of ['story47.html','story47-player-data.js','story47/clip.mp4','story47/greek.m4a','story1/original.aac'])assert.deepEqual(fs.readFileSync(path.join(f.root,'site-dist',name)),fs.readFileSync(path.join(f.root,name)));
+});
+
+test('a linked player page cannot be silently omitted', () => {
+  const f=fixture();f.put('app.js',"const page='story47.html?lang=en';");const r=f.run();assert.notEqual(r.status,0);assert.match(r.stderr,/Missing website dependency: story47.html/);
+});
