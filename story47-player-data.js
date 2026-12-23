@@ -617,17 +617,17 @@ window.story47Player = {
         {
           "block": 2,
           "panel": 2,
-          "start": 18.03
+          "start": 20.01
         },
         {
           "block": 5,
           "panel": 3,
-          "start": 37.64
+          "start": 38.15
         },
         {
           "block": 11,
           "panel": 4,
-          "start": 79.333
+          "start": 78.36
         },
         {
           "block": 16,
@@ -642,7 +642,7 @@ window.story47Player = {
         {
           "block": 29,
           "panel": 7,
-          "start": 150.34
+          "start": 151.58
         },
         {
           "block": 31,
@@ -652,7 +652,7 @@ window.story47Player = {
         {
           "block": 32,
           "panel": 9,
-          "start": 200.36
+          "start": 201.76
         },
         {
           "block": 33,
@@ -671,8 +671,13 @@ window.story47Player = {
         },
         {
           "block": 44,
-          "panel": 12,
+          "panel": 13,
           "start": 259.44
+        },
+        {
+          "block": 45,
+          "panel": 12,
+          "start": 274.06
         },
         {
           "block": 48,
@@ -692,17 +697,17 @@ window.story47Player = {
         {
           "block": 56,
           "panel": 16,
-          "start": 353.54
+          "start": 357.96
         },
         {
           "block": 58,
           "panel": 17,
-          "start": 362.26
+          "start": 361.96
         },
         {
           "block": 67,
           "panel": 18,
-          "start": 465.5
+          "start": 468.88
         },
         {
           "block": 77,
@@ -747,12 +752,12 @@ window.story47Player = {
         {
           "block": 99,
           "panel": 27,
-          "start": 698.382
+          "start": 695.04
         },
         {
           "block": 103,
           "panel": 28,
-          "start": 712.845
+          "start": 717.98
         },
         {
           "block": 105,
@@ -767,7 +772,7 @@ window.story47Player = {
         {
           "block": 108,
           "panel": 29,
-          "start": 749.49
+          "start": 753.95
         }
       ]
     }
