@@ -6,3 +6,9 @@
 @media(max-width:600px) and (orientation:portrait){#stage{aspect-ratio:4/3}}
 
 .reader-links{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:1rem .25rem 0;font-size:.9rem}.reader-links a{color:var(--lavender);min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}body.player-expanded{overflow:hidden}#player.expanded{position:fixed;inset:0;z-index:1000}#player.expanded .player-bottom{padding-bottom:max(.5rem,env(safe-area-inset-bottom))}
+
+/* Fill the viewing area; a small overscan hides borders embedded in the source artwork. */
+#still,#animation{object-fit:cover;transform:scale(1.05);transform-origin:center}
+
+#picture-fit{position:absolute;right:.65rem;bottom:.65rem;background:#141123df;font-size:.8rem;padding:.3rem .6rem;min-height:44px}
+#player.fit-picture #still,#player.fit-picture #animation{object-fit:contain;transform:none}

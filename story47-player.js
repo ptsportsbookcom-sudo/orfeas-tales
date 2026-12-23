@@ -52,7 +52,9 @@
     $('en').setAttribute('aria-pressed',String(lang==='en'));$('gr').setAttribute('aria-pressed',String(lang==='gr'));$('prev').setAttribute('aria-label',lang==='gr'?'Προηγούμενη σκηνή':'Previous scene');$('next').setAttribute('aria-label',lang==='gr'?'Επόμενη σκηνή':'Next scene');slider.setAttribute('aria-label',lang==='gr'?'Θέση στην ιστορία':'Story position');
     const generation=++loadGeneration;pendingStart=initial?0:cues()[nextIndex].start;audio.src=data.languages[lang].audio;audio.onloadedmetadata=()=>{if(generation!==loadGeneration)return;audio.currentTime=pendingStart??0;pendingStart=null;update();updateVideo(true);if(wasPlaying)start();};audio.load();showCue(initial?0:nextIndex);update();status(text().start);updateFullscreen();
   }
-  function updateFullscreen(){const on=!!document.fullscreenElement||$('player').classList.contains('expanded');$('fullscreen').textContent=on?text().exit:text().fullscreen;$('fullscreen').setAttribute('aria-pressed',String(on));}
+  function updatePictureFit(){const fit=$('player').classList.contains('fit-picture');$('picture-fit').textContent=lang==='gr'?(fit?'Γέμισμα εικόνας':'Ολόκληρη εικόνα'):(fit?'Fill picture':'Fit picture');}
+  $('picture-fit').addEventListener('click',()=>{$('player').classList.toggle('fit-picture');updatePictureFit();});
+  function updateFullscreen(){updatePictureFit();const on=!!document.fullscreenElement||$('player').classList.contains('expanded');$('fullscreen').textContent=on?text().exit:text().fullscreen;$('fullscreen').setAttribute('aria-pressed',String(on));}
   $('play').addEventListener('click',toggle);$('prev').addEventListener('click',()=>jump(active-1));$('next').addEventListener('click',()=>jump(active+1));
   $('en').addEventListener('click',()=>{if(lang!=='en')changeLanguage('en');});$('gr').addEventListener('click',()=>{if(lang!=='gr')changeLanguage('gr');});
   slider.addEventListener('input',()=>{if(pendingStart!==null)pendingStart=Number(slider.value);else audio.currentTime=Number(slider.value);update();updateVideo(true);});
