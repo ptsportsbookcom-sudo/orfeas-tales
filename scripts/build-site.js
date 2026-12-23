@@ -9,6 +9,13 @@ const reportOnly = process.argv.includes('--report-only');
 const inventoryArg = process.argv.indexOf('--inventory');
 const inventory = inventoryArg < 0 ? null : new Map(JSON.parse(fs.readFileSync(process.argv[inventoryArg + 1], 'utf8')).tree.filter(x => x.type === 'blob').map(x => [x.path, x]));
 if (inventory && !reportOnly) throw new Error('Inventory mode is only for planning; it cannot build or bypass file verification.');
+// An explicit, guarded prototype branch may publish only its own dependency closure.
+if (fs.existsSync(path.join(root, 'story47-preview-only.json'))) {
+  if (process.env.VERCEL_ENV === 'production' || process.env.GITHUB_REF === 'refs/heads/main') {
+    throw new Error('Prototype marker must never be published to production.');
+  }
+  if (!inventory && !reportOnly) { require('./build-preview.js'); return; }
+}
 const required = new Set();
 function add(value) {
   if (typeof value !== 'string') return;
