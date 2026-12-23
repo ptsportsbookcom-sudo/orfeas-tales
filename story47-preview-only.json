@@ -1,0 +1,5 @@
+{
+  "story": 47,
+  "purpose": "Isolated review only; refuse production deployment",
+  "maxBytes": 100000000
+}

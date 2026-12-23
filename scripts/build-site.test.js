@@ -38,3 +38,13 @@ test('path traversal stops a deployment', () => {
 test('stale output is rejected without deleting any files', () => {
   const f=fixture(); f.put('site-dist/keep.txt','keep'); const result=f.run(); assert.notEqual(result.status,0); assert.match(result.stderr,/already exists/); assert.equal(fs.readFileSync(path.join(f.root,'site-dist/keep.txt'),'utf8'),'keep');
 });
+
+
+test('prototype output refuses production and main builds', () => {
+  for (const extra of [{VERCEL_ENV:'production'},{GITHUB_REF:'refs/heads/main'}]) {
+    const f=fixture();f.put('story47-preview-only.json','{}');
+    const result=spawnSync(process.execPath,['scripts/build-site.js'],{cwd:f.root,encoding:'utf8',env:{...process.env,...extra}});
+    assert.notEqual(result.status,0);assert.match(result.stderr,/must never be published to production/);
+    assert.equal(fs.existsSync(path.join(f.root,'site-dist')),false);
+  }
+});
