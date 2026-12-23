@@ -44,11 +44,11 @@ const characters = [
 
 // ── AUDIO FILE MAPPINGS ──────────────────────────────────────
 const audioFiles = {
-  1: { en: 'story1/story1_en.mp3?v=2', gr: 'story1/story1_gr.mp3?v=2' },
-  2: { en: 'story2/story2_en.mp3?v=2', gr: 'story2/story2_gr.mp3?v=3' },
-  3: { en: 'story3/story3_en.mp3?v=2', gr: 'story3/story3_gr.mp3?v=3' },
-  4: { en: 'story4/story4_en.mp3?v=1', gr: 'story4/story4_gr.mp3?v=1' },
-  5: { en: 'story5/story5_en.mp3?v=1', gr: 'story5/story5_gr.mp3?v=1' },
+  1: { en: 'story1/story1_en.mp3?v=hollie-5c9523a9a3f5', gr: 'story1/story1_gr.mp3?v=2' },
+  2: { en: 'story2/story2_en.mp3?v=hollie-15c3de5ed4df', gr: 'story2/story2_gr.mp3?v=3' },
+  3: { en: 'story3/story3_en.mp3?v=hollie-e168904be89a', gr: 'story3/story3_gr.mp3?v=3' },
+  4: { en: 'story4/story4_en.mp3?v=hollie-a4b94b55ec0f', gr: 'story4/story4_gr.mp3?v=1' },
+  5: { en: 'story5/story5_en.mp3?v=hollie-0c5ad3df60e2', gr: 'story5/story5_gr.mp3?v=1' },
   6: { en: 'story6/story6_en.mp3?v=1', gr: 'story6/story6_gr_fixed.mp3' },
   7: { en: 'story7/story7_en.mp3', gr: 'story7/story7_gr.mp3' },
   8: { en: 'story8/story8_en.mp3', gr: 'story8/story8_gr.mp3' },
