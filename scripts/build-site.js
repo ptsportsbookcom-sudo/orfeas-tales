@@ -21,10 +21,14 @@ function add(value) {
   required.add(name);
 }
 function visit(value) {
-  if (typeof value === 'string' && /\.(?:png|webp|jpe?g|gif|svg|ico|mp3|aac|wav|m4a|ogg|mp4|webm|txt|woff2?)(?:[?#].*)?$/i.test(value)) add(value);
+  if (typeof value === 'string' && /\.(?:html|png|webp|jpe?g|gif|svg|ico|mp3|aac|wav|m4a|ogg|mp4|webm|txt|woff2?)(?:[?#].*)?$/i.test(value)) add(value);
   else if (value && typeof value === 'object') Object.values(value).forEach(visit);
 }
 const entries = ['index.html', 'app.js', 'stories-data.js', 'styles.css', 'story13-compat.js', 'robots.txt', 'sitemap.xml'];
+// Story 47's production player is part of the same verified dependency closure.
+for (const file of ['story47.html','story47-player.css','story47-player.js','story47-player-data.js']) {
+  if (inventory ? inventory.has(file) : fs.existsSync(path.join(root, file))) entries.push(file);
+}
 // Keep the existing standalone authoring helper available at its current URL.
 if (inventory ? inventory.has('tts-generator.html') : fs.existsSync(path.join(root, 'tts-generator.html'))) entries.push('tts-generator.html');
 entries.forEach(add);
@@ -39,7 +43,7 @@ for (const entry of entries) {
     if (!match[1].includes('${') && !match[1].startsWith('?')) add(match[1]);
   }
   for (const match of (entry.endsWith('.css') ? source : '').matchAll(/url\(\s*["']?([^)'"\s]+)["']?\s*\)/gi)) add(match[1]);
-  for (const match of (entry.endsWith('.js') ? source : '').matchAll(/["'`]([^"'`\r\n<>]*?\.(?:png|webp|jpe?g|gif|svg|ico|mp3|aac|wav|m4a|ogg|mp4|webm|txt|woff2?)(?:\?[^"'`\r\n<>]*)?)["'`]/gi)) {
+  for (const match of (entry.endsWith('.js') ? source : '').matchAll(/["'`]([^"'`\r\n<>]*?\.(?:html|png|webp|jpe?g|gif|svg|ico|mp3|aac|wav|m4a|ogg|mp4|webm|txt|woff2?)(?:\?[^"'`\r\n<>]*)?)["'`]/gi)) {
     if (!match[1].includes('${') && !match[1].includes(' ' + '+')) add(match[1]);
   }
 }
