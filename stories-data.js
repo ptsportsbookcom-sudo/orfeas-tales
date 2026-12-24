@@ -3301,7 +3301,7 @@ storyImages[44] = [
 storyCardTextGr[44] = storyText[44].gr.text;
 
 // Story 45 — Kakeas Comes to Earth!
-audioFiles[45] = {"en":"story45/story45_en.mp3?v=1","gr":"story45/story45_gr.aac?v=1"};
+audioFiles[45] = {"en":"story45/story45_en.mp3?v=1","gr":"story45/story45_gr.m4a?v=1"};
 storyText[45] = {
   "en": {
     "title": "Kakeas Comes to Earth!",
@@ -3317,122 +3317,122 @@ storyText[45] = {
 storyImages[45] = [
   {
     "after": 1,
-    "src": "story45/panels/s45p01.webp",
+    "src": "story45/panels/web/s45p01.webp",
     "frameZoom": 1.057
   },
   {
     "after": 6,
-    "src": "story45/panels/s45p02.webp",
+    "src": "story45/panels/web/s45p02.webp",
     "frameZoom": 1.045
   },
   {
     "after": 13,
-    "src": "story45/panels/s45p03.webp",
+    "src": "story45/panels/web/s45p03.webp",
     "frameZoom": 1.053
   },
   {
     "after": 19,
-    "src": "story45/panels/s45p04.webp",
+    "src": "story45/panels/web/s45p04.webp",
     "frameZoom": 1
   },
   {
     "after": 30,
-    "src": "story45/panels/s45p05.webp",
+    "src": "story45/panels/web/s45p05.webp",
     "frameZoom": 1
   },
   {
     "after": 31,
-    "src": "story45/panels/s45p06.webp",
+    "src": "story45/panels/web/s45p06.webp",
     "frameZoom": 1
   },
   {
     "after": 36,
-    "src": "story45/panels/s45p07.webp",
+    "src": "story45/panels/web/s45p07.webp",
     "frameZoom": 1
   },
   {
     "after": 39,
-    "src": "story45/panels/s45p08.webp",
+    "src": "story45/panels/web/s45p08.webp",
     "frameZoom": 1.057
   },
   {
     "after": 44,
-    "src": "story45/panels/s45p09.webp",
+    "src": "story45/panels/web/s45p09.webp",
     "frameZoom": 1
   },
   {
     "after": 44,
-    "src": "story45/panels/s45p10.webp",
+    "src": "story45/panels/web/s45p10.webp",
     "frameZoom": 1
   },
   {
     "after": 45,
-    "src": "story45/panels/s45p11.webp",
+    "src": "story45/panels/web/s45p11.webp",
     "frameZoom": 1
   },
   {
     "after": 48,
-    "src": "story45/panels/s45p12.webp",
+    "src": "story45/panels/web/s45p12.webp",
     "frameZoom": 1.066
   },
   {
     "after": 54,
-    "src": "story45/panels/s45p13.webp?v=2",
+    "src": "story45/panels/web/s45p13.webp?v=2",
     "frameZoom": 1
   },
   {
     "after": 56,
-    "src": "story45/panels/s45p14.webp",
+    "src": "story45/panels/web/s45p14.webp",
     "frameZoom": 1
   },
   {
     "after": 58,
-    "src": "story45/panels/s45p15.webp",
+    "src": "story45/panels/web/s45p15.webp",
     "frameZoom": 1
   },
   {
     "after": 59,
-    "src": "story45/panels/s45p16.webp",
+    "src": "story45/panels/web/s45p16.webp",
     "frameZoom": 1
   },
   {
     "after": 67,
-    "src": "story45/panels/s45p17.webp",
+    "src": "story45/panels/web/s45p17.webp",
     "frameZoom": 1.053
   },
   {
     "after": 68,
-    "src": "story45/panels/s45p18.webp?v=2",
+    "src": "story45/panels/web/s45p18.webp?v=2",
     "frameZoom": 1
   },
   {
     "after": 71,
-    "src": "story45/panels/s45p19.webp",
+    "src": "story45/panels/web/s45p19.webp",
     "frameZoom": 1
   },
   {
     "after": 73,
-    "src": "story45/panels/s45p20.webp?v=2",
+    "src": "story45/panels/web/s45p20.webp?v=2",
     "frameZoom": 1.095
   },
   {
     "after": 74,
-    "src": "story45/panels/s45p21.webp",
+    "src": "story45/panels/web/s45p21.webp",
     "frameZoom": 1.131
   },
   {
     "after": 86,
-    "src": "story45/panels/s45p22.webp",
+    "src": "story45/panels/web/s45p22.webp",
     "frameZoom": 1.159
   },
   {
     "after": 87,
-    "src": "story45/panels/s45p23.webp?v=2",
+    "src": "story45/panels/web/s45p23.webp?v=2",
     "frameZoom": 1.14
   },
   {
     "after": 89,
-    "src": "story45/panels/s45p24.webp",
+    "src": "story45/panels/web/s45p24.webp",
     "frameZoom": 1.131
   }
 ];

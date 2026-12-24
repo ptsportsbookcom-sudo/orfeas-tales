@@ -26,7 +26,7 @@ function visit(value) {
 }
 const entries = ['index.html', 'app.js', 'stories-data.js', 'styles.css', 'story13-compat.js', 'robots.txt', 'sitemap.xml'];
 // Story 47's production player is part of the same verified dependency closure.
-for (const file of ['story46.html','story46-player.css','story46-player.js','story46-player-data.js','story47.html','story47-player.css','story47-player.js','story47-player-data.js']) {
+for (const file of ['story45.html','story45-player.css','story45-player.js','story45-player-data.js','story46.html','story46-player.css','story46-player.js','story46-player-data.js','story47.html','story47-player.css','story47-player.js','story47-player-data.js']) {
   if (inventory ? inventory.has(file) : fs.existsSync(path.join(root, file))) entries.push(file);
 }
 // Keep the existing standalone authoring helper available at its current URL.

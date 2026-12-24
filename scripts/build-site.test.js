@@ -60,3 +60,13 @@ test('Story 46 reader includes its silent clips, still fallback and indexed narr
   const result=f.run();assert.equal(result.status,0,result.stderr);
   for(const name of assets)assert.deepEqual(fs.readFileSync(path.join(f.root,'site-dist',name)),fs.readFileSync(path.join(f.root,name)));
 });
+test('Story 45 reader includes its silent clips, still fallback and indexed narration', () => {
+  const f=fixture();
+  f.put('app.js',"const page='story45.html?lang=gr';");
+  f.put('story45.html','<script src="story45-player-data.js?v=1"></script>');
+  f.put('story45-player-data.js',"window.player={clip:'story45/animations/web/p01.mp4',still:'story45/panels/web/p01.webp',audio:'story45/narration.m4a'};");
+  const assets=['story45/animations/web/p01.mp4','story45/panels/web/p01.webp','story45/narration.m4a'];
+  for(const name of assets)f.put(name,'exact media bytes '+name);
+  const result=f.run();assert.equal(result.status,0,result.stderr);
+  for(const name of assets)assert.deepEqual(fs.readFileSync(path.join(f.root,'site-dist',name)),fs.readFileSync(path.join(f.root,name)));
+});
