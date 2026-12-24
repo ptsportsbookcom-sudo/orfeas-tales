@@ -5,7 +5,7 @@
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let pendingStart=null;
   let lang='en',active=-1,loadGeneration=0,videoGeneration=0,lastVideoTarget=-1,videoStarting=false,mediaError=false;
-  const copy={en:{play:'▶ Play story',pause:'Ⅱ Pause',replay:'↻ Replay story',start:'Press Play to begin.',waiting:'Loading narration…',end:'The end. Ready for another adventure?',panel:'Scene',of:'of',animated:'Animated',motion:'Play animations',read:'Read this part',intro:'Preview — all 29 panels animated.',jump:'Jump to a scene',quad:'Quad bikes',cerberus:'Cerberus',tiger:'The tiger',error:'The narration could not load. Press Play to retry.',videoError:'Showing the illustration while narration continues.',note:''},gr:{play:'▶ Ακρόαση',pause:'Ⅱ Παύση',replay:'↻ Ξανά από την αρχή',start:'Πάτησε Ακρόαση για να ξεκινήσει η ιστορία.',waiting:'Φόρτωση αφήγησης…',end:'Τέλος! Πάμε για άλλη μια περιπέτεια;',panel:'Σκηνή',of:'από',animated:'Κινούμενη εικόνα',motion:'Κινούμενες εικόνες',read:'Διάβασε αυτό το μέρος',intro:'Μία σκηνή κάθε φορά. Ακολούθησε την περιπέτεια.',jump:'Πήγαινε σε μια σκηνή',quad:'Οι γουρούνες',cerberus:'Ο Κέρβερος',tiger:'Η τίγρη',error:'Η αφήγηση δεν φορτώθηκε. Πάτησε Ακρόαση για νέα προσπάθεια.',videoError:'Η αφήγηση συνεχίζεται με την εικόνα.',note:'Το κείμενο είναι στα κοινά ελληνικά. Η ηχογράφηση είναι η αρχική κυπριακή αφήγηση.'}};
+  const copy={en:{play:'▶ Play story',pause:'Ⅱ Pause',replay:'↻ Replay story',start:'Press Play to begin.',waiting:'Loading narration…',end:'The end. Ready for another adventure?',panel:'Scene',of:'of',motion:'Play animations',read:'Read this part',intro:'Preview — all 29 panels animated.',jump:'Jump to a scene',quad:'Quad bikes',cerberus:'Cerberus',tiger:'The tiger',error:'The narration could not load. Press Play to retry.',videoError:'Showing the illustration while narration continues.',note:''},gr:{play:'▶ Ακρόαση',pause:'Ⅱ Παύση',replay:'↻ Ξανά από την αρχή',start:'Πάτησε Ακρόαση για να ξεκινήσει η ιστορία.',waiting:'Φόρτωση αφήγησης…',end:'Τέλος! Πάμε για άλλη μια περιπέτεια;',panel:'Σκηνή',of:'από',motion:'Κινούμενες εικόνες',read:'Διάβασε αυτό το μέρος',intro:'Μία σκηνή κάθε φορά. Ακολούθησε την περιπέτεια.',jump:'Πήγαινε σε μια σκηνή',quad:'Οι γουρούνες',cerberus:'Ο Κέρβερος',tiger:'Η τίγρη',error:'Η αφήγηση δεν φορτώθηκε. Πάτησε Ακρόαση για νέα προσπάθεια.',videoError:'Η αφήγηση συνεχίζεται με την εικόνα.',note:'Το κείμενο είναι στα κοινά ελληνικά. Η ηχογράφηση είναι η αρχική κυπριακή αφήγηση.'}};
   const text=()=>copy[lang],cues=()=>data.languages[lang].cues;
   const time=s=>Number.isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
   function status(s,error=false){$('status').textContent=s;$('status').classList.toggle('error',error);}
@@ -29,7 +29,7 @@
     still.src=panel.src;still.alt=panel.alt[lang];$('position').textContent=text().panel+' '+(index+1)+' '+text().of+' '+cues().length;
     $('prev').disabled=index===0;$('next').disabled=index===cues().length-1;
     $('scene-text').textContent=data.languages[lang].paragraphs.slice(cue.block,cues()[index+1]?.block||data.languages[lang].paragraphs.length).join('\n\n');
-    $('scene-badge').textContent=panel.animation&&$('motion').checked?text().animated:'';
+
     if(panel.animation&&$('motion').checked){video.muted=true;video.defaultMuted=true;video.src=panel.animation;video.poster=panel.src;video.preload='auto';video.load();}
     const next=cues()[index+1];if(next){const preload=new Image();preload.src=data.panels[next.panel-1].src;}
   }
