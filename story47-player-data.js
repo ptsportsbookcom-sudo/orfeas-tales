@@ -31,7 +31,8 @@ window.story47Player = {
         "en": "Cerberus guards the dark mountain cave.",
         "gr": "Ιστορία 47 — εικόνα 4"
       },
-      "animation": "story47/animations/web/s47p04.mp4"
+      "animation": "story47/animations/web/s47p04.mp4",
+      "loop": true
     },
     {
       "src": "story47/panels/s47p05.webp",
@@ -39,7 +40,8 @@ window.story47Player = {
         "en": "Rillas makes an urgent phone call.",
         "gr": "Ιστορία 47 — εικόνα 5"
       },
-      "animation": "story47/animations/web/s47p05.mp4"
+      "animation": "story47/animations/web/s47p05.mp4",
+      "loop": true
     },
     {
       "src": "story47/panels/s47p06.webp",
@@ -47,7 +49,8 @@ window.story47Player = {
         "en": "Theotokis hears about the three-headed dog.",
         "gr": "Ιστορία 47 — εικόνα 6"
       },
-      "animation": "story47/animations/web/s47p06.mp4"
+      "animation": "story47/animations/web/s47p06.mp4",
+      "loop": true
     },
     {
       "src": "story47/panels/s47p07.webp",
@@ -55,7 +58,8 @@ window.story47Player = {
         "en": "Theotokis researches an old book.",
         "gr": "Ιστορία 47 — εικόνα 7"
       },
-      "animation": "story47/animations/web/s47p07.mp4"
+      "animation": "story47/animations/web/s47p07.mp4",
+      "loop": true
     },
     {
       "src": "story47/panels/s47p08.webp",
@@ -111,7 +115,8 @@ window.story47Player = {
         "en": "Five mountains stand in front of the friends.",
         "gr": "Ιστορία 47 — εικόνα 14"
       },
-      "animation": "story47/animations/web/s47p14.mp4"
+      "animation": "story47/animations/web/s47p14.mp4",
+      "loop": true
     },
     {
       "src": "story47/panels/s47p15.webp",
@@ -159,7 +164,8 @@ window.story47Player = {
         "en": "The friends face the overnight challenge.",
         "gr": "Ιστορία 47 — εικόνα 20"
       },
-      "animation": "story47/animations/web/s47p20.mp4"
+      "animation": "story47/animations/web/s47p20.mp4",
+      "loop": true
     },
     {
       "src": "story47/panels/s47p21.webp",
@@ -207,7 +213,8 @@ window.story47Player = {
         "en": "The friends discover a valley full of flowers.",
         "gr": "Ιστορία 47 — εικόνα 26"
       },
-      "animation": "story47/animations/web/s47p26.mp4"
+      "animation": "story47/animations/web/s47p26.mp4",
+      "loop": true
     },
     {
       "src": "story47/panels/s47p27.webp",
