@@ -17,6 +17,7 @@
     if(pendingStart!==null||!clip||!$('motion').checked||mediaError){pauseVideo();video.classList.remove('ready');return;}
     const desired=Math.max(0,audio.currentTime-cue.start);
     if(!Number.isFinite(video.duration)||video.readyState<1)return;
+    if(video.readyState>=2)video.classList.add('ready');
     const target=Math.min(desired,Math.max(0,video.duration-.045));
     if(force||lastVideoTarget<0||Math.abs(video.currentTime-target)>.45){video.currentTime=target;lastVideoTarget=target;}
     if(audio.paused||audio.ended||desired>=video.duration-.045||document.hidden){pauseVideo();return;}
