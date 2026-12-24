@@ -3439,7 +3439,7 @@ storyImages[45] = [
 storyCardTextGr[45] = storyText[45].gr.text;
 
 // Story 46 — Save the Moon!
-audioFiles[46] = {"en":"story46/story46_en.mp3?v=1","gr":"story46/story46_gr.aac?v=1"};
+audioFiles[46] = {"en":"story46/story46_en.mp3?v=1","gr":"story46/story46_gr.m4a?v=1"};
 storyText[46] = {
   "en": {
     "title": "Save the Moon!",
@@ -3455,167 +3455,167 @@ storyText[46] = {
 storyImages[46] = [
   {
     "after": 3,
-    "src": "story46/panels/s46p01.webp",
+    "src": "story46/panels/web/s46p01.webp",
     "frameZoom": 1.049
   },
   {
     "after": 5,
-    "src": "story46/panels/s46p02.webp",
+    "src": "story46/panels/web/s46p02.webp",
     "frameZoom": 1.059
   },
   {
     "after": 13,
-    "src": "story46/panels/s46p03.webp",
+    "src": "story46/panels/web/s46p03.webp",
     "frameZoom": 1.062
   },
   {
     "after": 30,
-    "src": "story46/panels/s46p04.webp",
+    "src": "story46/panels/web/s46p04.webp",
     "frameZoom": 1
   },
   {
     "after": 32,
-    "src": "story46/panels/s46p05.webp",
+    "src": "story46/panels/web/s46p05.webp",
     "frameZoom": 1
   },
   {
     "after": 33,
-    "src": "story46/panels/s46p06.webp",
+    "src": "story46/panels/web/s46p06.webp",
     "frameZoom": 1.051
   },
   {
     "after": 36,
-    "src": "story46/panels/s46p07.webp",
+    "src": "story46/panels/web/s46p07.webp",
     "frameZoom": 1.052
   },
   {
     "after": 37,
-    "src": "story46/panels/s46p08.webp",
+    "src": "story46/panels/web/s46p08.webp",
     "frameZoom": 1.059
   },
   {
     "after": 37,
-    "src": "story46/panels/s46p09.webp",
+    "src": "story46/panels/web/s46p09.webp",
     "frameZoom": 1.053
   },
   {
     "after": 39,
-    "src": "story46/panels/s46p10.webp",
+    "src": "story46/panels/web/s46p10.webp",
     "frameZoom": 1.13
   },
   {
     "after": 40,
-    "src": "story46/panels/s46p11.webp",
+    "src": "story46/panels/web/s46p11.webp",
     "frameZoom": 1.057
   },
   {
     "after": 46,
-    "src": "story46/panels/s46p12.webp",
+    "src": "story46/panels/web/s46p12.webp",
     "frameZoom": 1.062
   },
   {
     "after": 47,
-    "src": "story46/panels/s46p13.webp",
+    "src": "story46/panels/web/s46p13.webp",
     "frameZoom": 1.062
   },
   {
     "after": 49,
-    "src": "story46/panels/s46p14.webp",
+    "src": "story46/panels/web/s46p14.webp",
     "frameZoom": 1
   },
   {
     "after": 54,
-    "src": "story46/panels/s46p15.webp",
+    "src": "story46/panels/web/s46p15.webp",
     "frameZoom": 1.074
   },
   {
     "after": 54,
-    "src": "story46/panels/s46p16.webp",
+    "src": "story46/panels/web/s46p16.webp",
     "frameZoom": 1.064
   },
   {
     "after": 54,
-    "src": "story46/panels/s46p17.webp",
+    "src": "story46/panels/web/s46p17.webp",
     "frameZoom": 1.133
   },
   {
     "after": 60,
-    "src": "story46/panels/s46p18.webp",
+    "src": "story46/panels/web/s46p18.webp",
     "frameZoom": 1.068
   },
   {
     "after": 61,
-    "src": "story46/panels/s46p19.webp",
+    "src": "story46/panels/web/s46p19.webp",
     "frameZoom": 1.059
   },
   {
     "after": 63,
-    "src": "story46/panels/s46p20.webp",
+    "src": "story46/panels/web/s46p20.webp",
     "frameZoom": 1.059
   },
   {
     "after": 64,
-    "src": "story46/panels/s46p21.webp",
+    "src": "story46/panels/web/s46p21.webp",
     "frameZoom": 1.059
   },
   {
     "after": 65,
-    "src": "story46/panels/s46p22.webp",
+    "src": "story46/panels/web/s46p22.webp",
     "frameZoom": 1.062
   },
   {
     "after": 68,
-    "src": "story46/panels/s46p23.webp",
+    "src": "story46/panels/web/s46p23.webp",
     "frameZoom": 1.057
   },
   {
     "after": 73,
-    "src": "story46/panels/s46p24.webp",
+    "src": "story46/panels/web/s46p24.webp",
     "frameZoom": 1.082
   },
   {
     "after": 81,
-    "src": "story46/panels/s46p25.webp",
+    "src": "story46/panels/web/s46p25.webp",
     "frameZoom": 1.059
   },
   {
     "after": 82,
-    "src": "story46/panels/s46p26.webp",
+    "src": "story46/panels/web/s46p26.webp",
     "frameZoom": 1.064
   },
   {
     "after": 84,
-    "src": "story46/panels/s46p27.webp",
+    "src": "story46/panels/web/s46p27.webp",
     "frameZoom": 1.059
   },
   {
     "after": 85,
-    "src": "story46/panels/s46p28.webp",
+    "src": "story46/panels/web/s46p28.webp",
     "frameZoom": 1.057
   },
   {
     "after": 95,
-    "src": "story46/panels/s46p29.webp",
+    "src": "story46/panels/web/s46p29.webp",
     "frameZoom": 1.062
   },
   {
     "after": 95,
-    "src": "story46/panels/s46p30.webp",
+    "src": "story46/panels/web/s46p30.webp",
     "frameZoom": 1.059
   },
   {
     "after": 96,
-    "src": "story46/panels/s46p31.webp",
+    "src": "story46/panels/web/s46p31.webp",
     "frameZoom": 1.061
   },
   {
     "after": 98,
-    "src": "story46/panels/s46p32.webp",
+    "src": "story46/panels/web/s46p32.webp",
     "frameZoom": 1.061
   },
   {
     "after": 98,
-    "src": "story46/panels/s46p33.webp",
+    "src": "story46/panels/web/s46p33.webp",
     "frameZoom": 1.051
   }
 ];

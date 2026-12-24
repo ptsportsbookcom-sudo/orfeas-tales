@@ -49,3 +49,14 @@ test('story player includes video and indexed audio while retaining legacy audio
 test('a linked player page cannot be silently omitted', () => {
   const f=fixture();f.put('app.js',"const page='story47.html?lang=en';");const r=f.run();assert.notEqual(r.status,0);assert.match(r.stderr,/Missing website dependency: story47.html/);
 });
+
+test('Story 46 reader includes its silent clips, still fallback and indexed narration', () => {
+  const f=fixture();
+  f.put('app.js',"const page='story46.html?lang=gr';");
+  f.put('story46.html','<script src="story46-player-data.js?v=1"></script>');
+  f.put('story46-player-data.js',"window.player={clip:'story46/animations/web/p01.mp4',still:'story46/panels/web/p01.webp',audio:'story46/narration.m4a'};");
+  const assets=['story46/animations/web/p01.mp4','story46/panels/web/p01.webp','story46/narration.m4a'];
+  for(const name of assets)f.put(name,'exact media bytes '+name);
+  const result=f.run();assert.equal(result.status,0,result.stderr);
+  for(const name of assets)assert.deepEqual(fs.readFileSync(path.join(f.root,'site-dist',name)),fs.readFileSync(path.join(f.root,name)));
+});
