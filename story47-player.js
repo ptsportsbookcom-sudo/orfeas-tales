@@ -10,6 +10,23 @@
   const time=s=>Number.isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
   function status(s,error=false){$('status').textContent=s;$('status').classList.toggle('error',error);}
   function cueAt(seconds){let i=0;while(i+1<cues().length&&cues()[i+1].start<=seconds+.001)i++;return i;}
+  let screenLock=null,wakeRequest=null,wakeGeneration=0;
+  const wantsScreenAwake=()=>!audio.paused&&!audio.ended&&!audio.error&&document.visibilityState==='visible';
+  function releaseScreenLock(){
+    wakeGeneration++;const lock=screenLock;screenLock=null;
+    if(lock&&!lock.released)Promise.resolve().then(()=>lock.release()).catch(()=>{});
+  }
+  function requestScreenLock(){
+    if(!navigator.wakeLock?.request||!wantsScreenAwake()||wakeRequest||(screenLock&&!screenLock.released))return;
+    const generation=wakeGeneration;
+    wakeRequest=Promise.resolve().then(()=>navigator.wakeLock.request('screen')).then(async lock=>{
+      if(generation!==wakeGeneration||!wantsScreenAwake()){await lock.release();return;}
+      screenLock=lock;lock.addEventListener('release',()=>{if(screenLock===lock)screenLock=null;});
+    }).catch(()=>{}).finally(()=>{
+      wakeRequest=null;
+      if(generation!==wakeGeneration&&wantsScreenAwake()&&!screenLock)requestScreenLock();
+    });
+  }
   function pauseVideo(){video.pause();videoStarting=false;}
   function resetVideo(){videoGeneration++;pauseVideo();video.classList.remove('ready');video.removeAttribute('src');video.load();lastVideoTarget=-1;mediaError=false;}
   function updateVideo(force=false){
@@ -62,11 +79,12 @@
   $('motion').checked=!reduced.matches;
   $('motion').addEventListener('change',()=>{const index=active;active=-1;showCue(index);updateVideo(true);});
   reduced.addEventListener('change',()=>{if(reduced.matches){$('motion').checked=false;const index=active;active=-1;showCue(index);}});
-  window.addEventListener('pagehide',()=>{audio.pause();pauseVideo();});
-  document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseVideo();else updateVideo(true);});
+  window.addEventListener('pagehide',()=>{audio.pause();pauseVideo();releaseScreenLock();});
+  window.addEventListener('pageshow',requestScreenLock);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){pauseVideo();releaseScreenLock();}else{updateVideo(true);requestScreenLock();}});
   audio.addEventListener('timeupdate',update);audio.addEventListener('seeked',()=>{update();updateVideo(true);});
-  audio.addEventListener('play',()=>{status('');update();updateVideo(true);});audio.addEventListener('pause',()=>{pauseVideo();update();});
-  audio.addEventListener('ended',()=>{pauseVideo();update();status(text().end);});audio.addEventListener('error',()=>status(text().error,true));
+  audio.addEventListener('play',()=>{status('');update();updateVideo(true);requestScreenLock();});audio.addEventListener('pause',()=>{pauseVideo();update();releaseScreenLock();});
+  audio.addEventListener('ended',()=>{pauseVideo();update();status(text().end);releaseScreenLock();});audio.addEventListener('error',()=>{status(text().error,true);releaseScreenLock();});
   audio.addEventListener('waiting',()=>{pauseVideo();status(text().waiting);});audio.addEventListener('playing',()=>{status('');updateVideo(true);});
   video.addEventListener('loadedmetadata',()=>updateVideo(true));video.addEventListener('loadeddata',()=>{if(!mediaError&&$('motion').checked){video.classList.add('ready');updateVideo(true);}});
   video.addEventListener('error',()=>{if(video.getAttribute('src')){mediaError=true;video.classList.remove('ready');status(text().videoError);}});
