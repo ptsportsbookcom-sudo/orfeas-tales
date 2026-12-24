@@ -171,58 +171,6 @@ window.story44Player = {
         "en": "The friends celebrate their victory.",
         "gr": "Οι φίλοι γιορτάζουν τη νίκη τους."
       }
-    },
-    {
-      "src": "story45/panels/web/s45p02.webp",
-      "animation": "story45/animations/web/s45p02.mp4",
-      "alt": {
-        "en": "Theotokis speaks on the phone.",
-        "gr": "Ο Θεοτόκης μιλά στο τηλέφωνο."
-      },
-      "loop": true
-    },
-    {
-      "src": "story47/panels/s47p09.webp",
-      "animation": "story47/animations/s47p09.mp4",
-      "alt": {
-        "en": "The boys ride their quad bikes to the jungle.",
-        "gr": "Τα αγόρια πηγαίνουν στη ζούγκλα με τις γουρούνες τους."
-      }
-    },
-    {
-      "src": "story44/panels/web/s44p15.webp",
-      "alt": {
-        "en": "Rillas stands in the defender’s way.",
-        "gr": "Ο Ρίλλας κλείνει τον δρόμο στον αντίπαλο."
-      }
-    },
-    {
-      "src": "story44/panels/web/s44p16.webp",
-      "alt": {
-        "en": "Theotokis draws the Diamond formation.",
-        "gr": "Ο Θεοτόκης σχεδιάζει το σύστημα Διαμάντι."
-      }
-    },
-    {
-      "src": "story44/panels/web/s44p21.webp",
-      "alt": {
-        "en": "Rillas offers to share the bananas.",
-        "gr": "Ο Ρίλλας προτείνει να μοιραστούν τις μπανάνες."
-      }
-    },
-    {
-      "src": "story44/panels/web/s44p22.webp",
-      "alt": {
-        "en": "King Kong agrees to share.",
-        "gr": "Ο Βασιλιάς Κονγκ συμφωνεί να τις μοιραστούν."
-      }
-    },
-    {
-      "src": "story44/panels/web/s44p23.webp",
-      "alt": {
-        "en": "The gorillas share bananas peacefully.",
-        "gr": "Οι γορίλλες μοιράζονται ήρεμα τις μπανάνες."
-      }
     }
   ],
   "languages": {
@@ -359,46 +307,10 @@ window.story44Player = {
           "start": 26.24
         },
         {
-          "id": "refuse-sharing",
-          "block": 10,
-          "panel": 2,
-          "start": 39.24
-        },
-        {
-          "id": "contest",
-          "block": 12,
-          "panel": 3,
-          "start": 48.98
-        },
-        {
-          "id": "first-phone",
-          "block": 16,
-          "panel": 22,
-          "start": 74.89
-        },
-        {
-          "id": "basketball-explained",
-          "block": 21,
-          "panel": 5,
-          "start": 99.66
-        },
-        {
           "id": "kong-agrees-to-play",
           "block": 25,
           "panel": 4,
           "start": 115.36
-        },
-        {
-          "id": "team-phone",
-          "block": 36,
-          "panel": 22,
-          "start": 152.54
-        },
-        {
-          "id": "quad-ride",
-          "block": 43,
-          "panel": 23,
-          "start": 186
         },
         {
           "id": "practice-court",
@@ -449,12 +361,6 @@ window.story44Player = {
           "start": 298.48
         },
         {
-          "id": "rules",
-          "block": 60,
-          "panel": 3,
-          "start": 308.2
-        },
-        {
           "id": "travelling",
           "block": 64,
           "panel": 12,
@@ -467,64 +373,16 @@ window.story44Player = {
           "start": 345.73
         },
         {
-          "id": "match-overshoot",
-          "block": 71,
-          "panel": 6,
-          "start": 382.32
-        },
-        {
           "id": "first-dunk",
           "block": 74,
           "panel": 14,
           "start": 405.26
         },
         {
-          "id": "screen-instructions",
-          "block": 75,
-          "panel": 16,
-          "start": 414.38
-        },
-        {
-          "id": "screen",
-          "block": 79,
-          "panel": 24,
-          "start": 438.16
-        },
-        {
-          "id": "first-three-pointer",
-          "block": 80,
-          "panel": 7,
-          "start": 451.08
-        },
-        {
-          "id": "half-time",
-          "block": 81,
-          "panel": 5,
-          "start": 457.22
-        },
-        {
-          "id": "second-dunk",
-          "block": 82,
-          "panel": 14,
-          "start": 462.38
-        },
-        {
           "id": "late-blocks",
           "block": 84,
           "panel": 15,
           "start": 475.26
-        },
-        {
-          "id": "son-dunk",
-          "block": 85,
-          "panel": 14,
-          "start": 484.18
-        },
-        {
-          "id": "diamond-plan",
-          "block": 86,
-          "panel": 25,
-          "start": 491.46
         },
         {
           "id": "equalizer",
@@ -545,12 +403,6 @@ window.story44Player = {
           "start": 573.46
         },
         {
-          "id": "final-shot",
-          "block": 99,
-          "panel": 7,
-          "start": 588.74
-        },
-        {
           "id": "winning-basket",
           "block": 99,
           "panel": 20,
@@ -561,30 +413,6 @@ window.story44Player = {
           "block": 100,
           "panel": 21,
           "start": 597.4
-        },
-        {
-          "id": "sharing-offer",
-          "block": 102,
-          "panel": 26,
-          "start": 609.46
-        },
-        {
-          "id": "wise-proposal",
-          "block": 103,
-          "panel": 3,
-          "start": 625.88
-        },
-        {
-          "id": "kong-accepts-sharing",
-          "block": 104,
-          "panel": 27,
-          "start": 634.44
-        },
-        {
-          "id": "ending",
-          "block": 106,
-          "panel": 28,
-          "start": 648.96
         }
       ]
     },
@@ -721,46 +549,10 @@ window.story44Player = {
           "start": 23.94
         },
         {
-          "id": "refuse-sharing",
-          "block": 10,
-          "panel": 2,
-          "start": 35.82
-        },
-        {
-          "id": "contest",
-          "block": 12,
-          "panel": 3,
-          "start": 43.08
-        },
-        {
-          "id": "first-phone",
-          "block": 16,
-          "panel": 22,
-          "start": 69.24
-        },
-        {
-          "id": "basketball-explained",
-          "block": 21,
-          "panel": 5,
-          "start": 87.96
-        },
-        {
           "id": "kong-agrees-to-play",
           "block": 25,
           "panel": 4,
           "start": 101.2
-        },
-        {
-          "id": "team-phone",
-          "block": 36,
-          "panel": 22,
-          "start": 126.64
-        },
-        {
-          "id": "quad-ride",
-          "block": 43,
-          "panel": 23,
-          "start": 153.36
         },
         {
           "id": "practice-court",
@@ -811,12 +603,6 @@ window.story44Player = {
           "start": 246.64
         },
         {
-          "id": "rules",
-          "block": 60,
-          "panel": 3,
-          "start": 261.1
-        },
-        {
           "id": "travelling",
           "block": 64,
           "panel": 12,
@@ -829,64 +615,16 @@ window.story44Player = {
           "start": 303.6
         },
         {
-          "id": "match-overshoot",
-          "block": 71,
-          "panel": 6,
-          "start": 331.3
-        },
-        {
           "id": "first-dunk",
           "block": 74,
           "panel": 14,
           "start": 350.44
         },
         {
-          "id": "screen-instructions",
-          "block": 75,
-          "panel": 16,
-          "start": 356.72
-        },
-        {
-          "id": "screen",
-          "block": 79,
-          "panel": 24,
-          "start": 375.8
-        },
-        {
-          "id": "first-three-pointer",
-          "block": 80,
-          "panel": 7,
-          "start": 389.12
-        },
-        {
-          "id": "half-time",
-          "block": 81,
-          "panel": 5,
-          "start": 393.88
-        },
-        {
-          "id": "second-dunk",
-          "block": 82,
-          "panel": 14,
-          "start": 403.04
-        },
-        {
           "id": "late-blocks",
           "block": 84,
           "panel": 15,
           "start": 414.98
-        },
-        {
-          "id": "son-dunk",
-          "block": 85,
-          "panel": 14,
-          "start": 422.8
-        },
-        {
-          "id": "diamond-plan",
-          "block": 86,
-          "panel": 25,
-          "start": 429.56
         },
         {
           "id": "equalizer",
@@ -907,12 +645,6 @@ window.story44Player = {
           "start": 501.74
         },
         {
-          "id": "final-shot",
-          "block": 99,
-          "panel": 7,
-          "start": 512.48
-        },
-        {
           "id": "winning-basket",
           "block": 99,
           "panel": 20,
@@ -923,30 +655,6 @@ window.story44Player = {
           "block": 100,
           "panel": 21,
           "start": 518.94
-        },
-        {
-          "id": "sharing-offer",
-          "block": 102,
-          "panel": 26,
-          "start": 527.3
-        },
-        {
-          "id": "wise-proposal",
-          "block": 103,
-          "panel": 3,
-          "start": 546.42
-        },
-        {
-          "id": "kong-accepts-sharing",
-          "block": 104,
-          "panel": 27,
-          "start": 552.82
-        },
-        {
-          "id": "ending",
-          "block": 106,
-          "panel": 28,
-          "start": 569.4
         }
       ]
     }
