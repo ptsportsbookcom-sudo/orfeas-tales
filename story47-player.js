@@ -3,9 +3,9 @@
   const data=window.story47Player,$=id=>document.getElementById(id);
   const audio=$('narration'),video=$('animation'),still=$('still'),slider=$('seek');
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-  let pendingStart=null,hadNativeFullscreen=false;
+  let pendingStart=null;
   let lang='en',active=-1,loadGeneration=0,videoGeneration=0,lastVideoTarget=-1,videoStarting=false,mediaError=false;
-  const copy={en:{play:'▶ Play story',pause:'Ⅱ Pause',replay:'↻ Replay story',start:'Press Play to begin.',waiting:'Loading narration…',end:'The end. Ready for another adventure?',panel:'Scene',of:'of',animated:'Animated',fullscreen:'⛶ Fullscreen',exit:'⛶ Exit fullscreen',motion:'Play animations',read:'Read this part',intro:'One scene at a time. Follow the adventure.',jump:'Jump to a scene',quad:'Quad bikes',cerberus:'Cerberus',tiger:'The tiger',error:'The narration could not load. Press Play to retry.',videoError:'Showing the illustration while narration continues.',note:''},gr:{play:'▶ Ακρόαση',pause:'Ⅱ Παύση',replay:'↻ Ξανά από την αρχή',start:'Πάτησε Ακρόαση για να ξεκινήσει η ιστορία.',waiting:'Φόρτωση αφήγησης…',end:'Τέλος! Πάμε για άλλη μια περιπέτεια;',panel:'Σκηνή',of:'από',animated:'Κινούμενη εικόνα',fullscreen:'⛶ Πλήρης οθόνη',exit:'⛶ Έξοδος',motion:'Κινούμενες εικόνες',read:'Διάβασε αυτό το μέρος',intro:'Μία σκηνή κάθε φορά. Ακολούθησε την περιπέτεια.',jump:'Πήγαινε σε μια σκηνή',quad:'Οι γουρούνες',cerberus:'Ο Κέρβερος',tiger:'Η τίγρη',error:'Η αφήγηση δεν φορτώθηκε. Πάτησε Ακρόαση για νέα προσπάθεια.',videoError:'Η αφήγηση συνεχίζεται με την εικόνα.',note:'Το κείμενο είναι στα κοινά ελληνικά. Η ηχογράφηση είναι η αρχική κυπριακή αφήγηση.'}};
+  const copy={en:{play:'▶ Play story',pause:'Ⅱ Pause',replay:'↻ Replay story',start:'Press Play to begin.',waiting:'Loading narration…',end:'The end. Ready for another adventure?',panel:'Scene',of:'of',animated:'Animated',motion:'Play animations',read:'Read this part',intro:'One scene at a time. Follow the adventure.',jump:'Jump to a scene',quad:'Quad bikes',cerberus:'Cerberus',tiger:'The tiger',error:'The narration could not load. Press Play to retry.',videoError:'Showing the illustration while narration continues.',note:''},gr:{play:'▶ Ακρόαση',pause:'Ⅱ Παύση',replay:'↻ Ξανά από την αρχή',start:'Πάτησε Ακρόαση για να ξεκινήσει η ιστορία.',waiting:'Φόρτωση αφήγησης…',end:'Τέλος! Πάμε για άλλη μια περιπέτεια;',panel:'Σκηνή',of:'από',animated:'Κινούμενη εικόνα',motion:'Κινούμενες εικόνες',read:'Διάβασε αυτό το μέρος',intro:'Μία σκηνή κάθε φορά. Ακολούθησε την περιπέτεια.',jump:'Πήγαινε σε μια σκηνή',quad:'Οι γουρούνες',cerberus:'Ο Κέρβερος',tiger:'Η τίγρη',error:'Η αφήγηση δεν φορτώθηκε. Πάτησε Ακρόαση για νέα προσπάθεια.',videoError:'Η αφήγηση συνεχίζεται με την εικόνα.',note:'Το κείμενο είναι στα κοινά ελληνικά. Η ηχογράφηση είναι η αρχική κυπριακή αφήγηση.'}};
   const text=()=>copy[lang],cues=()=>data.languages[lang].cues;
   const time=s=>Number.isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
   function status(s,error=false){$('status').textContent=s;$('status').classList.toggle('error',error);}
@@ -50,11 +50,10 @@
     $('intro').textContent=lang==='gr'?'Προεπισκόπηση — ο συγχρονισμός της κυπριακής αφήγησης χρειάζεται έλεγχο.':text().intro;$('text-label').textContent=text().read;$('text-note').textContent=text().note;$('motion-label').textContent=text().motion;
     $('jump-label').textContent=text().jump;document.querySelector('[data-jump="9"]').textContent=text().quad;document.querySelector('[data-jump="17"]').textContent=text().cerberus;document.querySelector('[data-jump="22"]').textContent=text().tiger;
     $('en').setAttribute('aria-pressed',String(lang==='en'));$('gr').setAttribute('aria-pressed',String(lang==='gr'));$('prev').setAttribute('aria-label',lang==='gr'?'Προηγούμενη σκηνή':'Previous scene');$('next').setAttribute('aria-label',lang==='gr'?'Επόμενη σκηνή':'Next scene');slider.setAttribute('aria-label',lang==='gr'?'Θέση στην ιστορία':'Story position');
-    const generation=++loadGeneration;pendingStart=initial?0:cues()[nextIndex].start;audio.src=data.languages[lang].audio;audio.onloadedmetadata=()=>{if(generation!==loadGeneration)return;audio.currentTime=pendingStart??0;pendingStart=null;update();updateVideo(true);if(wasPlaying)start();};audio.load();showCue(initial?0:nextIndex);update();status(text().start);updateFullscreen();
+    const generation=++loadGeneration;pendingStart=initial?0:cues()[nextIndex].start;audio.src=data.languages[lang].audio;audio.onloadedmetadata=()=>{if(generation!==loadGeneration)return;audio.currentTime=pendingStart??0;pendingStart=null;update();updateVideo(true);if(wasPlaying)start();};audio.load();showCue(initial?0:nextIndex);update();status(text().start);updatePictureFit();
   }
   function updatePictureFit(){const fit=$('player').classList.contains('fit-picture');$('picture-fit').textContent=lang==='gr'?(fit?'Γέμισμα εικόνας':'Ολόκληρη εικόνα'):(fit?'Fill picture':'Fit picture');}
   $('picture-fit').addEventListener('click',()=>{$('player').classList.toggle('fit-picture');updatePictureFit();});
-  function updateFullscreen(){updatePictureFit();const on=!!document.fullscreenElement||$('player').classList.contains('expanded');$('fullscreen').textContent=on?text().exit:text().fullscreen;$('fullscreen').setAttribute('aria-pressed',String(on));}
   $('play').addEventListener('click',toggle);$('prev').addEventListener('click',()=>jump(active-1));$('next').addEventListener('click',()=>jump(active+1));
   $('en').addEventListener('click',()=>{if(lang!=='en')changeLanguage('en');});$('gr').addEventListener('click',()=>{if(lang!=='gr')changeLanguage('gr');});
   slider.addEventListener('input',()=>{if(pendingStart!==null)pendingStart=Number(slider.value);else audio.currentTime=Number(slider.value);update();updateVideo(true);});
@@ -62,13 +61,6 @@
   $('motion').checked=!reduced.matches;
   $('motion').addEventListener('change',()=>{const index=active;active=-1;showCue(index);updateVideo(true);});
   reduced.addEventListener('change',()=>{if(reduced.matches){$('motion').checked=false;const index=active;active=-1;showCue(index);}});
-  function collapsePlayer(){ $('player').classList.remove('expanded');document.body.classList.remove('player-expanded');updateFullscreen(); }
-  $('fullscreen').addEventListener('click',async()=>{
-    if(document.fullscreenElement||$('player').classList.contains('expanded')){try{if(document.fullscreenElement)await document.exitFullscreen();}catch{}collapsePlayer();}
-    else{$('player').classList.add('expanded');document.body.classList.add('player-expanded');try{if($('player').requestFullscreen){await $('player').requestFullscreen();hadNativeFullscreen=true;}}catch{}updateFullscreen();}
-  });
-  document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&hadNativeFullscreen){hadNativeFullscreen=false;collapsePlayer();}else updateFullscreen();});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.fullscreenElement)collapsePlayer();});
   window.addEventListener('pagehide',()=>{audio.pause();pauseVideo();});
   document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseVideo();else updateVideo(true);});
   audio.addEventListener('timeupdate',update);audio.addEventListener('seeked',()=>{update();updateVideo(true);});
