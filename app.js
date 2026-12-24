@@ -554,9 +554,9 @@ function showComicFromStory() {
 
 // ── WATCH & LISTEN ───────────────────────────────────────────
 function showWatchAndListen(storyId, options = {}) {
-  if (Number(storyId) === 47 && !options.classic) {
-    const language = (currentLang && currentLang[47]) === 'gr' ? 'gr' : 'en';
-    location.href = 'story47.html?lang=' + language;
+  if ([46,47].includes(Number(storyId)) && !options.classic) {
+    const language = (currentLang && currentLang[storyId]) === 'gr' ? 'gr' : 'en';
+    location.href = (Number(storyId) === 46 ? 'story46.html' : 'story47.html') + '?lang=' + language;
     return;
   }
   walStoryId = storyId;
@@ -874,9 +874,9 @@ document.addEventListener('click', function (e) {
 });
 
 // The dedicated Story 47 player retains an immediate classic-reader escape.
-if (initialPage === 'comic' && initialStoryId === 47) {
-  currentLang[47] = initialParams.get('lang') === 'gr' ? 'gr' : 'en';
+if (initialPage === 'comic' && [46,47].includes(initialStoryId)) {
+  currentLang[initialStoryId] = initialParams.get('lang') === 'gr' ? 'gr' : 'en';
   const classic = initialParams.get('classic') === '1';
-  showWatchAndListen(47, {classic});
-  if (classic) history.replaceState({orfeasPage:'comic',storyId:47}, '', 'index.html?page=comic&story=47&classic=1&lang=' + currentLang[47]);
+  showWatchAndListen(initialStoryId, {classic});
+  if (classic) history.replaceState({orfeasPage:'comic',storyId:initialStoryId}, '', 'index.html?page=comic&story=' + initialStoryId + '&classic=1&lang=' + currentLang[initialStoryId]);
 }
