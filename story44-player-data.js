@@ -8,7 +8,8 @@ window.story44Player = {
       "alt": {
         "en": "The giant banana tree between the two homes.",
         "gr": "Η τεράστια μπανανιά ανάμεσα στα δύο σπίτια."
-      }
+      },
+      "loop": true
     },
     {
       "src": "story44/panels/animated/s44a02.webp",
@@ -40,7 +41,8 @@ window.story44Player = {
       "alt": {
         "en": "The jungle basketball court.",
         "gr": "Το γήπεδο μπάσκετ στη ζούγκλα."
-      }
+      },
+      "loop": true
     },
     {
       "src": "story44/panels/animated/s44a06.webp",
@@ -176,7 +178,8 @@ window.story44Player = {
       "alt": {
         "en": "Theotokis speaks on the phone.",
         "gr": "Ο Θεοτόκης μιλά στο τηλέφωνο."
-      }
+      },
+      "loop": true
     },
     {
       "src": "story47/panels/s47p09.webp",

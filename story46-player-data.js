@@ -35,7 +35,8 @@ window.story46Player = {
         "en": "rillas refuses to go",
         "gr": "Ο Ρίλλας αρνείται να πάει."
       },
-      "animation": "story46/animations/web/s46p06.mp4"
+      "animation": "story46/animations/web/s46p06.mp4",
+      "loop": true
     },
     {
       "src": "story46/panels/web/s46p07.webp",
@@ -71,7 +72,8 @@ window.story46Player = {
         "en": "theotokis has a plan",
         "gr": "Ο Θεοτόκης έχει μια ιδέα."
       },
-      "animation": "story46/animations/web/s46p10.mp4"
+      "animation": "story46/animations/web/s46p10.mp4",
+      "loop": true
     },
     {
       "src": "story46/panels/web/s46p12.webp",
@@ -89,7 +91,8 @@ window.story46Player = {
         "en": "rillas eats bananas",
         "gr": "Ο Ρίλλας τρώει μπανάνες."
       },
-      "animation": "story46/animations/web/s46p12.mp4"
+      "animation": "story46/animations/web/s46p12.mp4",
+      "loop": true
     },
     {
       "src": "story46/panels/web/s46p15.webp",
@@ -107,7 +110,8 @@ window.story46Player = {
         "en": "valley trap ready",
         "gr": "Η παγίδα στην κοιλάδα είναι έτοιμη."
       },
-      "animation": "story46/animations/web/s46p15.mp4"
+      "animation": "story46/animations/web/s46p15.mp4",
+      "loop": true
     },
     {
       "src": "story46/panels/web/s46p18.webp",

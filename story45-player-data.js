@@ -15,7 +15,8 @@ window.story45Player = {
         "en": "Theotokis answers the phone.",
         "gr": "Ο Θεοτόκης απαντά στο τηλέφωνο."
       },
-      "animation": "story45/animations/web/s45p02.mp4"
+      "animation": "story45/animations/web/s45p02.mp4",
+      "loop": true
     },
     {
       "src": "story45/panels/web/s45p03.webp",
@@ -191,7 +192,8 @@ window.story45Player = {
         "en": "The boys know they are heroes.",
         "gr": "Τα αγόρια ξέρουν ότι είναι ήρωες."
       },
-      "animation": "story45/animations/web/s45p24.mp4"
+      "animation": "story45/animations/web/s45p24.mp4",
+      "loop": true
     }
   ],
   "languages": {
