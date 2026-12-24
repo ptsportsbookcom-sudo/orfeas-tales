@@ -9,7 +9,7 @@
   const text=()=>copy[lang],cues=()=>data.languages[lang].cues;
   const time=s=>Number.isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
   function status(s,error=false){$('status').textContent=s;$('status').classList.toggle('error',error);}
-  function cueAt(seconds){let i=0;while(i+1<cues().length&&cues()[i+1].start<=seconds)i++;return i;}
+  function cueAt(seconds){let i=0;while(i+1<cues().length&&cues()[i+1].start<=seconds+.001)i++;return i;}
   function pauseVideo(){video.pause();videoStarting=false;}
   function resetVideo(){videoGeneration++;pauseVideo();video.classList.remove('ready');video.removeAttribute('src');video.load();lastVideoTarget=-1;mediaError=false;}
   function updateVideo(force=false){
