@@ -12,3 +12,7 @@
 
 #picture-fit{position:absolute;right:.65rem;bottom:.65rem;background:#141123df;font-size:.8rem;padding:.3rem .6rem;min-height:44px}
 #player.fit-picture #still,#player.fit-picture #animation{object-fit:contain;transform:none}
+
+/* Preserve the established site wordmark. */
+.brand{font-family:"Cinzel",serif;font-size:1.1rem;font-weight:700;color:#ffd700;letter-spacing:4px;text-transform:uppercase;white-space:nowrap}.brand span{color:#8888aa;font-size:.9em}
+@media(max-width:600px){.brand{font-size:.9rem;letter-spacing:2px}}
