@@ -3191,7 +3191,7 @@ storyImages[43] = [
 storyCardTextGr[43] = storyText[43].gr.text;
 
 // Story 44 — Basketball for the Banana Tree!
-audioFiles[44] = {"en":"story44/story44_en.mp3?v=1","gr":"story44/story44_gr.aac?v=1"};
+audioFiles[44] = {"en":"story44/story44_en.mp3?v=1","gr":"story44/story44_gr.m4a?v=1"};
 storyText[44] = {
   "en": {
     "title": "Basketball for the Banana Tree!",
@@ -3207,95 +3207,95 @@ storyText[44] = {
 storyImages[44] = [
   {
     "after": 1,
-    "src": "story44/panels/s44p01.webp"
+    "src": "story44/panels/web/s44p01.webp"
   },
   {
     "after": 4,
-    "src": "story44/panels/s44p02.webp"
+    "src": "story44/panels/web/s44p02.webp"
   },
   {
     "after": 9,
-    "src": "story44/panels/s44p03.webp"
+    "src": "story44/panels/web/s44p03.webp"
   },
   {
     "after": 21,
-    "src": "story44/panels/s44p04.webp"
+    "src": "story44/panels/web/s44p04.webp"
   },
   {
     "after": 34,
-    "src": "story44/panels/s44p05.webp"
+    "src": "story44/panels/web/s44p05.webp"
   },
   {
     "after": 45,
-    "src": "story44/panels/s44p06.webp"
+    "src": "story44/panels/web/s44p06.webp"
   },
   {
     "after": 48,
-    "src": "story44/panels/s44p07.webp"
+    "src": "story44/panels/web/s44p07.webp"
   },
   {
     "after": 51,
-    "src": "story44/panels/s44p08.webp"
+    "src": "story44/panels/web/s44p08.webp"
   },
   {
     "after": 54,
-    "src": "story44/panels/s44p09.webp"
+    "src": "story44/panels/web/s44p09.webp"
   },
   {
     "after": 57,
-    "src": "story44/panels/s44p10.webp"
+    "src": "story44/panels/web/s44p10.webp"
   },
   {
     "after": 58,
-    "src": "story44/panels/s44p11.webp"
+    "src": "story44/panels/web/s44p11.webp"
   },
   {
     "after": 64,
-    "src": "story44/panels/s44p12.webp"
+    "src": "story44/panels/web/s44p12.webp"
   },
   {
     "after": 67,
-    "src": "story44/panels/s44p13.webp"
+    "src": "story44/panels/web/s44p13.webp"
   },
   {
     "after": 74,
-    "src": "story44/panels/s44p14.webp"
+    "src": "story44/panels/web/s44p14.webp"
   },
   {
     "after": 79,
-    "src": "story44/panels/s44p15.webp"
+    "src": "story44/panels/web/s44p15.webp"
   },
   {
     "after": 88,
-    "src": "story44/panels/s44p16.webp"
+    "src": "story44/panels/web/s44p16.webp"
   },
   {
     "after": 91,
-    "src": "story44/panels/s44p17.webp"
+    "src": "story44/panels/web/s44p17.webp"
   },
   {
     "after": 97,
-    "src": "story44/panels/s44p18.webp"
+    "src": "story44/panels/web/s44p18.webp"
   },
   {
     "after": 99,
-    "src": "story44/panels/s44p19.webp"
+    "src": "story44/panels/web/s44p19.webp"
   },
   {
     "after": 100,
-    "src": "story44/panels/s44p20.webp"
+    "src": "story44/panels/web/s44p20.webp"
   },
   {
     "after": 102,
-    "src": "story44/panels/s44p21.webp"
+    "src": "story44/panels/web/s44p21.webp"
   },
   {
     "after": 104,
-    "src": "story44/panels/s44p22.webp"
+    "src": "story44/panels/web/s44p22.webp"
   },
   {
     "after": 106,
-    "src": "story44/panels/s44p23.webp"
+    "src": "story44/panels/web/s44p23.webp"
   }
 ];
 storyCardTextGr[44] = storyText[44].gr.text;

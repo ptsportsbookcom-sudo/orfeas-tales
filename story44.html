@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Basketball for the Banana Tree! — Orfeas Tales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="story44-player.css?v=c8486bf7cbc5">
+  <script defer src="story44-player-data.js?v=925cddbabf8a"></script>
+  <script defer src="story44-player.js?v=fb2f7a43f252"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span>★</span> ORFEAS TALES <span>★</span></a>
+    <span class="preview-label">Story 44</span>
+    <nav aria-label="Narration language"><button id="en" aria-pressed="true">English</button><button id="gr" aria-pressed="false" lang="el">Ελληνικά</button></nav>
+  </header>
+  <main>
+    <div class="heading"><h1 id="title">Basketball for the Banana Tree!</h1><p id="intro">One scene at a time. Follow the adventure.</p></div>
+    <section id="player" aria-label="Story player">
+      <div id="stage" tabindex="0" aria-label="Current story illustration">
+        <img id="still" src="story44/panels/animated/s44a01.webp" alt="A giant banana tree grows between two jungle homes.">
+        <video id="animation" muted playsinline preload="none" aria-hidden="true" disablepictureinpicture></video>
+        <button id="picture-fit" type="button">Fit picture</button>
+      </div>
+      <div class="player-bottom">
+        <div class="timeline"><span id="elapsed">0:00</span><input id="seek" type="range" min="0" max="100" value="0" step="0.05" aria-label="Story position"><span id="duration">0:00</span></div>
+        <div class="transport">
+          <div class="step-buttons"><button id="prev" aria-label="Previous scene">◀</button><button id="play" class="play">▶ Play story</button><button id="next" aria-label="Next scene">▶</button></div>
+          <span id="position" aria-live="polite"></span>
+        </div>
+        <p id="status" role="status">Press Play to begin.</p>
+      </div>
+    </section>
+    <div class="reader-links"><a id="back-stories" href="index.html?page=stories">← Back to Stories</a><a id="classic-reader" href="index.html?page=comic&amp;story=44&amp;classic=1&amp;lang=en">Classic reader</a></div>
+    <section class="extras" aria-label="Story options">
+      <div class="jump-list"><span id="jump-label">Jump to a scene</span><button data-jump="practice-court">Practice</button><button data-jump="match-arrival">The match</button><button data-jump="final-timeout">Final play</button></div>
+      <label class="animation-option"><input id="motion" type="checkbox" checked> <span id="motion-label">Play animations</span></label>
+      <details><summary id="text-label">Read this part</summary><p id="scene-text"></p><p id="text-note" class="subtle"></p></details>
+    </section>
+  </main>
+  <audio id="narration" preload="metadata"></audio>
+</body>
+</html>
