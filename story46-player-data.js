@@ -216,6 +216,23 @@ window.story46Player = {
         "gr": "Οι φίλοι γιορτάζουν που έσωσαν το φεγγάρι."
       },
       "animation": "story46/animations/web/s46p29.mp4"
+    },
+    {
+      "id": "quad-ride",
+      "src": "story47/panels/s47p09.webp",
+      "alt": {
+        "en": "Aristotelis and Theotokis ride their quad bikes to the jungle.",
+        "gr": "Ο Αριστοτέλης και ο Θεοτόκης πηγαίνουν στη ζούγκλα με τις γουρούνες τους."
+      },
+      "animation": "story47/animations/s47p09.mp4"
+    },
+    {
+      "id": "jungle-warning",
+      "src": "story46/panels/web/s46p04.webp",
+      "alt": {
+        "en": "Rillas in the jungle as the boys warn their friends.",
+        "gr": "Ο Ρίλλας στη ζούγκλα, καθώς τα αγόρια προειδοποιούν τους φίλους τους."
+      }
     }
   ],
   "languages": {
@@ -342,6 +359,16 @@ window.story46Player = {
           "block": 10,
           "panel": 3,
           "start": 62.96
+        },
+        {
+          "block": 18,
+          "panel": 25,
+          "start": 100.54
+        },
+        {
+          "block": 20,
+          "panel": 26,
+          "start": 111.57
         },
         {
           "block": 30,
@@ -573,6 +600,16 @@ window.story46Player = {
           "block": 10,
           "panel": 3,
           "start": 61.24
+        },
+        {
+          "block": 18,
+          "panel": 25,
+          "start": 98.9
+        },
+        {
+          "block": 20,
+          "panel": 26,
+          "start": 105.42
         },
         {
           "block": 30,
