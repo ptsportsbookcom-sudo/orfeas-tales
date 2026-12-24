@@ -6,56 +6,64 @@ window.story47Player = {
       "alt": {
         "en": "Rilaki rests in bed while his parents look after him.",
         "gr": "Ιστορία 47 — εικόνα 1"
-      }
+      },
+      "animation": "story47/animations/web/s47p01.mp4"
     },
     {
       "src": "story47/panels/s47p02.webp",
       "alt": {
         "en": "Rillas and Rilena ask wise Old Evripidis for help.",
         "gr": "Ιστορία 47 — εικόνα 2"
-      }
+      },
+      "animation": "story47/animations/web/s47p02.mp4"
     },
     {
       "src": "story47/panels/s47p03.webp",
       "alt": {
         "en": "Old Evripidis examines Rilaki.",
         "gr": "Ιστορία 47 — εικόνα 3"
-      }
+      },
+      "animation": "story47/animations/web/s47p03.mp4"
     },
     {
       "src": "story47/panels/s47p04.webp",
       "alt": {
         "en": "Cerberus guards the dark mountain cave.",
         "gr": "Ιστορία 47 — εικόνα 4"
-      }
+      },
+      "animation": "story47/animations/web/s47p04.mp4"
     },
     {
       "src": "story47/panels/s47p05.webp",
       "alt": {
         "en": "Rillas makes an urgent phone call.",
         "gr": "Ιστορία 47 — εικόνα 5"
-      }
+      },
+      "animation": "story47/animations/web/s47p05.mp4"
     },
     {
       "src": "story47/panels/s47p06.webp",
       "alt": {
         "en": "Theotokis hears about the three-headed dog.",
         "gr": "Ιστορία 47 — εικόνα 6"
-      }
+      },
+      "animation": "story47/animations/web/s47p06.mp4"
     },
     {
       "src": "story47/panels/s47p07.webp",
       "alt": {
         "en": "Theotokis researches an old book.",
         "gr": "Ιστορία 47 — εικόνα 7"
-      }
+      },
+      "animation": "story47/animations/web/s47p07.mp4"
     },
     {
       "src": "story47/panels/s47p08.webp",
       "alt": {
         "en": "The boys draw a map for their journey.",
         "gr": "Ιστορία 47 — εικόνα 8"
-      }
+      },
+      "animation": "story47/animations/web/s47p08.mp4"
     },
     {
       "src": "story47/panels/s47p09.webp",
@@ -70,49 +78,56 @@ window.story47Player = {
       "alt": {
         "en": "The friends prepare to leave Rillas’s home.",
         "gr": "Ιστορία 47 — εικόνα 10"
-      }
+      },
+      "animation": "story47/animations/web/s47p10.mp4"
     },
     {
       "src": "story47/panels/s47p11.webp",
       "alt": {
         "en": "The friends cross the jungle at night.",
         "gr": "Ιστορία 47 — εικόνα 11"
-      }
+      },
+      "animation": "story47/animations/web/s47p11.mp4"
     },
     {
       "src": "story47/panels/s47p12.webp",
       "alt": {
         "en": "Thick boots protect their feet from scorpions.",
         "gr": "Ιστορία 47 — εικόνα 12"
-      }
+      },
+      "animation": "story47/animations/web/s47p12.mp4"
     },
     {
       "src": "story47/panels/s47p13.webp",
       "alt": {
         "en": "The friends cross the hot desert.",
         "gr": "Ιστορία 47 — εικόνα 13"
-      }
+      },
+      "animation": "story47/animations/web/s47p13.mp4"
     },
     {
       "src": "story47/panels/s47p14.webp",
       "alt": {
         "en": "Five mountains stand in front of the friends.",
         "gr": "Ιστορία 47 — εικόνα 14"
-      }
+      },
+      "animation": "story47/animations/web/s47p14.mp4"
     },
     {
       "src": "story47/panels/s47p15.webp",
       "alt": {
         "en": "The friends try to find the correct cave.",
         "gr": "Ιστορία 47 — εικόνα 15"
-      }
+      },
+      "animation": "story47/animations/web/s47p15.mp4"
     },
     {
       "src": "story47/panels/s47p16.webp",
       "alt": {
         "en": "A stone bounces back out of the cave onto Rillas’s head.",
         "gr": "Ιστορία 47 — εικόνα 16"
-      }
+      },
+      "animation": "story47/animations/web/s47p16.mp4"
     },
     {
       "src": "story47/panels/s47p17.webp",
@@ -127,28 +142,32 @@ window.story47Player = {
       "alt": {
         "en": "Cerberus sets the riddle while the boys think.",
         "gr": "Ιστορία 47 — εικόνα 18"
-      }
+      },
+      "animation": "story47/animations/web/s47p18.mp4"
     },
     {
       "src": "story47/panels/s47p19.webp",
       "alt": {
         "en": "Aristotelis answers the riddle.",
         "gr": "Ιστορία 47 — εικόνα 19"
-      }
+      },
+      "animation": "story47/animations/web/s47p19.mp4"
     },
     {
       "src": "story47/panels/s47p20.webp",
       "alt": {
         "en": "The friends face the overnight challenge.",
         "gr": "Ιστορία 47 — εικόνα 20"
-      }
+      },
+      "animation": "story47/animations/web/s47p20.mp4"
     },
     {
       "src": "story47/panels/s47p21.webp",
       "alt": {
         "en": "The friends prepare a stone fort.",
         "gr": "Ιστορία 47 — εικόνα 21"
-      }
+      },
+      "animation": "story47/animations/web/s47p21.mp4"
     },
     {
       "src": "story47/panels/s47p22.webp",
@@ -163,49 +182,56 @@ window.story47Player = {
       "alt": {
         "en": "A rhinoceros charges the strong stone wall.",
         "gr": "Ιστορία 47 — εικόνα 23"
-      }
+      },
+      "animation": "story47/animations/web/s47p23.mp4"
     },
     {
       "src": "story47/panels/s47p24.webp",
       "alt": {
         "en": "Rillas protects the boys from the gorillas.",
         "gr": "Ιστορία 47 — εικόνα 24"
-      }
+      },
+      "animation": "story47/animations/web/s47p24.mp4"
     },
     {
       "src": "story47/panels/s47p25.webp",
       "alt": {
         "en": "Cerberus congratulates the friends the next morning.",
         "gr": "Ιστορία 47 — εικόνα 25"
-      }
+      },
+      "animation": "story47/animations/web/s47p25.mp4"
     },
     {
       "src": "story47/panels/s47p26.webp",
       "alt": {
         "en": "The friends discover a valley full of flowers.",
         "gr": "Ιστορία 47 — εικόνα 26"
-      }
+      },
+      "animation": "story47/animations/web/s47p26.mp4"
     },
     {
       "src": "story47/panels/s47p27.webp",
       "alt": {
         "en": "The friends find the tiny red Flower of Life.",
         "gr": "Ιστορία 47 — εικόνα 27"
-      }
+      },
+      "animation": "story47/animations/web/s47p27.mp4"
     },
     {
       "src": "story47/panels/s47p28.webp",
       "alt": {
         "en": "The friends show Cerberus the flower.",
         "gr": "Ιστορία 47 — εικόνα 28"
-      }
+      },
+      "animation": "story47/animations/web/s47p28.mp4"
     },
     {
       "src": "story47/panels/s47p29.webp",
       "alt": {
         "en": "Rilaki recovers and the friends celebrate.",
         "gr": "Ιστορία 47 — εικόνα 29"
-      }
+      },
+      "animation": "story47/animations/web/s47p29.mp4"
     }
   ],
   "languages": {
