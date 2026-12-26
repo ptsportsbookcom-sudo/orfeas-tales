@@ -7,7 +7,7 @@
   })).sort((a, b) => b.id - a.id);
   const pageSize = 12;
   const pages = Math.max(1, Math.ceil(cards.length / pageSize));
-  let page = 1, order = 'newest', language = 'en';
+  let page = 1, order = 'newest', language = 'en', renderedOrder = null;
   const copy = {
     en: {order: 'Story order', newest: 'Newest first', oldest: 'Oldest first', previous: 'Previous', next: 'Next', navigation: 'Story pages', page: 'Page', of: 'of', stories: 'Stories'},
     gr: {order: 'Σειρά ιστοριών', newest: 'Νεότερες πρώτα', oldest: 'Παλαιότερες πρώτα', previous: 'Προηγούμενη', next: 'Επόμενη', navigation: 'Σελίδες ιστοριών', page: 'Σελίδα', of: 'από', stories: 'Ιστορίες'}
@@ -26,9 +26,12 @@
   function render() {
     const text = copy[language], ordered = orderedCards();
     const first = (page - 1) * pageSize;
+    if (renderedOrder !== order) {
+      ordered.forEach(card => list.appendChild(card.element));
+      renderedOrder = order;
+    }
     ordered.forEach((card, index) => {
       card.element.hidden = index < first || index >= first + pageSize;
-      list.appendChild(card.element);
     });
     document.getElementById('stories-range').textContent = text.stories + ' ' + range(page, ordered) + ' ' + text.of + ' ' + cards.length;
     document.getElementById('stories-order-label').textContent = text.order;
