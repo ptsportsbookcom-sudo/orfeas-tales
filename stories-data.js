@@ -3785,7 +3785,7 @@ storyImages[47] = [
 storyCardTextGr[47] = storyText[47].gr.text;
 
 // Story 48 — Protector Robot!
-audioFiles[48] = {"en":"story48/story48_en.mp3","gr":"story48/story48_gr.m4a"};
+audioFiles[48] = {"en":"story48/story48_en.mp3?v=title-477336d55c53","gr":"story48/story48_gr.m4a"};
 storyText[48] = {
   "en": {
     "title": "Protector Robot!",
