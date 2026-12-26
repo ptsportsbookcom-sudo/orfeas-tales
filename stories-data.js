@@ -3783,3 +3783,140 @@ storyImages[47] = [
   }
 ];
 storyCardTextGr[47] = storyText[47].gr.text;
+
+// Story 48 — Protector Robot!
+audioFiles[48] = {"en":"story48/story48_en.mp3","gr":"story48/story48_gr.m4a"};
+storyText[48] = {
+  "en": {
+    "title": "Protector Robot!",
+    "textFile": "story48/story48_en.txt?v=1",
+    "text": "A giant alien mantis attacks Aphrodite just as Arxigeena is about to have her baby! Arxigeas must gather one hundred soldiers, remember the magic words and become Protector Robot to save his family and his planet."
+  },
+  "gr": {
+    "title": "Προστάτης Ρομπότ!",
+    "textFile": "story48/story48_gr.txt?v=1",
+    "text": "Ένα τεράστιο εξωγήινο αλογάκι της Παναγίας επιτίθεται στην Αφροδίτη, την ώρα που η Αρχηγένα ετοιμάζεται να γεννήσει! Ο Αρχηγέας πρέπει να συγκεντρώσει εκατό στρατιώτες, να θυμηθεί τα μαγικά λόγια και να γίνει Προστάτης Ρομπότ για να σώσει την οικογένεια και τον πλανήτη του."
+  }
+};
+storyImages[48] = [
+  {
+    "after": 0,
+    "src": "story48/panels/s48p04.webp"
+  },
+  {
+    "after": 6,
+    "src": "story48/panels/s48p05.webp"
+  },
+  {
+    "after": 12,
+    "src": "story48/panels/s48p06.webp"
+  },
+  {
+    "after": 15,
+    "src": "story48/panels/s48p07.webp"
+  },
+  {
+    "after": 18,
+    "src": "story48/panels/s48p08.webp"
+  },
+  {
+    "after": 22,
+    "src": "story48/panels/s48p09.webp"
+  },
+  {
+    "after": 31,
+    "src": "story48/panels/s48p10.webp"
+  },
+  {
+    "after": 34,
+    "src": "story48/panels/s48p01.webp"
+  },
+  {
+    "after": 35,
+    "src": "story48/panels/s48p11.webp"
+  },
+  {
+    "after": 37,
+    "src": "story48/panels/s48p12.webp"
+  },
+  {
+    "after": 43,
+    "src": "story48/panels/s48p13.webp"
+  },
+  {
+    "after": 45,
+    "src": "story48/panels/s48p14.webp"
+  },
+  {
+    "after": 46,
+    "src": "story48/panels/s48p15.webp"
+  },
+  {
+    "after": 52,
+    "src": "story48/panels/s48p03.webp"
+  },
+  {
+    "after": 59,
+    "src": "story48/panels/s48p16.webp"
+  },
+  {
+    "after": 60,
+    "src": "story48/panels/s48p17.webp"
+  },
+  {
+    "after": 68,
+    "src": "story48/panels/s48p18.webp"
+  },
+  {
+    "after": 70,
+    "src": "story48/panels/s48p19.webp"
+  },
+  {
+    "after": 75,
+    "src": "story48/panels/s48p20.webp"
+  },
+  {
+    "after": 79,
+    "src": "story48/panels/s48p21.webp"
+  },
+  {
+    "after": 81,
+    "src": "story48/panels/s48p22.webp"
+  },
+  {
+    "after": 82,
+    "src": "story48/panels/s48p23.webp"
+  },
+  {
+    "after": 85,
+    "src": "story48/panels/s48p24.webp"
+  },
+  {
+    "after": 86,
+    "src": "story48/panels/s48p25.webp"
+  },
+  {
+    "after": 89,
+    "src": "story48/panels/s48p26.webp"
+  },
+  {
+    "after": 90,
+    "src": "story48/panels/s48p27.webp"
+  },
+  {
+    "after": 92,
+    "src": "story48/panels/s48p28.webp"
+  },
+  {
+    "after": 99,
+    "src": "story48/panels/s48p29.webp"
+  },
+  {
+    "after": 103,
+    "src": "story48/panels/s48p30.webp"
+  }
+];
+storyCardTextGr[48] = storyText[48].gr.text;
+characters.find(c=>c.id===14).unlocked = true;
+characters.find(c=>c.id===14).desc = "Arxigeas and Arxigeena’s daughter, born in Story 48 after Protector Robot saves Aphrodite. Her name honours the family’s friends on Earth. Geas and Eas are her older brothers.";
+characterTextGr[14].desc = "Η κόρη του Αρχηγέα και της Αρχηγένας, που γεννιέται στην Ιστορία 48, αφού ο Προστάτης Ρομπότ σώσει την Αφροδίτη. Το όνομά της τιμά τους φίλους της οικογένειας στη Γη. Ο Γέας και ο Έας είναι οι μεγαλύτεροι αδελφοί της.";

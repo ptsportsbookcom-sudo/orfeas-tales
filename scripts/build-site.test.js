@@ -5,6 +5,17 @@ const os = require('node:os');
 const path = require('node:path');
 const {spawnSync} = require('node:child_process');
 
+test('Story 48 includes its animation, fallback and both narrations in the published closure', () => {
+  const f=fixture();
+  f.put('app.js',"const page='story48.html?lang=gr';");
+  f.put('story48.html','<script src="story48-player-data.js?v=1"></script>');
+  f.put('story48-player-data.js',"window.player={clip:'story48/animations/web/s48p04.mp4',still:'story48/panels/s48p04.webp',en:'story48/story48_en.mp3',gr:'story48/story48_gr.m4a'};");
+  const assets=['story48/animations/web/s48p04.mp4','story48/panels/s48p04.webp','story48/story48_en.mp3','story48/story48_gr.m4a'];
+  for(const name of assets)f.put(name,'exact media bytes '+name);
+  const result=f.run();assert.equal(result.status,0,result.stderr);
+  for(const name of assets)assert.deepEqual(fs.readFileSync(path.join(f.root,'site-dist',name)),fs.readFileSync(path.join(f.root,name)));
+});
+
 function fixture() {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'orfeas-build-'));
   fs.mkdirSync(path.join(root, 'scripts'));
