@@ -25,6 +25,7 @@ function getUrlForPage(name, options = {}) {
     if (name === 'story-reader' && options.storyId) url.searchParams.set('story', String(options.storyId));
     else if (name !== 'story-reader') url.searchParams.delete('story');
   }
+  window.orfeasStoriesBrowser?.applyUrl(url, name);
   return url.pathname + url.search + url.hash;
 }
 
@@ -49,6 +50,7 @@ function showPage(name, options = {}) {
   closeNav();
   window.scrollTo(0, 0);
   currentPageName = name;
+  if (name === 'stories') window.orfeasStoriesBrowser?.render();
   if (options.updateHistory !== false && previousPageName !== name) {
     history.pushState({ orfeasPage: name, storyId: options.storyId || null }, '', getUrlForPage(name, options));
   }
@@ -71,6 +73,7 @@ window.addEventListener('popstate', e => {
     ? new URLSearchParams(location.search).get('page')
     : 'home';
   const targetPage = e.state?.orfeasPage || fallbackPage;
+  if (targetPage === 'stories') window.orfeasStoriesBrowser?.restore();
   beforePageChange(targetPage);
   showPage(targetPage, { updateHistory: false, storyId: e.state?.storyId || null });
   if (targetPage === 'story-reader') renderStoryReaderFromRoute(e.state?.storyId);
@@ -209,6 +212,7 @@ function setCardLang(storyId, lang, btn) {
 
   const pageHeading = document.querySelector('#page-stories .page-header h2');
   const pageIntro = document.querySelector('#page-stories .page-header p');
+  window.orfeasStoriesBrowser?.setLanguage(lang);
   if (pageHeading) pageHeading.textContent = isGreek ? 'ΙΣΤΟΡΙΕΣ' : 'STORIES';
   if (pageIntro) pageIntro.textContent = isGreek ? 'Επικές ιστορίες από τον κόσμο του Ορφέα — νέες περιπέτειες έρχονται σύντομα' : 'Epic tales from the Orfeas universe — new episodes coming soon';
 }

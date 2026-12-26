@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="styles.css?v=73871458235876">
 </head>
 <body>
 
@@ -97,9 +97,14 @@
 ══════════════════════════════ -->
 <div class="page" id="page-stories">
   <div class="page-header">
-    <h2>STORIES</h2>
+    <h2 id="stories-heading" tabindex="-1">STORIES</h2>
     <p>Epic tales from the Orfeas universe — new episodes coming soon</p>
   </div>
+  <div class="stories-browser">
+    <div class="stories-order"><label id="stories-order-label" for="stories-order">Story order</label><select id="stories-order"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></div>
+    <p id="stories-range" role="status" aria-live="polite"></p>
+  </div>
+  <nav id="stories-pagination-top" class="stories-pagination" aria-label="Story pages"></nav>
   <div class="stories-list">
 
     <!-- Story 1 — UNLOCKED -->
@@ -1036,6 +1041,7 @@
       </div>
     </div>
   </div>
+  <nav id="stories-pagination-bottom" class="stories-pagination" aria-label="Story pages"></nav>
 </div>
 
 <!-- ══════════════════════════════
@@ -1863,8 +1869,9 @@
 <audio id="audio-el" preload="none"></audio>
 
 <script src="https://code.responsivevoice.org/responsivevoice.js?key=FREE"></script>
-<script src="stories-data.js?v=137288481096118"></script>
-<script src="app.js?v=233862719394381"></script>
+<script src="stories-data.js?v=115422019833570"></script>
+<script defer src="stories-browser.js?v=845f8b434465"></script>
+<script src="app.js?v=3504858048001"></script>
 <script src="story13-compat.js?v=1"></script>
 </body>
 </html>

@@ -256,8 +256,8 @@ window.story48Player = {
   "languages": {
     "en": {
       "title": "Protector Robot!",
-      "audio": "story48/story48_en.mp3",
-      "duration": 671.21175,
+      "audio": "story48/story48_en.mp3?v=title-477336d55c53",
+      "duration": 671.538542,
       "paragraphs": [
         "Protector Robot!",
         "Once upon a time, our friend Arxigeas called Theotokis. He was very, very stressed.",
@@ -379,169 +379,169 @@ window.story48Player = {
           "id": "p5",
           "panel": 2,
           "block": 7,
-          "start": 33.2437
+          "start": 33.570491
         },
         {
           "id": "p6",
           "panel": 3,
           "block": 13,
-          "start": 56.5478
+          "start": 56.874591
         },
         {
           "id": "p7",
           "panel": 4,
           "block": 16,
-          "start": 82.7558
+          "start": 83.082591
         },
         {
           "id": "p8",
           "panel": 5,
           "block": 19,
-          "start": 111.8678
+          "start": 112.194591
         },
         {
           "id": "p9",
           "panel": 6,
           "block": 23,
-          "start": 127.2038
+          "start": 127.530591
         },
         {
           "id": "p10",
           "panel": 7,
           "block": 32,
-          "start": 163.4918
+          "start": 163.818591
         },
         {
           "id": "p1",
           "panel": 8,
           "block": 35,
-          "start": 186.0278
+          "start": 186.354591
         },
         {
           "id": "p11",
           "panel": 9,
           "block": 36,
-          "start": 193.7798
+          "start": 194.106591
         },
         {
           "id": "p12",
           "panel": 10,
           "block": 38,
-          "start": 216.3158
+          "start": 216.642591
         },
         {
           "id": "p13",
           "panel": 11,
           "block": 44,
-          "start": 253.8038
+          "start": 254.130591
         },
         {
           "id": "p14",
           "panel": 12,
           "block": 46,
-          "start": 270.3637
+          "start": 270.690491
         },
         {
           "id": "p15",
           "panel": 13,
           "block": 47,
-          "start": 285.0517
+          "start": 285.378491
         },
         {
           "id": "p3",
           "panel": 14,
           "block": 53,
-          "start": 313.2517
+          "start": 313.578491
         },
         {
           "id": "p16",
           "panel": 15,
           "block": 60,
-          "start": 341.1397
+          "start": 341.466491
         },
         {
           "id": "p17",
           "panel": 16,
           "block": 61,
-          "start": 349.0838
+          "start": 349.410591
         },
         {
           "id": "p18",
           "panel": 17,
           "block": 69,
-          "start": 388.8037
+          "start": 389.130491
         },
         {
           "id": "p19",
           "panel": 18,
           "block": 71,
-          "start": 405.2197
+          "start": 405.546491
         },
         {
           "id": "p20",
           "panel": 19,
           "block": 76,
-          "start": 421.2037
+          "start": 421.530491
         },
         {
           "id": "p21",
           "panel": 20,
           "block": 80,
-          "start": 447.1477
+          "start": 447.474491
         },
         {
           "id": "p22",
           "panel": 21,
           "block": 82,
-          "start": 459.9877
+          "start": 460.314491
         },
         {
           "id": "p23",
           "panel": 22,
           "block": 83,
-          "start": 471.2197
+          "start": 471.546491
         },
         {
           "id": "p24",
           "panel": 23,
           "block": 86,
-          "start": 493.9237
+          "start": 494.250491
         },
         {
           "id": "p25",
           "panel": 24,
           "block": 87,
-          "start": 504.7717
+          "start": 505.098491
         },
         {
           "id": "p26",
           "panel": 25,
           "block": 90,
-          "start": 535.9717
+          "start": 536.298491
         },
         {
           "id": "p27",
           "panel": 26,
           "block": 91,
-          "start": 550.8277
+          "start": 551.154491
         },
         {
           "id": "p28",
           "panel": 27,
           "block": 93,
-          "start": 568.4917
+          "start": 568.818491
         },
         {
           "id": "p29",
           "panel": 28,
           "block": 100,
-          "start": 606.5797
+          "start": 606.906491
         },
         {
           "id": "p30",
           "panel": 29,
           "block": 104,
-          "start": 638.5717
+          "start": 638.898491
         }
       ]
     },

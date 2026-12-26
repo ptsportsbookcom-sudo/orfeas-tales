@@ -1253,3 +1253,21 @@ body.comic-fullscreen .planet {
 .story-illustration-frame .story-illustration {
   max-width: none; margin: 0; border-radius: 0; box-shadow: none;
 }
+
+/* Story browsing: retain the existing purple/gold cards and typography. */
+.story-card[hidden], .stories-pagination[hidden] { display: none; }
+#stories-heading { scroll-margin-top: 110px; }
+.stories-browser, .stories-pagination { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+.stories-browser { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+.stories-order { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.stories-order label, #stories-range, .stories-page-position { color: var(--text-dim); font-size: .85rem; }
+.stories-order select { font: inherit; color: var(--text); background: var(--bg2); border: 1px solid rgba(168,85,247,.5); border-radius: 10px; padding: 10px 12px; min-height: 44px; }
+.stories-pagination { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
+.stories-pagination button { min-width: 44px; min-height: 44px; border: 1px solid rgba(168,85,247,.45); border-radius: 10px; color: var(--text); background: var(--bg2); font: inherit; font-weight: 700; cursor: pointer; }
+.stories-pagination button[aria-current=page] { color: var(--bg); background: var(--gold); border-color: var(--gold); }
+.stories-pagination button:disabled { opacity: .35; cursor: default; }
+.stories-pagination button:focus-visible, .stories-order select:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.stories-page-position { flex-basis: 100%; text-align: center; margin-top: 4px; }
+#page-stories .stories-list { padding-bottom: 24px; }
+#stories-pagination-bottom { padding-bottom: 70px; }
+@media (max-width: 420px) { .stories-browser { gap: 12px; } .stories-order { width: 100%; justify-content: space-between; } }
