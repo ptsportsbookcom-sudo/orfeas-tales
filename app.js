@@ -611,9 +611,9 @@ function showComicFromStory() {
 
 // ── WATCH & LISTEN ───────────────────────────────────────────
 function showWatchAndListen(storyId, options = {}) {
-  if ([44,45,46,47,48].includes(Number(storyId)) && !options.classic) {
+  if ([1,44,45,46,47,48].includes(Number(storyId)) && !options.classic) {
     const language = (currentLang && currentLang[storyId]) === 'gr' ? 'gr' : 'en';
-    location.href = ({44:'story44.html',45:'story45.html',46:'story46.html',47:'story47.html',48:'story48.html'})[Number(storyId)] + '?lang=' + language;
+    location.href = ({1:'story1.html',44:'story44.html',45:'story45.html',46:'story46.html',47:'story47.html',48:'story48.html'})[Number(storyId)] + '?lang=' + language;
     return;
   }
   walStoryId = storyId;
@@ -931,7 +931,7 @@ document.addEventListener('click', function (e) {
 });
 
 // The dedicated Story 47 player retains an immediate classic-reader escape.
-if (initialPage === 'comic' && [44,45,46,47,48].includes(initialStoryId)) {
+if (initialPage === 'comic' && [1,44,45,46,47,48].includes(initialStoryId)) {
   currentLang[initialStoryId] = initialParams.get('lang') === 'gr' ? 'gr' : 'en';
   const classic = initialParams.get('classic') === '1';
   showWatchAndListen(initialStoryId, {classic});

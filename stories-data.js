@@ -3925,3 +3925,55 @@ storyCardTextGr[48] = storyText[48].gr.text;
 characters.find(c=>c.id===14).unlocked = true;
 characters.find(c=>c.id===14).desc = "Arxigeas and Arxigeena’s daughter, born in Story 48 after Protector Robot saves Aphrodite. Her name honours the family’s friends on Earth. Geas and Eas are her older brothers.";
 characterTextGr[14].desc = "Η κόρη του Αρχηγέα και της Αρχηγένας, που γεννιέται στην Ιστορία 48, αφού ο Προστάτης Ρομπότ σώσει την Αφροδίτη. Το όνομά της τιμά τους φίλους της οικογένειας στη Γη. Ο Γέας και ο Έας είναι οι μεγαλύτεροι αδελφοί της.";
+
+// Story 1 — supplied animated illustrations, 2026-12-27.
+storyImages[1] = [
+  {
+    "after": 1,
+    "src": "story1/panels/animated-20261227/s01p01.webp"
+  },
+  {
+    "after": 4,
+    "src": "story1/panels/animated-20261227/s01p02.webp"
+  },
+  {
+    "after": 5,
+    "src": "story1/panels/animated-20261227/s01p03.webp"
+  },
+  {
+    "after": 7,
+    "src": "story1/panels/animated-20261227/s01p04.webp"
+  },
+  {
+    "after": 9,
+    "src": "story1/panels/animated-20261227/s01p05.webp"
+  },
+  {
+    "after": 12,
+    "src": "story1/panels/animated-20261227/s01p06.webp"
+  },
+  {
+    "after": 14,
+    "src": "story1/panels/animated-20261227/s01p07.webp"
+  },
+  {
+    "after": 19,
+    "src": "story1/panels/animated-20261227/s01p08.webp"
+  },
+  {
+    "after": 27,
+    "src": "story1/panels/animated-20261227/s01p09.webp"
+  },
+  {
+    "after": 28,
+    "src": "story1/panels/animated-20261227/s01p10.webp"
+  },
+  {
+    "after": 35,
+    "src": "story1/panels/animated-20261227/s01p11.webp"
+  },
+  {
+    "after": 38,
+    "src": "story1/panels/animated-20261227/s01p12.webp"
+  }
+];
