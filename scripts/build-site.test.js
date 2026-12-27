@@ -91,3 +91,19 @@ test('Story 44 reader includes its silent clips, still fallback and indexed narr
   const result=f.run();assert.equal(result.status,0,result.stderr);
   for(const name of assets)assert.deepEqual(fs.readFileSync(path.join(f.root,'site-dist',name)),fs.readFileSync(path.join(f.root,name)));
 });
+
+
+test('Story 1 animated player publishes all twelve clips and stills with both approved narrations', () => {
+  const f=fixture();
+  f.put('app.js',"const page='story1.html?lang=gr';");
+  f.put('story1.html','<script src="story1-player-data.js?v=1"></script>');
+  const panels=Array.from({length:12},(_,i)=>({animation:'story1/animations/web/p'+(i+1)+'.mp4',src:'story1/panels/new/p'+(i+1)+'.webp'}));
+  const languages={en:{audio:'story1/latest-en.mp3?v=approved'},gr:{audio:'story1/latest-gr.mp3?v=approved'}};
+  f.put('story1-player-data.js','window.player='+JSON.stringify({panels,languages})+';');
+  const assets=[...panels.flatMap(p=>[p.animation,p.src]),languages.en.audio.split('?')[0],languages.gr.audio.split('?')[0]];
+  assets.forEach(name=>f.put(name,'exact approved bytes '+name));
+  f.put('story1/animations/original.mp4','large untouched source');
+  const result=f.run();assert.equal(result.status,0,result.stderr);
+  assets.forEach(name=>assert.deepEqual(fs.readFileSync(path.join(f.root,'site-dist',name)),fs.readFileSync(path.join(f.root,name))));
+  assert.equal(fs.existsSync(path.join(f.root,'site-dist/story1/animations/original.mp4')),false);
+});
