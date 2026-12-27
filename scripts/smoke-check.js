@@ -276,6 +276,31 @@ checkSyntax("stories-data.js");
 checkSyntax("app.js");
 const storyData = loadStoryData();
 checkIndex(storyData);
+
+// Reject zero-filled files and blank text before publication.
+function checkReadableStoryText(data) {
+  if (!data || !data.storyText) return;
+  for (const [storyId, languages] of Object.entries(data.storyText)) {
+    for (const lang of ["en", "gr"]) {
+      const story = languages[lang];
+      if (!story) continue;
+      if (typeof story.title !== "string" || !story.title.trim() || /\u0000/.test(story.title)) {
+        fail("Story " + storyId + " " + lang + " title is blank or zero-filled.");
+      }
+      let text = story.text;
+      if (story.textFile) {
+        const file = stripVersion(story.textFile);
+        if (!exists(file)) { fail("Missing story text: " + file); continue; }
+        text = read(file);
+      }
+      if (typeof text !== "string" || !text.trim() || /\u0000/.test(text)) {
+        fail("Story " + storyId + " " + lang + " text is blank or zero-filled.");
+      }
+    }
+  }
+}
+
+checkReadableStoryText(storyData);
 checkStoryData(storyData);
 checkApp();
 checkVercelConfig();
