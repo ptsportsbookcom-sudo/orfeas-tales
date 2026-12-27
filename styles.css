@@ -1271,3 +1271,18 @@ body.comic-fullscreen .planet {
 #page-stories .stories-list { padding-bottom: 24px; }
 #stories-pagination-bottom { padding-bottom: 70px; }
 @media (max-width: 420px) { .stories-browser { gap: 12px; } .stories-order { width: 100%; justify-content: space-between; } }
+
+/* Music picker */
+  .music-controls { display: flex; align-items: center; gap: 6px; }
+  .music-options { position: relative; }
+  .music-options summary { cursor: pointer; color: var(--text-dim); border: 1px solid rgba(255,255,255,0.15); border-radius: 20px; padding: 8px 10px; font-size: 0.75rem; list-style: none; white-space: nowrap; }
+  .music-options summary::-webkit-details-marker { display: none; }
+  .music-options[open] summary { color: var(--gold); }
+  .music-panel { position: absolute; right: 0; top: calc(100% + 14px); width: min(260px, calc(100vw - 40px)); padding: 18px; border: 1px solid rgba(123,47,255,0.4); border-radius: 14px; background: #10102b; box-shadow: 0 12px 32px rgba(0,0,0,0.4); }
+  .music-panel label { display: block; margin-bottom: 8px; font-size: 0.8rem; color: var(--text); }
+  .music-panel select { width: 100%; padding: 10px; margin-bottom: 18px; border-radius: 8px; background: #1c183c; color: var(--text); border: 1px solid rgba(255,255,255,0.25); font: inherit; }
+  .music-panel input { width: 100%; accent-color: var(--gold); }
+  .music-panel output { float: right; color: var(--gold); }
+  .music-panel p { margin: 12px 0 0; font-size: 0.75rem; color: var(--text-dim); line-height: 1.5; }
+  .music-controls :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  @media (max-width: 540px) { .music-options summary span { display: none; } }
