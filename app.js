@@ -228,9 +228,7 @@ function fmtTime(s) {
 const bgMusic = document.getElementById('bg-music');
 const musicTracks = {
   pyre: 'music/The Pyre.mp3?v=2',
-  original: 'background_music.mp3',
-  amazing: 'music/amazing-mutopia.mp3',
-  community: 'music/community-video-game-music.mp3',
+  original: 'background_music.mp3',  community: 'music/community-video-game-music.mp3',
   magic: 'music/magic-space.mp3',
   galaxy: 'music/mesmerizing-galaxy-loop.mp3'
 };
