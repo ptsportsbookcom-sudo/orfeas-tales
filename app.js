@@ -226,24 +226,79 @@ function fmtTime(s) {
 
 // ── BACKGROUND MUSIC ─────────────────────────────────────────
 const bgMusic = document.getElementById('bg-music');
-bgMusic.volume = 0.35;
-let musicPlaying = false;
+const musicTracks = {
+  pyre: 'music/The Pyre.mp3?v=2',
+  original: 'background_music.mp3',
+  amazing: 'music/amazing-mutopia.mp3',
+  community: 'music/community-video-game-music.mp3',
+  magic: 'music/magic-space.mp3',
+  galaxy: 'music/mesmerizing-galaxy-loop.mp3'
+};
+const musicTrack = document.getElementById('musicTrack');
+const musicVolume = document.getElementById('musicVolume');
+const musicStatus = document.getElementById('musicStatus');
+let savedMusic = {};
+try { savedMusic = JSON.parse(localStorage.getItem('orfeas-music')) || {}; } catch (_) {}
+musicTrack.value = Object.hasOwn(musicTracks, savedMusic.track) ? savedMusic.track : 'pyre';
+musicVolume.value = Number.isFinite(savedMusic.volume) ? Math.max(0, Math.min(100, savedMusic.volume)) : 35;
+bgMusic.src = musicTracks[musicTrack.value];
+bgMusic.volume = Number(musicVolume.value) / 100;
+document.getElementById('musicVolumeValue').textContent = `${musicVolume.value}%`;
+
+function saveMusicPreferences() {
+  try { localStorage.setItem('orfeas-music', JSON.stringify({ track: musicTrack.value, volume: Number(musicVolume.value) })); } catch (_) {}
+}
+
+function updateMusicButton() {
+  const btn = document.getElementById('musicBtn');
+  const playing = !bgMusic.paused;
+  btn.classList.toggle('playing', playing);
+  btn.innerHTML = playing ? '🔊 <span class="music-label">On</span>' : '🎵 <span class="music-label">Music</span>';
+  btn.title = playing ? 'Pause background music' : 'Play background music';
+  btn.setAttribute('aria-label', btn.title);
+  btn.setAttribute('aria-pressed', String(playing));
+}
+
+function playMusic() {
+  bgMusic.play().then(() => {
+    musicStatus.textContent = `Playing: ${musicTrack.selectedOptions[0].textContent}`;
+  }).catch(() => {
+    musicStatus.textContent = 'Unable to play this track. Try another track or press play again.';
+    updateMusicButton();
+  });
+}
+bgMusic.addEventListener('play', updateMusicButton);
+bgMusic.addEventListener('pause', updateMusicButton);
+bgMusic.addEventListener('error', () => {
+  musicStatus.textContent = 'This track could not be loaded. Please choose another.';
+  updateMusicButton();
+});
+musicTrack.addEventListener('change', () => {
+  const resume = !bgMusic.paused;
+  bgMusic.src = musicTracks[musicTrack.value];
+  saveMusicPreferences();
+  updateMusicButton();
+  musicStatus.textContent = `Selected: ${musicTrack.selectedOptions[0].textContent}`;
+  if (resume) playMusic();
+});
+musicVolume.addEventListener('input', () => {
+  bgMusic.volume = Number(musicVolume.value) / 100;
+  document.getElementById('musicVolumeValue').textContent = `${musicVolume.value}%`;
+  saveMusicPreferences();
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') document.getElementById('musicOptions').open = false;
+});
+document.addEventListener('click', event => {
+  if (!event.target.closest('.music-controls')) document.getElementById('musicOptions').open = false;
+});
 
 function toggleMusic() {
-  const btn = document.getElementById('musicBtn');
-  if (musicPlaying) {
+  if (!bgMusic.paused) {
     bgMusic.pause();
-    musicPlaying = false;
-    btn.classList.remove('playing');
-    btn.innerHTML = '🎵 <span class="music-label">Music</span>';
-    btn.title = 'Play background music';
+    musicStatus.textContent = 'Music paused.';
   } else {
-    bgMusic.play().then(() => {
-      musicPlaying = true;
-      btn.classList.add('playing');
-      btn.innerHTML = '🔊 <span class="music-label">On</span>';
-      btn.title = 'Stop background music';
-    }).catch(() => {});
+    playMusic();
   }
 }
 

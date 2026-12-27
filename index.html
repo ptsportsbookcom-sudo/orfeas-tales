@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=73871458235876">
+  <link rel="stylesheet" href="styles.css?v=2026122701">
 </head>
 <body>
 
@@ -27,7 +27,26 @@
     <button class="header-nav-btn" data-action="show-page" data-page="stories">Stories</button>
     <button class="header-nav-btn" data-action="show-page" data-page="characters">Characters</button>
   </div>
-  <button class="music-btn" id="musicBtn" data-action="toggle-music" title="Toggle background music">🎵 <span class="music-label">Music</span></button>
+  <div class="music-controls">
+    <button class="music-btn" id="musicBtn" data-action="toggle-music" title="Play background music" aria-label="Play background music" aria-pressed="false">🎵 <span class="music-label">Music</span></button>
+    <details class="music-options" id="musicOptions">
+      <summary aria-label="Music options" title="Music options">♫ <span>Options</span></summary>
+      <div class="music-panel">
+        <label for="musicTrack">Background music</label>
+        <select id="musicTrack">
+          <option value="pyre">The Pyre</option>
+          <option value="original">Original theme</option>
+          <option value="amazing">Amazing — piano</option>
+          <option value="community">Community Video Game Music</option>
+          <option value="magic">Magic Space</option>
+          <option value="galaxy">Mesmerizing Galaxy Loop</option>
+        </select>
+        <label for="musicVolume">Volume <output id="musicVolumeValue">35%</output></label>
+        <input id="musicVolume" type="range" min="0" max="100" value="35">
+        <p id="musicStatus" role="status" aria-live="polite">Choose a track, then press play.</p>
+      </div>
+    </details>
+  </div>
 </header>
 <audio id="bg-music" src="music/The Pyre.mp3?v=2" loop preload="none"></audio>
 
@@ -1871,7 +1890,7 @@
 <script src="https://code.responsivevoice.org/responsivevoice.js?key=FREE"></script>
 <script src="stories-data.js?v=115422019833570"></script>
 <script defer src="stories-browser.js?v=c4481547008a"></script>
-<script src="app.js?v=3504858048001"></script>
+<script src="app.js?v=2026122701"></script>
 <script src="story13-compat.js?v=1"></script>
 </body>
 </html>
