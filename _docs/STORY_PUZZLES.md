@@ -2,6 +2,8 @@
 
 Every fresh opening of a story, including reloads and stories previously unlocked by v1, offers a new optional puzzle. There are no persistent story unlocks. Pause, resume and language changes within the current reader do not interrupt narration. Parents can still disable puzzles, and children can use hints or skip.
 
+Classic readers retain the story number in their URL and initialize that story on reload or history navigation, so reopening an older reader also reaches the fresh puzzle gate.
+
 The model provides six types: existing addition with totals up to 20, 33 original bilingual clue riddles, repeating picture patterns, counting boards, category-based odd-one-out questions, and picture matching. There are 65 translated picture symbols across animals, fruit, vehicles, instruments, sky, nature and everyday objects. Questions avoid the last 24 questions, the previous type and recently featured pictures. Category questions use three different pictures from one category and one from another, instead of duplicating the same icon.
 
 `story-puzzle-model.js` contains the question bank and pure generation logic. `story-puzzles.js` renders the interface and handles the entry gate. A synchronous continuation flag allows the same opening callback to finish without recursively asking another question; it is cleared immediately afterward. The old session unlock key is ignored. Recent questions use `orfeas-puzzles-recent-v2`; the parent setting retains `orfeas-story-puzzles`. Puzzles also work in memory when storage is unavailable.

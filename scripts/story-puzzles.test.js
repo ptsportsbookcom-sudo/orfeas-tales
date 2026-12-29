@@ -32,3 +32,14 @@ test('riddles, patterns, counts and category questions have unambiguous translat
 test('random boundaries keep every question solvable',()=>{
  for(const value of [0,.2,.4,.55,.75,.999999]){const p=makePuzzle({random:()=>value});assert(p.options.length>=3);assert.equal(p.options.filter(o=>o.correct).length,1);}
 });
+test('classic story URLs keep the story number through reload and history navigation',()=>{
+ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+ const source=fs.readFileSync(path.join(__dirname,'../app.js'),'utf8'),start=source.indexOf('function getUrlForPage('),end=source.indexOf('// Call this before showPage()',start);
+ assert(start>=0&&end>start);const context={URL,location:{href:'https://example.test/index.html?page=stories'},window:{}};vm.createContext(context);
+ vm.runInContext(source.slice(start,end)+';globalThis.makeUrl=getUrlForPage;',context);
+ assert.equal(new URL(context.makeUrl('comic',{storyId:13}),'https://example.test').searchParams.get('story'),'13');
+ context.location.href='https://example.test/index.html?page=comic&story=13';
+ assert.equal(new URL(context.makeUrl('comic'),'https://example.test').searchParams.get('story'),'13');
+ assert.equal(new URL(context.makeUrl('story-reader',{storyId:9}),'https://example.test').searchParams.get('story'),'9');
+ assert.equal(new URL(context.makeUrl('stories'),'https://example.test').searchParams.has('story'),false);
+});
