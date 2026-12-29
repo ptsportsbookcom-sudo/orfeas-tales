@@ -96,7 +96,7 @@
   function init(){
     const host=doc.querySelector('#sideNav')||doc.querySelector('.extras');
     if(host){const item=settings(language()),footer=host.querySelector('.nav-footer');host.insertBefore(item,footer);}
-    const direct=global.location.pathname.match(/\/story(1|44|45|46|47|48)\.html$/);
+    const direct=global.location.pathname.match(/\/story(\d+)\.html$/);
     if(direct)api.gate(Number(direct[1]),language(),()=>doc.getElementById('play')?.focus());
   }
   if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',init,{once:true});else init();

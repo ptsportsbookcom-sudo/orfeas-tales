@@ -6,6 +6,8 @@ Three randomized types are available: addition with totals up to 20, matching pi
 
 Text and classic readers call the gate before opening. Dedicated animated readers gate on their own page, so the root card redirect does not produce a second puzzle. Both English and Greek are supported.
 
+New standalone `storyN.html` pages should include the versioned puzzle script and stylesheet, as the existing animated readers do. Their story number is recognized automatically.
+
 Approval is shared between reading and watching the same story in the current tab session, using `sessionStorage` key `orfeas-puzzles-passed-v1`. Reloading, language changes and resuming do not ask again. A new tab session can offer fresh puzzles. If session storage is unavailable, the gate fails open so stories stay accessible. Browser Back cancels a pending gate without opening the abandoned story.
 
 Parents can turn puzzles off in the main menu or the story options. The switch is also available within a puzzle; disabling it opens the story. The setting is stored as `orfeas-story-puzzles` in local storage. Recent question identifiers, not personal information, are stored in `orfeas-puzzles-recent-v1`.
