@@ -1286,3 +1286,7 @@ body.comic-fullscreen .planet {
   .music-panel p { margin: 12px 0 0; font-size: 0.75rem; color: var(--text-dim); line-height: 1.5; }
   .music-controls :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
   @media (max-width: 540px) { .music-options summary span { display: none; } }
+
+/* New Story 49 friends, using the supplied scene illustrations. */
+.char-card[data-character-id="23"] .char-img-wrap img{transform:scale(1.65);transform-origin:50% 35%}
+.char-card[data-character-id="24"] .char-img-wrap img{transform:scale(1.3);transform-origin:50% 35%}

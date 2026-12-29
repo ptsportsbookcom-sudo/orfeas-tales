@@ -3977,3 +3977,148 @@ storyImages[1] = [
     "src": "story1/panels/animated-20261227/s01p12.webp"
   }
 ];
+
+// Story 49 — supplied animations and complete approved narration.
+audioFiles[49] = {
+  "en": "story49/story49_en.mp3?v=853c3919858b",
+  "gr": "story49/story49_gr.m4a?v=efaf33cf2521"
+};
+storyText[49] = {
+  "en": {
+    "title": "Saving Ella Bunnella!",
+    "textFile": "story49/story49_en.txt?v=653102ee9e8d",
+    "text": "The mysterious explorer Ella Bunnella is caught by hunters. Rilaki, Rillas and the boys follow Vaya the owl into the jungle and turn the hunters’ own tricks into a daring rescue."
+  },
+  "gr": {
+    "title": "Σώστε την Έλλα την Κουνέλλα!",
+    "textFile": "story49/story49_gr.txt?v=08a567e73890",
+    "text": "Η μυστηριώδης εξερευνήτρια Έλλα η Κουνέλλα πέφτει σε παγίδα κυνηγών. Ο Ριλάκης, ο Ρίλλας και τα αγόρια ακολουθούν τη Βάγια την κουκουβάγια στη ζούγκλα και οργανώνουν μια τολμηρή διάσωση."
+  }
+};
+storyImages[49] = [
+  {
+    "after": 0,
+    "src": "story49/panels/web/s49p01.webp"
+  },
+  {
+    "after": 3,
+    "src": "story49/panels/web/s49p02.webp"
+  },
+  {
+    "after": 6,
+    "src": "story49/panels/web/s49p03.webp"
+  },
+  {
+    "after": 14,
+    "src": "story49/panels/web/s49p04.webp"
+  },
+  {
+    "after": 20,
+    "src": "story49/panels/web/s49p05.webp"
+  },
+  {
+    "after": 25,
+    "src": "story49/panels/web/s49p06.webp"
+  },
+  {
+    "after": 29,
+    "src": "story49/panels/web/s49p07.webp"
+  },
+  {
+    "after": 35,
+    "src": "story49/panels/web/s49p08.webp"
+  },
+  {
+    "after": 36,
+    "src": "story49/panels/web/s49p09.webp"
+  },
+  {
+    "after": 42,
+    "src": "story49/panels/web/s49p10.webp"
+  },
+  {
+    "after": 50,
+    "src": "story49/panels/web/s49p11.webp"
+  },
+  {
+    "after": 52,
+    "src": "story49/panels/web/s49p12.webp"
+  },
+  {
+    "after": 53,
+    "src": "story49/panels/web/s49p13.webp"
+  },
+  {
+    "after": 54,
+    "src": "story49/panels/web/s49p14.webp"
+  },
+  {
+    "after": 55,
+    "src": "story49/panels/web/s49p15.webp"
+  },
+  {
+    "after": 59,
+    "src": "story49/panels/web/s49p16.webp"
+  },
+  {
+    "after": 61,
+    "src": "story49/panels/web/s49p17.webp"
+  },
+  {
+    "after": 64,
+    "src": "story49/panels/web/s49p18.webp"
+  },
+  {
+    "after": 67,
+    "src": "story49/panels/web/s49p19.webp"
+  },
+  {
+    "after": 75,
+    "src": "story49/panels/web/s49p20.webp"
+  },
+  {
+    "after": 76,
+    "src": "story49/panels/web/s49p21.webp"
+  },
+  {
+    "after": 77,
+    "src": "story49/panels/web/s49p22.webp"
+  },
+  {
+    "after": 78,
+    "src": "story49/panels/web/s49p23.webp"
+  },
+  {
+    "after": 79,
+    "src": "story49/panels/web/s49p24.webp"
+  },
+  {
+    "after": 83,
+    "src": "story49/panels/web/s49p25.webp"
+  },
+  {
+    "after": 86,
+    "src": "story49/panels/web/s49p26.webp"
+  },
+  {
+    "after": 92,
+    "src": "story49/panels/web/s49p27.webp"
+  },
+  {
+    "after": 93,
+    "src": "story49/panels/web/s49p30.webp"
+  },
+  {
+    "after": 101,
+    "src": "story49/panels/web/s49p25.webp"
+  },
+  {
+    "after": 103,
+    "src": "story49/panels/web/s49p28.webp"
+  }
+];
+storyCardTextGr[49] = storyText[49].gr.text;
+characters.push({"id":23,"name":"Ella Bunnella","role":"Rabbit Explorer","file":"story49/panels/web/s49p05.webp","unlocked":true,"desc":"A brave rabbit explorer who knows the jungle’s hidden corners. Rescued by Rilaki, Rillas, Theotokis and Aristotelis in Story 49, she becomes their friend and promises to take them on future expeditions."});
+characters.push({"id":24,"name":"Vaya","role":"Owl — The Messenger","file":"story49/panels/web/s49p08.webp","unlocked":true,"desc":"The helpful owl who carries Ella Bunnella’s call for help across the jungle and guides her friends to the hunters in Story 49."});
+characterTextGr[23] = {"role":"Εξερευνήτρια Κουνέλλα","desc":"Η Έλλα η Κουνέλλα γνωρίζει τις κρυφές γωνιές της ζούγκλας. Στην Ιστορία 49, ο Ριλάκης, ο Ρίλλας, ο Θεοτόκης και ο Αριστοτέλης τη σώζουν και γίνονται φίλοι της. Υπόσχεται να τους πάρει μαζί στις επόμενες εξερευνήσεις της."};
+characterTextGr[24] = {"role":"Κουκουβάγια — Η Αγγελιοφόρος","desc":"Η Βάγια μεταφέρει την έκκληση της Έλλας για βοήθεια και οδηγεί τους φίλους της στους κυνηγούς στην Ιστορία 49."};
