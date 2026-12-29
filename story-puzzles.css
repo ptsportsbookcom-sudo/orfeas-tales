@@ -1,5 +1,5 @@
 .story-puzzle{box-sizing:border-box;width:min(540px,calc(100% - 24px));max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;margin:auto;padding:28px;border:1px solid #9860ff;border-radius:22px;background:#100c26;color:#f5f0ff;box-shadow:0 20px 70px #0009;font-family:Nunito,system-ui,sans-serif;text-align:center;color-scheme:dark}
-.story-puzzle::backdrop{background:#050316df}
+.story-puzzle::backdrop{background:#080617}
 .story-puzzle .puzzle-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .story-puzzle h2{margin:8px 0;font-size:clamp(1.3rem,5vw,1.8rem);line-height:1.25;color:#fff4b1}
 .story-puzzle .puzzle-badge{margin:0;color:#c5a5ff;font-size:.7rem;letter-spacing:.16em;font-weight:800}
@@ -27,3 +27,18 @@
 #sideNav{overflow-y:auto}
 #sideNav>.story-puzzle-settings{margin:12px 0;flex-shrink:0}
 @media(max-width:380px){.story-puzzle{padding:20px 16px}.story-puzzle .puzzle-answers{gap:8px}.story-puzzle .puzzle-answer{min-height:70px}.story-puzzle h2{font-size:1.3rem}}
+
+/* A pre-paint cover keeps story content out of the puzzle entrance. */
+html.story-puzzle-pending body> :not(.story-puzzle),html.story-puzzle-pending body> :not(.story-puzzle) *{visibility:hidden!important}
+html.story-puzzle-pending::after{content:'✦';position:fixed;inset:0;display:grid;place-items:center;background:#080617;color:#ffdf39;font-size:36px;z-index:9999;pointer-events:none}
+.story-puzzle .four-answers{grid-template-columns:repeat(2,minmax(0,1fr))}
+.story-puzzle h2:focus{outline:none;box-shadow:none}
+.story-puzzle .puzzle-top{position:sticky;top:0;z-index:2;background:#100c26}
+.story-puzzle[data-kind=riddle] .puzzle-question{font-size:1.15rem;line-height:1.6;font-weight:700;margin:22px 0}
+.story-puzzle[data-kind=pattern] .puzzle-badge{color:#8ce4df}
+.story-puzzle[data-kind=count] .puzzle-badge{color:#ffc884}
+.story-puzzle .puzzle-sequence{display:flex;justify-content:center;align-items:center;gap:6px;margin:20px 0}
+.story-puzzle .puzzle-token{display:grid;place-items:center;min-width:32px;padding:4px;border:1px solid #7955b6;border-radius:10px;background:#22183c;font-family:'Apple Color Emoji','Segoe UI Emoji',sans-serif;font-size:1.8rem;line-height:1.3}
+.story-puzzle .puzzle-missing{border:2px dashed #ffdf39;color:#ffdf39;font-weight:800}
+.story-puzzle .puzzle-count-board{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:280px;margin:20px auto;padding:16px;border:1px solid #7955b6;border-radius:16px;background:#22183c;font-family:'Apple Color Emoji','Segoe UI Emoji',sans-serif;font-size:2rem}
+@media(max-width:380px){.story-puzzle .puzzle-token{font-size:1.35rem;min-width:26px;padding:3px}.story-puzzle .puzzle-sequence{gap:4px}}

@@ -22,8 +22,8 @@ function getUrlForPage(name, options = {}) {
     url.searchParams.delete('story');
   } else {
     url.searchParams.set('page', name);
-    if (name === 'story-reader' && options.storyId) url.searchParams.set('story', String(options.storyId));
-    else if (name !== 'story-reader') url.searchParams.delete('story');
+    if ((name === 'story-reader' || name === 'comic') && options.storyId) url.searchParams.set('story', String(options.storyId));
+    else if (name !== 'story-reader' && name !== 'comic') url.searchParams.delete('story');
   }
   window.orfeasStoriesBrowser?.applyUrl(url, name);
   return url.pathname + url.search + url.hash;
@@ -60,7 +60,7 @@ const initialParams = new URLSearchParams(location.search);
 const initialPage = VALID_PAGES.has(initialParams.get('page'))
   ? initialParams.get('page')
   : 'home';
-const initialStoryId = Number(initialParams.get('story')) || null;
+const initialStoryId = Number(initialParams.get('story')) || (initialPage === 'comic' ? 1 : null);
 history.replaceState({ orfeasPage: initialPage, storyId: initialStoryId }, '', getUrlForPage(initialPage, { storyId: initialStoryId }));
 if (initialPage !== 'home') showPage(initialPage, { updateHistory: false, storyId: initialStoryId });
 
@@ -77,6 +77,10 @@ window.addEventListener('popstate', e => {
   beforePageChange(targetPage);
   showPage(targetPage, { updateHistory: false, storyId: e.state?.storyId || null });
   if (targetPage === 'story-reader') renderStoryReaderFromRoute(e.state?.storyId);
+  if (targetPage === 'comic') {
+    const storyId = Number(e.state?.storyId || new URLSearchParams(location.search).get('story')) || 1;
+    if (storyText[storyId]) showWatchAndListen(storyId, {classic: true});
+  }
 });
 
 function toggleNav() {
@@ -546,7 +550,7 @@ function showComicFromStory() {
     if (dynamicNav) dynamicNav.style.display = 'flex';
     goToComicPage(1);
     beforePageChange('comic');
-    showPage('comic');
+    showPage('comic', {storyId: walStoryId});
     return;
   }
   if (walStoryId === 6) {
@@ -606,7 +610,7 @@ function showComicFromStory() {
   }
   goToComicPage(1);
   beforePageChange('comic');
-  showPage('comic');
+  showPage('comic', {storyId: walStoryId});
 }
 
 // ── WATCH & LISTEN ───────────────────────────────────────────
@@ -934,7 +938,7 @@ document.addEventListener('click', function (e) {
 });
 
 // The dedicated Story 47 player retains an immediate classic-reader escape.
-if (initialPage === 'comic' && [1,44,45,46,47,48].includes(initialStoryId)) {
+if (initialPage === 'comic' && storyText[initialStoryId]) {
   currentLang[initialStoryId] = initialParams.get('lang') === 'gr' ? 'gr' : 'en';
   const classic = initialParams.get('classic') === '1';
   showWatchAndListen(initialStoryId, {classic});
