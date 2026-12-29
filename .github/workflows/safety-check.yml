@@ -56,6 +56,9 @@ jobs:
       - name: Test story puzzles
         run: node --test scripts/story-puzzles.test.js
 
+      - name: Test Story 2 animation migration
+        run: node --test scripts/story2.test.js
+
       - name: Test Story 49 release
         run: node --test scripts/story49.test.js
 

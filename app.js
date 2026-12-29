@@ -616,10 +616,10 @@ function showComicFromStory() {
 // ── WATCH & LISTEN ───────────────────────────────────────────
 function showWatchAndListen(storyId, options = {}) {
   // Dedicated animated pages show their own gate, avoiding a second puzzle.
-  if ((!([1,44,45,46,47,48,49].includes(Number(storyId))) || options.classic) && window.OrfeasPuzzles?.gate(storyId, currentLang[storyId] || 'en', () => showWatchAndListen(storyId, options))) return;
-  if ([1,44,45,46,47,48,49].includes(Number(storyId)) && !options.classic) {
+  if ((!([1,2,44,45,46,47,48,49].includes(Number(storyId))) || options.classic) && window.OrfeasPuzzles?.gate(storyId, currentLang[storyId] || 'en', () => showWatchAndListen(storyId, options))) return;
+  if ([1,2,44,45,46,47,48,49].includes(Number(storyId)) && !options.classic) {
     const language = (currentLang && currentLang[storyId]) === 'gr' ? 'gr' : 'en';
-    location.href = ({1:'story1.html',44:'story44.html',45:'story45.html',46:'story46.html',47:'story47.html',48:'story48.html',49:'story49.html'})[Number(storyId)] + '?lang=' + language;
+    location.href = ({1:'story1.html',2:'story2.html',44:'story44.html',45:'story45.html',46:'story46.html',47:'story47.html',48:'story48.html',49:'story49.html'})[Number(storyId)] + '?lang=' + language;
     return;
   }
   walStoryId = storyId;
