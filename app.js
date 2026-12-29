@@ -611,6 +611,8 @@ function showComicFromStory() {
 
 // ── WATCH & LISTEN ───────────────────────────────────────────
 function showWatchAndListen(storyId, options = {}) {
+  // Dedicated animated pages show their own gate, avoiding a second puzzle.
+  if ((!([1,44,45,46,47,48].includes(Number(storyId))) || options.classic) && window.OrfeasPuzzles?.gate(storyId, currentLang[storyId] || 'en', () => showWatchAndListen(storyId, options))) return;
   if ([1,44,45,46,47,48].includes(Number(storyId)) && !options.classic) {
     const language = (currentLang && currentLang[storyId]) === 'gr' ? 'gr' : 'en';
     location.href = ({1:'story1.html',44:'story44.html',45:'story45.html',46:'story46.html',47:'story47.html',48:'story48.html'})[Number(storyId)] + '?lang=' + language;
@@ -816,6 +818,7 @@ audioEl.addEventListener('ended', () => {
 let _readerStoryId = null;
 
 function showStoryText(storyId, options = {}) {
+  if (window.OrfeasPuzzles?.gate(storyId, currentLang[storyId] || 'en', () => showStoryText(storyId, options))) return;
   _readerStoryId = storyId;
   const lang = (currentLang && currentLang[storyId]) || 'en';
   updateReaderChromeLang(lang);

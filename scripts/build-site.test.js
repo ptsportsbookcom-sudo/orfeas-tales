@@ -115,3 +115,11 @@ test('Story 1 animated player publishes all twelve clips and stills with both ap
  const result=f.run();assert.equal(result.status,0,result.stderr);
  for(const name of ['story-animation-player.js','story1-player.js'])assert.deepEqual(fs.readFileSync(path.join(f.root,'site-dist',name)),fs.readFileSync(path.join(f.root,name)));
 });
+
+test('all puzzle scripts and styles are included in the published closure',()=>{
+ const f=fixture();f.put('app.js',"const page='story1.html';");
+ for(const name of ['index.html','story1.html'])f.put(name,'<link rel="stylesheet" href="story-puzzles.css?v=abc"><script src="story-puzzles.js?v=def"></script>');
+ f.put('story-puzzles.js','window.OrfeasPuzzles={};');f.put('story-puzzles.css','.story-puzzle{color:white}');
+ const result=f.run();assert.equal(result.status,0,result.stderr);
+ for(const name of ['story-puzzles.js','story-puzzles.css'])assert.deepEqual(fs.readFileSync(path.join(f.root,'site-dist',name)),fs.readFileSync(path.join(f.root,name)));
+});

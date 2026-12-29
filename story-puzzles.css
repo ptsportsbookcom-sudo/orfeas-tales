@@ -1,0 +1,29 @@
+.story-puzzle{box-sizing:border-box;width:min(540px,calc(100% - 24px));max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;margin:auto;padding:28px;border:1px solid #9860ff;border-radius:22px;background:#100c26;color:#f5f0ff;box-shadow:0 20px 70px #0009;font-family:Nunito,system-ui,sans-serif;text-align:center;color-scheme:dark}
+.story-puzzle::backdrop{background:#050316df}
+.story-puzzle .puzzle-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.story-puzzle h2{margin:8px 0;font-size:clamp(1.3rem,5vw,1.8rem);line-height:1.25;color:#fff4b1}
+.story-puzzle .puzzle-badge{margin:0;color:#c5a5ff;font-size:.7rem;letter-spacing:.16em;font-weight:800}
+.story-puzzle .puzzle-intro{margin:10px 0 20px;color:#c2b8dc;font-size:.95rem;line-height:1.5}
+.story-puzzle .puzzle-question{font-weight:800;font-size:1.35rem;margin:14px 0}
+.story-puzzle .puzzle-target{font-family:"Apple Color Emoji","Segoe UI Emoji",sans-serif;font-size:4rem;line-height:1.3;margin:10px 0 20px}
+.story-puzzle .puzzle-answers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.story-puzzle button{box-sizing:border-box;font:inherit;cursor:pointer;min-height:44px;touch-action:manipulation}
+.story-puzzle .puzzle-answer{min-height:80px;padding:12px 4px;border:2px solid #7955b6;border-radius:16px;background:#22183c;color:#fff;font-size:2rem;font-weight:800;line-height:1.3;font-family:Nunito,"Apple Color Emoji","Segoe UI Emoji",system-ui,sans-serif}
+.story-puzzle .puzzle-answer:hover:not(:disabled){background:#35214f;border-color:#ffdf39}
+.story-puzzle .puzzle-answer:disabled{opacity:.5;cursor:default}
+.story-puzzle button:focus-visible,.story-puzzle summary:focus-visible,.story-puzzle input:focus-visible,.story-puzzle-settings summary:focus-visible,.story-puzzle-settings input:focus-visible{outline:3px solid #ffdf39;outline-offset:3px}
+.story-puzzle .puzzle-feedback{min-height:2.8em;margin:12px 0;color:#e5d7ff;font-size:.95rem;line-height:1.4}
+.story-puzzle .puzzle-feedback.success{color:#abf0bd}
+.story-puzzle .puzzle-hint{margin:4px 0 14px;color:#d4c5ee;font-size:.9rem;line-height:1.5}
+.story-puzzle .puzzle-hint:empty,.story-puzzle .puzzle-feedback:empty{display:none}
+.story-puzzle .puzzle-hint-button,.story-puzzle .puzzle-skip{border:0;background:transparent;color:#e2d5ff;text-decoration:underline;padding:10px 12px;font-size:.9rem}
+.story-puzzle .puzzle-continue{display:block;width:100%;margin:12px 0 4px;border:0;border-radius:999px;background:#ffdf39;color:#21112e;font-weight:900;padding:12px 20px}
+.story-puzzle [hidden]{display:none!important}
+.story-puzzle-settings{box-sizing:border-box;margin:16px 0 8px;padding:12px;border:1px solid #655080;border-radius:12px;font-family:Nunito,system-ui,sans-serif;color:#c5b7df;font-size:.82rem;text-align:left;line-height:1.5}
+.story-puzzle-settings summary{cursor:pointer;min-height:28px}
+.story-puzzle-settings label{display:flex;align-items:center;gap:8px;margin:10px 0;cursor:pointer;min-height:44px;font-size:.9rem;color:inherit}
+.story-puzzle-settings input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:#974cff;flex:none}
+.story-puzzle-settings p{font-size:.8rem;margin:6px 0;color:inherit;line-height:1.5}
+#sideNav{overflow-y:auto}
+#sideNav>.story-puzzle-settings{margin:12px 0;flex-shrink:0}
+@media(max-width:380px){.story-puzzle{padding:20px 16px}.story-puzzle .puzzle-answers{gap:8px}.story-puzzle .puzzle-answer{min-height:70px}.story-puzzle h2{font-size:1.3rem}}
