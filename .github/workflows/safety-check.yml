@@ -53,6 +53,9 @@ jobs:
       - name: Test animation playback recovery
         run: node --test scripts/animation-player.test.js
 
+      - name: Test story puzzles
+        run: node --test scripts/story-puzzles.test.js
+
       - name: Test filtered build safety
         run: node --test scripts/build-site.test.js
 
