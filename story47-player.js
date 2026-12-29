@@ -4,7 +4,7 @@
   const audio=$('narration'),video=$('animation'),still=$('still'),slider=$('seek');
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let pendingStart=null;
-  let lang='en',active=-1,loadGeneration=0,videoGeneration=0,lastVideoTarget=-1,videoStarting=false,mediaError=false;
+  let lang='en',active=-1,loadGeneration=0;
   const copy={en:{play:'▶ Play story',pause:'Ⅱ Pause',replay:'↻ Replay story',start:'Press Play to begin.',waiting:'Loading narration…',end:'The end. Ready for another adventure?',panel:'Scene',of:'of',motion:'Play animations',read:'Read this part',intro:'One scene at a time. Follow the adventure.',jump:'Jump to a scene',quad:'Quad bikes',cerberus:'Cerberus',tiger:'The tiger',error:'The narration could not load. Press Play to retry.',videoError:'Showing the illustration while narration continues.',note:''},gr:{play:'▶ Ακρόαση',pause:'Ⅱ Παύση',replay:'↻ Ξανά από την αρχή',start:'Πάτησε Ακρόαση για να ξεκινήσει η ιστορία.',waiting:'Φόρτωση αφήγησης…',end:'Τέλος! Πάμε για άλλη μια περιπέτεια;',panel:'Σκηνή',of:'από',motion:'Κινούμενες εικόνες',read:'Διάβασε αυτό το μέρος',intro:'Μία σκηνή κάθε φορά. Ακολούθησε την περιπέτεια.',jump:'Πήγαινε σε μια σκηνή',quad:'Οι γουρούνες',cerberus:'Ο Κέρβερος',tiger:'Η τίγρη',error:'Η αφήγηση δεν φορτώθηκε. Πάτησε Ακρόαση για νέα προσπάθεια.',videoError:'Η αφήγηση συνεχίζεται με την εικόνα.',note:'Το κείμενο είναι στα κοινά ελληνικά. Η ηχογράφηση είναι η αρχική κυπριακή αφήγηση.'}};
   const text=()=>copy[lang],cues=()=>data.languages[lang].cues;
   const time=s=>Number.isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
@@ -27,22 +27,23 @@
       if(generation!==wakeGeneration&&wantsScreenAwake()&&!screenLock)requestScreenLock();
     });
   }
-  function pauseVideo(){video.pause();videoStarting=false;}
-  function resetVideo(){videoGeneration++;pauseVideo();video.classList.remove('ready');video.loop=false;video.removeAttribute('src');video.load();lastVideoTarget=-1;mediaError=false;}
-  function updateVideo(force=false){
-    const cue=cues()[active],clip=cue&&data.panels[cue.panel-1].animation;
-    if(pendingStart!==null||!clip||!$('motion').checked||mediaError){pauseVideo();video.classList.remove('ready');return;}
-    const desired=Math.max(0,audio.currentTime-cue.start);
-    if(!Number.isFinite(video.duration)||video.readyState<1)return;
-    if(video.readyState>=2)video.classList.add('ready');
-    // Loop only reviewed clips; narration remains the clock for seeks and scene changes.
-    const looping=video.loop&&video.duration>0;
-    const target=looping?desired%video.duration:Math.min(desired,Math.max(0,video.duration-.045));
-    const distance=Math.abs(video.currentTime-target);
-    const drift=looping?Math.min(distance,Math.abs(video.duration-distance)):distance;
-    if(force||lastVideoTarget<0||drift>.45){video.currentTime=target;lastVideoTarget=target;}
-    if(audio.paused||audio.ended||(!looping&&desired>=video.duration-.045)||document.hidden){pauseVideo();return;}
-    if(video.paused&&!videoStarting){const generation=videoGeneration;videoStarting=true;video.play().then(()=>{if(generation!==videoGeneration||audio.paused||document.hidden)video.pause();}).catch(()=>{if(generation===videoGeneration){mediaError=true;video.classList.remove('ready');status(text().videoError);}}).finally(()=>{if(generation===videoGeneration)videoStarting=false;});}
+
+  const animationRetry=document.createElement('button');
+  animationRetry.type='button';animationRetry.hidden=true;animationRetry.className='animation-retry';
+  animationRetry.style.cssText='position:absolute;left:.65rem;bottom:.65rem;z-index:3;background:#141123ed;min-height:44px;font:inherit;font-size:.85rem';
+  $('stage').appendChild(animationRetry);
+  const animations=window.OrfeasAnimationPlayer.create({
+    audio,video,motion:$('motion'),page:document,
+    onUnavailable:()=>status(text().videoError),
+    onBlocked:()=>{animationRetry.textContent=lang==='gr'?'Πάτησε για κίνηση':'Tap to animate';animationRetry.hidden=false;},
+    onRecovered:()=>{animationRetry.hidden=true;}
+  });
+  animationRetry.addEventListener('click',event=>{event.stopPropagation();animations.retry();});
+  function pauseVideo(){animations.pause();}
+  function resetVideo(){animations.reset();}
+  function updateVideo(seek=false){
+    if(pendingStart!==null){animations.pause();return;}
+    animations.sync(seek?{seek:true,offset:Math.max(0,audio.currentTime-(cues()[active]?.start||0))}:undefined);
   }
   function showCue(index){
     if(index===active)return;
@@ -51,8 +52,9 @@
     $('prev').disabled=index===0;$('next').disabled=index===cues().length-1;
     $('scene-text').textContent=data.languages[lang].paragraphs.slice(cue.block,cues()[index+1]?.block||data.languages[lang].paragraphs.length).join('\n\n');
 
-    if(panel.animation&&$('motion').checked){video.muted=true;video.defaultMuted=true;video.loop=panel.loop===true;video.src=panel.animation;video.poster=panel.src;video.preload='auto';video.load();}
+    animations.setScene(panel.animation,{loop:panel.loop===true,poster:panel.src});
     const next=cues()[index+1];if(next){const preload=new Image();preload.src=data.panels[next.panel-1].src;}
+    animations.preloadNext(next?data.panels[next.panel-1].animation:null);
   }
   function update(){
     const clock=pendingStart??(audio.currentTime||0);showCue(cueAt(clock));updateVideo();
@@ -63,7 +65,7 @@
     $('play').setAttribute('aria-label',$('play').textContent.replace(/^[^\p{L}]+/u,''));
   }
   function jump(index,play=false){const cue=cues()[Math.max(0,Math.min(index,cues().length-1))];if(pendingStart!==null)pendingStart=cue.start;else audio.currentTime=cue.start;showCue(cueAt(cue.start));updateVideo(true);update();if(play)start();}
-  async function start(){if(audio.ended)audio.currentTime=0;if(audio.error){audio.load();status(text().waiting);}try{await audio.play();status('');}catch{status(text().error,true);}update();}
+  async function start(){if(audio.ended)audio.currentTime=0;if(audio.error){audio.load();status(text().waiting);}try{const request=audio.play();animations.retry();await request;status('');}catch{status(text().error,true);}update();}
   async function toggle(){if(audio.paused)await start();else audio.pause();}
   function changeLanguage(next,initial=false){
     const oldBlock=cues()[Math.max(0,active)]?.block??0,wasPlaying=!audio.paused;audio.pause();resetVideo();lang=next;active=-1;
@@ -81,17 +83,15 @@
   slider.addEventListener('input',()=>{if(pendingStart!==null)pendingStart=Number(slider.value);else audio.currentTime=Number(slider.value);update();updateVideo(true);});
   document.querySelectorAll('[data-jump]').forEach(button=>button.addEventListener('click',()=>jump(cues().findIndex(c=>c.panel===Number(button.dataset.jump)),true)));
   $('motion').checked=!reduced.matches;
-  $('motion').addEventListener('change',()=>{const index=active;active=-1;showCue(index);updateVideo(true);});
+  $('motion').addEventListener('change',()=>{const index=active;active=-1;showCue(index);updateVideo();});
   reduced.addEventListener('change',()=>{if(reduced.matches){$('motion').checked=false;const index=active;active=-1;showCue(index);}});
   window.addEventListener('pagehide',()=>{audio.pause();pauseVideo();releaseScreenLock();});
   window.addEventListener('pageshow',requestScreenLock);
-  document.addEventListener('visibilitychange',()=>{if(document.hidden){pauseVideo();releaseScreenLock();}else{updateVideo(true);requestScreenLock();}});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){pauseVideo();releaseScreenLock();}else{update();updateVideo();requestScreenLock();}});
   audio.addEventListener('timeupdate',update);audio.addEventListener('seeked',()=>{update();updateVideo(true);});
-  audio.addEventListener('play',()=>{status('');update();updateVideo(true);requestScreenLock();});audio.addEventListener('pause',()=>{pauseVideo();update();releaseScreenLock();});
+  audio.addEventListener('play',()=>{status('');update();updateVideo();requestScreenLock();});audio.addEventListener('pause',()=>{pauseVideo();update();releaseScreenLock();});
   audio.addEventListener('ended',()=>{pauseVideo();update();status(text().end);releaseScreenLock();});audio.addEventListener('error',()=>{status(text().error,true);releaseScreenLock();});
-  audio.addEventListener('waiting',()=>{pauseVideo();status(text().waiting);});audio.addEventListener('playing',()=>{status('');updateVideo(true);});
-  video.addEventListener('loadedmetadata',()=>updateVideo(true));video.addEventListener('loadeddata',()=>{if(!mediaError&&$('motion').checked){video.classList.add('ready');updateVideo(true);}});
-  video.addEventListener('error',()=>{if(video.getAttribute('src')){mediaError=true;video.classList.remove('ready');status(text().videoError);}});
+  audio.addEventListener('waiting',()=>{pauseVideo();status(text().waiting);});audio.addEventListener('playing',()=>{status('');updateVideo();});
   $('stage').addEventListener('keydown',e=>{if(e.code==='Space'){e.preventDefault();toggle();}else if(e.key==='ArrowRight'){e.preventDefault();jump(active+1);}else if(e.key==='ArrowLeft'){e.preventDefault();jump(active-1);}});
   changeLanguage(new URLSearchParams(location.search).get('lang')==='gr'?'gr':'en',true);
 })();

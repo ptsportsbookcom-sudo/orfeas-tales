@@ -9,7 +9,7 @@ window.story1Player = {
         "en": "At school, Aristotelis listens to the lesson.",
         "gr": "Στο σχολείο, ο Αριστοτέλης παρακολουθεί το μάθημα."
       },
-      "loop": false
+      "loop": true
     },
     {
       "src": "story1/panels/animated-20261227/s01p02.webp",
@@ -18,7 +18,7 @@ window.story1Player = {
         "en": "Aristotelis and Theotokis do not get along.",
         "gr": "Ο Αριστοτέλης και ο Θεοτόκης δεν τα πηγαίνουν καλά."
       },
-      "loop": false
+      "loop": true
     },
     {
       "src": "story1/panels/animated-20261227/s01p03.webp",
@@ -27,7 +27,7 @@ window.story1Player = {
         "en": "The class walks into the forest.",
         "gr": "Η τάξη ξεκινά την εκδρομή στο δάσος."
       },
-      "loop": false
+      "loop": true
     },
     {
       "src": "story1/panels/animated-20261227/s01p04.webp",
@@ -63,7 +63,7 @@ window.story1Player = {
         "en": "The two boys argue about being lost.",
         "gr": "Τα δύο αγόρια μαλώνουν επειδή έχουν χαθεί."
       },
-      "loop": false
+      "loop": true
     },
     {
       "src": "story1/panels/animated-20261227/s01p08.webp",
@@ -72,7 +72,7 @@ window.story1Player = {
         "en": "They agree to work together and find their way.",
         "gr": "Συμφωνούν να συνεργαστούν για να βρουν τον δρόμο."
       },
-      "loop": false
+      "loop": true
     },
     {
       "src": "story1/panels/animated-20261227/s01p09.webp",
@@ -108,7 +108,7 @@ window.story1Player = {
         "en": "Aristotelis and Theotokis become best friends.",
         "gr": "Ο Αριστοτέλης και ο Θεοτόκης γίνονται οι καλύτεροι φίλοι."
       },
-      "loop": false
+      "loop": true
     }
   ],
   "languages": {

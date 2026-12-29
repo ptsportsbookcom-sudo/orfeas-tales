@@ -50,6 +50,9 @@ jobs:
       - name: Smoke check
         run: node scripts/smoke-check.js
 
+      - name: Test animation playback recovery
+        run: node --test scripts/animation-player.test.js
+
       - name: Test filtered build safety
         run: node --test scripts/build-site.test.js
 

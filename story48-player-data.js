@@ -35,7 +35,8 @@ window.story48Player = {
       "alt": {
         "en": "Arxigeas worries about his family.",
         "gr": "Ο Αρχηγέας ανησυχεί για την οικογένειά του."
-      }
+      },
+      "loop": true
     },
     {
       "src": "story48/panels/s48p08.webp",
@@ -139,7 +140,8 @@ window.story48Player = {
       "alt": {
         "en": "Arxigeas reminds Afroditeas that he is a soldier.",
         "gr": "Ο Αρχηγέας θυμίζει στον Αφροδιτέα ότι είναι στρατιώτης."
-      }
+      },
+      "loop": true
     },
     {
       "src": "story48/panels/s48p18.webp",
@@ -250,7 +252,8 @@ window.story48Player = {
       "alt": {
         "en": "The family shares a gigantic hug.",
         "gr": "Η οικογένεια κάνει μια τεράστια αγκαλιά."
-      }
+      },
+      "loop": true
     }
   ],
   "languages": {
