@@ -54,9 +54,10 @@
   }
   function close(){if(dialog?.open)dialog.close();dialog?.remove();dialog=null;}
   function cancel(){pending=null;close();}
+  function remember(story){passed.add(story);write(session,keys.passed,JSON.stringify([...passed]));}
   function finish(){
     if(!pending)return;const request=pending;pending=null;
-    passed.add(request.story);write(session,keys.passed,JSON.stringify([...passed]));close();
+    remember(request.story);close();
     request.continue();
   }
   function show(request){
@@ -81,7 +82,9 @@
   }
   api.gate=function(story,lang,proceed){
     story=Number(story);
-    if(!storageReady||!enabled||passed.has(story)||!Number.isInteger(story)||story<1)return false;
+    if(!storageReady||!Number.isInteger(story)||story<1)return false;
+    if(passed.has(story))return false;
+    if(!enabled){remember(story);return false;}
     if(pending?.story===story)return true;
     cancel();pending={story,lang:lang==='gr'?'gr':'en',continue:proceed};
     try{show(pending);return true;}catch(_){cancel();return false;}
