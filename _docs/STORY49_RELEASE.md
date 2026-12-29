@@ -10,4 +10,6 @@ Web derivatives are silent H.264, 960×720, 24 fps and 8.041667 seconds, with fa
 
 Story 49 is linked through the normal story card, text reader, classic fallback and dedicated animated reader. It uses the shared mobile animation controller and fresh-entry puzzles. Ella Bunnella and Vaya join the character roster using supplied illustrations. No new generated art or audio is needed.
 
+At the user's request, visible Classic reader links and their element references are removed from all seven animated readers (1 and 44–49). Existing legacy comic URLs remain compatible while older stories are migrated gradually.
+
 The reviewed static-output budget is 1.9 billion bytes to accommodate this new story's approximately 75 MB of web media and narration. This is a dependency-closure allowance; original 638 MB video masters and duplicate/alternate source images are excluded from publication.

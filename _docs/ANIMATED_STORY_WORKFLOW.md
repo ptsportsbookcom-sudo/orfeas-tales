@@ -17,3 +17,7 @@ Use the shared `story-animation-player.js` controller for all animated readers. 
 Loop ordinary movement, conversation, travel and ambient reactions throughout the scene when repetition makes sense. Keep unique plot actions (falls, rescues, reveals and scored baskets) once, then hold their last frame. Preserve the latest approved narration, paragraphs and cue times.
 
 Validate sustained decoded motion, full loop wraparound, delayed downloads, interrupted play, navigation, both languages, motion-off and still fallback. Include slower CPU/network Android Chrome emulation; physical Android checks remain necessary for device-specific issues.
+
+## Visible Classic reader links — 2026-12-29
+
+The user requested removing the visible Classic reader link from the animated stories (1 and 44–49), with older stories migrated gradually. New animated templates should have no Classic reader link or JavaScript references to its element. Preserve existing legacy comic URLs for compatibility while the older stories still use that reader.
