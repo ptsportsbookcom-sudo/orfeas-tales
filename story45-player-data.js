@@ -32,7 +32,8 @@ window.story45Player = {
         "en": "The boys ride to the jungle.",
         "gr": "Τα αγόρια πηγαίνουν στη ζούγκλα με τις γουρούνες."
       },
-      "animation": "story45/animations/web/s45p04.mp4"
+      "animation": "story45/animations/web/s45p04.mp4",
+      "loop": true
     },
     {
       "src": "story45/panels/web/s45p05.webp",
@@ -40,7 +41,8 @@ window.story45Player = {
         "en": "Arxigeas asks for ideas.",
         "gr": "Ο Αρχηγέας ζητά ιδέες."
       },
-      "animation": "story45/animations/web/s45p05.mp4"
+      "animation": "story45/animations/web/s45p05.mp4",
+      "loop": true
     },
     {
       "src": "story45/panels/web/s45p06.webp",
@@ -56,7 +58,8 @@ window.story45Player = {
         "en": "Theotokis explains the laser defence.",
         "gr": "Ο Θεοτόκης εξηγεί την άμυνα με λέιζερ."
       },
-      "animation": "story45/animations/web/s45p07.mp4"
+      "animation": "story45/animations/web/s45p07.mp4",
+      "loop": true
     },
     {
       "src": "story45/panels/web/s45p08.webp",
@@ -64,7 +67,8 @@ window.story45Player = {
         "en": "Arxigeas worries about his spaceship.",
         "gr": "Ο Αρχηγέας ανησυχεί για το διαστημόπλοιό του."
       },
-      "animation": "story45/animations/web/s45p08.mp4"
+      "animation": "story45/animations/web/s45p08.mp4",
+      "loop": true
     },
     {
       "src": "story45/panels/web/s45p09.webp",
@@ -112,7 +116,8 @@ window.story45Player = {
         "en": "Theotokis hopes the machine works.",
         "gr": "Ο Θεοτόκης ελπίζει να δουλέψει η μηχανή."
       },
-      "animation": "story45/animations/web/s45p14.mp4"
+      "animation": "story45/animations/web/s45p14.mp4",
+      "loop": true
     },
     {
       "src": "story45/panels/web/s45p15.webp",

@@ -7,7 +7,8 @@ window.story47Player = {
         "en": "Rilaki rests in bed while his parents look after him.",
         "gr": "Ιστορία 47 — εικόνα 1"
       },
-      "animation": "story47/animations/web/s47p01.mp4"
+      "animation": "story47/animations/web/s47p01.mp4",
+      "loop": true
     },
     {
       "src": "story47/panels/s47p02.webp",
@@ -15,7 +16,8 @@ window.story47Player = {
         "en": "Rillas and Rilena ask wise Old Evripidis for help.",
         "gr": "Ιστορία 47 — εικόνα 2"
       },
-      "animation": "story47/animations/web/s47p02.mp4"
+      "animation": "story47/animations/web/s47p02.mp4",
+      "loop": true
     },
     {
       "src": "story47/panels/s47p03.webp",
@@ -75,7 +77,8 @@ window.story47Player = {
         "en": "The boys ride their orange and yellow quad bikes.",
         "gr": "Ιστορία 47 — εικόνα 9"
       },
-      "animation": "story47/animations/s47p09.mp4"
+      "animation": "story47/animations/s47p09.mp4",
+      "loop": true
     },
     {
       "src": "story47/panels/s47p10.webp",
@@ -91,7 +94,8 @@ window.story47Player = {
         "en": "The friends cross the jungle at night.",
         "gr": "Ιστορία 47 — εικόνα 11"
       },
-      "animation": "story47/animations/web/s47p11.mp4"
+      "animation": "story47/animations/web/s47p11.mp4",
+      "loop": true
     },
     {
       "src": "story47/panels/s47p12.webp",
@@ -107,7 +111,8 @@ window.story47Player = {
         "en": "The friends cross the hot desert.",
         "gr": "Ιστορία 47 — εικόνα 13"
       },
-      "animation": "story47/animations/web/s47p13.mp4"
+      "animation": "story47/animations/web/s47p13.mp4",
+      "loop": true
     },
     {
       "src": "story47/panels/s47p14.webp",
@@ -148,7 +153,8 @@ window.story47Player = {
         "en": "Cerberus sets the riddle while the boys think.",
         "gr": "Ιστορία 47 — εικόνα 18"
       },
-      "animation": "story47/animations/web/s47p18.mp4"
+      "animation": "story47/animations/web/s47p18.mp4",
+      "loop": true
     },
     {
       "src": "story47/panels/s47p19.webp",

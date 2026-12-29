@@ -107,3 +107,11 @@ test('Story 1 animated player publishes all twelve clips and stills with both ap
   assets.forEach(name=>assert.deepEqual(fs.readFileSync(path.join(f.root,'site-dist',name)),fs.readFileSync(path.join(f.root,name))));
   assert.equal(fs.existsSync(path.join(f.root,'site-dist/story1/animations/original.mp4')),false);
 });
+
+	test('animated pages include the shared controller in the published closure',()=>{
+ const f=fixture();f.put('app.js',"const page='story1.html';");
+ f.put('story1.html','<script defer src="story-animation-player.js?v=abcd"></script><script defer src="story1-player.js?v=efgh"></script>');
+ f.put('story-animation-player.js','window.OrfeasAnimationPlayer={};');f.put('story1-player.js','window.OrfeasAnimationPlayer.create();');
+ const result=f.run();assert.equal(result.status,0,result.stderr);
+ for(const name of ['story-animation-player.js','story1-player.js'])assert.deepEqual(fs.readFileSync(path.join(f.root,'site-dist',name)),fs.readFileSync(path.join(f.root,name)));
+});

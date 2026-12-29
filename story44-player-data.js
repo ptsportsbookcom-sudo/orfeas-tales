@@ -25,7 +25,8 @@ window.story44Player = {
       "alt": {
         "en": "Old Evripidis offers advice.",
         "gr": "Ο γέροντας Ευριπίδης δίνει μια συμβουλή."
-      }
+      },
+      "loop": true
     },
     {
       "src": "story44/panels/animated/s44a04.webp",
@@ -66,7 +67,8 @@ window.story44Player = {
       "alt": {
         "en": "Maimudakis holds the basketball proudly.",
         "gr": "Ο Μαϊμουδάκης κρατά περήφανα την μπάλα."
-      }
+      },
+      "loop": true
     },
     {
       "src": "story44/panels/animated/s44a09.webp",
@@ -74,7 +76,8 @@ window.story44Player = {
       "alt": {
         "en": "Rilaki practises shooting.",
         "gr": "Ο Ριλάκης κάνει προπόνηση στο σουτ."
-      }
+      },
+      "loop": true
     },
     {
       "src": "story44/panels/animated/s44a10.webp",
@@ -130,7 +133,8 @@ window.story44Player = {
       "alt": {
         "en": "The friends discuss their tactics.",
         "gr": "Οι φίλοι συζητούν την τακτική τους."
-      }
+      },
+      "loop": true
     },
     {
       "src": "story44/panels/animated/s44a17.webp",
@@ -170,7 +174,8 @@ window.story44Player = {
       "alt": {
         "en": "The friends celebrate their victory.",
         "gr": "Οι φίλοι γιορτάζουν τη νίκη τους."
-      }
+      },
+      "loop": true
     }
   ],
   "languages": {

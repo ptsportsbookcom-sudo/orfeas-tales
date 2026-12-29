@@ -17,7 +17,8 @@ window.story46Player = {
         "en": "kakeas threatens the moon",
         "gr": "Ο Κακέας απειλεί το φεγγάρι."
       },
-      "animation": "story46/animations/web/s46p02.mp4"
+      "animation": "story46/animations/web/s46p02.mp4",
+      "loop": true
     },
     {
       "src": "story46/panels/web/s46p03.webp",
@@ -26,7 +27,8 @@ window.story46Player = {
         "en": "boys call arxigeas",
         "gr": "Ο Αρχηγέας δέχεται το τηλεφώνημα."
       },
-      "animation": "story46/animations/web/s46p03.mp4"
+      "animation": "story46/animations/web/s46p03.mp4",
+      "loop": true
     },
     {
       "src": "story46/panels/web/s46p05.webp",
@@ -82,7 +84,8 @@ window.story46Player = {
         "en": "arxigeas gets the materials list",
         "gr": "Ο Αρχηγέας διαβάζει τη λίστα των υλικών."
       },
-      "animation": "story46/animations/web/s46p11.mp4"
+      "animation": "story46/animations/web/s46p11.mp4",
+      "loop": true
     },
     {
       "src": "story46/panels/web/s46p14.webp",
@@ -101,7 +104,8 @@ window.story46Player = {
         "en": "building the laser cannons",
         "gr": "Ο Αριστοτέλης και ο Ριλάκης φτιάχνουν τα κανόνια λέιζερ."
       },
-      "animation": "story46/animations/web/s46p14.mp4"
+      "animation": "story46/animations/web/s46p14.mp4",
+      "loop": true
     },
     {
       "src": "story46/panels/web/s46p17.webp",
@@ -138,7 +142,8 @@ window.story46Player = {
         "en": "kakeas and soldiers give chase",
         "gr": "Ο Κακέας και οι στρατιώτες του αρχίζουν την καταδίωξη."
       },
-      "animation": "story46/animations/web/s46p19.mp4"
+      "animation": "story46/animations/web/s46p19.mp4",
+      "loop": true
     },
     {
       "src": "story46/panels/web/s46p22.webp",
@@ -147,7 +152,8 @@ window.story46Player = {
         "en": "arxigeas dodges the lasers",
         "gr": "Ο Αρχηγέας αποφεύγει τα λέιζερ."
       },
-      "animation": "story46/animations/web/s46p20.mp4"
+      "animation": "story46/animations/web/s46p20.mp4",
+      "loop": true
     },
     {
       "src": "story46/panels/web/s46p23.webp",
@@ -183,7 +189,8 @@ window.story46Player = {
         "en": "arxigeas and kakeas duel",
         "gr": "Ο Αρχηγέας και ο Κακέας διασταυρώνουν τα σπαθιά τους."
       },
-      "animation": "story46/animations/web/s46p25.mp4"
+      "animation": "story46/animations/web/s46p25.mp4",
+      "loop": true
     },
     {
       "src": "story46/panels/web/s46p28.webp",
@@ -192,7 +199,8 @@ window.story46Player = {
         "en": "theotokis reprograms the ship",
         "gr": "Ο Θεοτόκης αλλάζει το πρόγραμμα του διαστημόπλοιου."
       },
-      "animation": "story46/animations/web/s46p26.mp4"
+      "animation": "story46/animations/web/s46p26.mp4",
+      "loop": true
     },
     {
       "src": "story46/panels/web/s46p29.webp",
@@ -219,7 +227,8 @@ window.story46Player = {
         "en": "friends celebrate saving the moon",
         "gr": "Οι φίλοι γιορτάζουν που έσωσαν το φεγγάρι."
       },
-      "animation": "story46/animations/web/s46p29.mp4"
+      "animation": "story46/animations/web/s46p29.mp4",
+      "loop": true
     },
     {
       "id": "quad-ride",
@@ -228,7 +237,8 @@ window.story46Player = {
         "en": "Aristotelis and Theotokis ride their quad bikes to the jungle.",
         "gr": "Ο Αριστοτέλης και ο Θεοτόκης πηγαίνουν στη ζούγκλα με τις γουρούνες τους."
       },
-      "animation": "story47/animations/s47p09.mp4"
+      "animation": "story47/animations/s47p09.mp4",
+      "loop": true
     },
     {
       "id": "jungle-warning",
@@ -236,7 +246,8 @@ window.story46Player = {
       "alt": {
         "en": "Rillas in the jungle as the boys warn their friends.",
         "gr": "Ο Ρίλλας στη ζούγκλα, καθώς τα αγόρια προειδοποιούν τους φίλους τους."
-      }
+      },
+      "loop": true
     }
   ],
   "languages": {
