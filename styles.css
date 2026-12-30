@@ -1290,3 +1290,6 @@ body.comic-fullscreen .planet {
 /* New Story 49 friends, using the supplied scene illustrations. */
 .char-card[data-character-id="23"] .char-img-wrap img{transform:scale(1.65);transform-origin:50% 35%}
 .char-card[data-character-id="24"] .char-img-wrap img{transform:scale(1.3);transform-origin:50% 35%}
+
+/* Fon uses his supplied grown-up workshop illustration. */
+.char-card[data-character-id="25"] .char-img-wrap img{transform:scale(1.45);transform-origin:50% 35%}
