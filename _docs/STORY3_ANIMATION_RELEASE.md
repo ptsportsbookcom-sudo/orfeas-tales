@@ -1,0 +1,11 @@
+# Story 3 — Rillas the Wrestler
+
+Uses the shared animated reader and fresh-entry puzzle for the normal Watch & Listen route. Sixteen scenes use fifteen supplied master clips; the boys’ reaction is reused during their worried dialogue. The last two source panels are exactly **16 → 15**: arena victory, then bananas at home. No visible Classic link. Older URLs and all other stories remain unchanged.
+
+The clips were originally misfiled under story4/animations and were locally moved to story3/animations, renamed s4npXX → s3npXX with all source bytes preserved. King Kong remains Story 4. Source clip 12 was not supplied; clip 16 is the additional late victory scene. A still for clip 16 is derived from its first supplied video frame.
+
+Both narration URLs and bytes match current main and production. English: c62d1e334a3c1120b26d04272ec313bb65a9ea3b8572aba6b808f94b5af07e8d, 397.784 seconds. Greek: d25cf72e3e67bfad59e21372c11d03e3160e42a6921385e523c1ab0a60db9754, 391.211 seconds. Voices, rate, pitch, title gap and paragraph pauses are unchanged. All 61 English source WAV and paragraph hashes were verified against the approved voice-build manifest to recover exact paragraph starts; two within-paragraph English boundaries and the Greek scene anchors were reviewed separately against the original audio. Diagnostic transcription never replaces the approved text. Two paragraphs are split at scene boundaries, preserving all words.
+
+Web copies are silent, fast-start 960×720 H.264 at native speed and duration, each below 4 MB. Ordinary motion, conversation, reactions, celebration and banana eating loop. Mask dressing, arena entry, first win, punch, group throw and spin play once and hold. The reviewed build budget is 1.95 GB to cover the actual dependency closure with 21.13 MB of new Story 3 media. Masters remain unchanged and excluded from publication.
+
+Validation: all 40 local automated tests passed. Android Chrome emulation tested all 16 scenes in both languages at native video speed under 4× CPU slowdown, exact clip selection, fresh puzzle/card entry, language position, loop wraparound, unique-action holds, motion/pause, delayed downloads and media-failure still fallback. The planned publication is 1,908,212,804 bytes, within the reviewed 1.95 GB budget. Physical Android testing remains a device check.
