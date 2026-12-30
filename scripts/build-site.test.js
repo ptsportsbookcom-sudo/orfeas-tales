@@ -155,3 +155,11 @@ test('Story 3 includes the shared mobile player, fresh puzzles, scene media and 
  const files=['story-puzzle-boot.js','story-puzzle-model.js','story-puzzles.js','story-animation-player.js','story3/animations/web/s3np15.mp4','story3/panels/web/s3np16.webp','story3/story3_en.mp3','story3/story3_gr.mp3'];for(const name of files)f.put(name,'exact media/source bytes '+name);
  const result=f.run();assert.equal(result.status,0,result.stderr);for(const name of files)assert.deepEqual(fs.readFileSync(path.join(f.root,'site-dist',name)),fs.readFileSync(path.join(f.root,name)));
 });
+
+test('Story 50 includes the shared mobile player, fresh puzzles, scene media and both approved narrations',()=>{
+ const f=fixture();f.put('app.js',"const page='story50.html';");
+ f.put('story50.html','<link rel="stylesheet" href="story50-player.css?v=1"><script src="story-puzzle-boot.js?v=1"></script><script src="story-puzzle-model.js?v=1"></script><script src="story-puzzles.js?v=1"></script><script src="story-animation-player.js?v=1"></script><script src="story50-player-data.js?v=1"></script><script src="story50-player.js?v=1"></script>');
+ f.put('story50-player.css','');f.put('story50-player.js','');f.put('story50-player-data.js',"window.player={clip:'story50/animations/web/s50p30.mp4',still:'story50/panels/web/s50p01.webp',en:'story50/story50_en.mp3',gr:'story50/story50_gr.m4a'};");
+ const files=['story-puzzle-boot.js','story-puzzle-model.js','story-puzzles.js','story-animation-player.js','story50/animations/web/s50p30.mp4','story50/panels/web/s50p01.webp','story50/story50_en.mp3','story50/story50_gr.m4a'];for(const name of files)f.put(name,'exact media/source bytes '+name);
+ const result=f.run();assert.equal(result.status,0,result.stderr);for(const name of files)assert.deepEqual(fs.readFileSync(path.join(f.root,'site-dist',name)),fs.readFileSync(path.join(f.root,name)));
+});

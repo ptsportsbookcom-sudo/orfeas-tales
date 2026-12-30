@@ -363,7 +363,7 @@ function usesDynamicWalStory(storyId) {
 }
 
 function episodeNumeral(storyId) {
-  return ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII', 'XXVIII', 'XXIX', 'XXX', 'XXXI', 'XXXII', 'XXXIII', 'XXXIV', 'XXXV', 'XXXVI', 'XXXVII', 'XXXVIII', 'XXXIX', 'XL', 'XLI', 'XLII', 'XLIII', 'XLIV', 'XLV', 'XLVI', 'XLVII', 'XLVIII', 'XLIX'][storyId] || String(storyId);
+  return ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII', 'XXVIII', 'XXIX', 'XXX', 'XXXI', 'XXXII', 'XXXIII', 'XXXIV', 'XXXV', 'XXXVI', 'XXXVII', 'XXXVIII', 'XXXIX', 'XL', 'XLI', 'XLII', 'XLIII', 'XLIV', 'XLV', 'XLVI', 'XLVII', 'XLVIII', 'XLIX', 'L'][storyId] || String(storyId);
 }
 
 function storyDisplayTitle(storyId, lang = 'en') {
@@ -616,10 +616,10 @@ function showComicFromStory() {
 // ── WATCH & LISTEN ───────────────────────────────────────────
 function showWatchAndListen(storyId, options = {}) {
   // Dedicated animated pages show their own gate, avoiding a second puzzle.
-  if ((!([1,2,3,44,45,46,47,48,49].includes(Number(storyId))) || options.classic) && window.OrfeasPuzzles?.gate(storyId, currentLang[storyId] || 'en', () => showWatchAndListen(storyId, options))) return;
-  if ([1,2,3,44,45,46,47,48,49].includes(Number(storyId)) && !options.classic) {
+  if ((!([1,2,3,44,45,46,47,48,49,50].includes(Number(storyId))) || options.classic) && window.OrfeasPuzzles?.gate(storyId, currentLang[storyId] || 'en', () => showWatchAndListen(storyId, options))) return;
+  if ([1,2,3,44,45,46,47,48,49,50].includes(Number(storyId)) && !options.classic) {
     const language = (currentLang && currentLang[storyId]) === 'gr' ? 'gr' : 'en';
-    location.href = ({1:'story1.html',2:'story2.html',3:'story3.html',44:'story44.html',45:'story45.html',46:'story46.html',47:'story47.html',48:'story48.html',49:'story49.html'})[Number(storyId)] + '?lang=' + language;
+    location.href = ({1:'story1.html',2:'story2.html',3:'story3.html',44:'story44.html',45:'story45.html',46:'story46.html',47:'story47.html',48:'story48.html',49:'story49.html',50:'story50.html'})[Number(storyId)] + '?lang=' + language;
     return;
   }
   walStoryId = storyId;

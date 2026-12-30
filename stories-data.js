@@ -4122,3 +4122,146 @@ characters.push({"id":23,"name":"Ella Bunnella","role":"Rabbit Explorer","file":
 characters.push({"id":24,"name":"Vaya","role":"Owl — The Messenger","file":"story49/panels/web/s49p08.webp","unlocked":true,"desc":"The helpful owl who carries Ella Bunnella’s call for help across the jungle and guides her friends to the hunters in Story 49."});
 characterTextGr[23] = {"role":"Εξερευνήτρια Κουνέλλα","desc":"Η Έλλα η Κουνέλλα γνωρίζει τις κρυφές γωνιές της ζούγκλας. Στην Ιστορία 49, ο Ριλάκης, ο Ρίλλας, ο Θεοτόκης και ο Αριστοτέλης τη σώζουν και γίνονται φίλοι της. Υπόσχεται να τους πάρει μαζί στις επόμενες εξερευνήσεις της."};
 characterTextGr[24] = {"role":"Κουκουβάγια — Η Αγγελιοφόρος","desc":"Η Βάγια μεταφέρει την έκκληση της Έλλας για βοήθεια και οδηγεί τους φίλους της στους κυνηγούς στην Ιστορία 49."};
+
+// Story 50 — supplied panels, native animations and complete approved narration.
+audioFiles[50] = {
+  "en": "story50/story50_en.mp3?v=4cfa55bc94ba",
+  "gr": "story50/story50_gr.m4a?v=d7412f7e9fe3"
+};
+storyText[50] = {
+  "en": {
+    "title": "Baby Fon's Super Voice!",
+    "textFile": "story50/story50_en.txt?v=04f2629d3eaa",
+    "text": "A tiny alien baby lands in the jungle, and his enormous voice turns a rescue into a noisy adventure. Rillas and the boys call Arxigeas, and little Fon finds a new family and a future as an engineer."
+  },
+  "gr": {
+    "title": "Η Σούπερ Φωνή του Μικρού Φον!",
+    "textFile": "story50/story50_gr.txt?v=ef1f7be62bed",
+    "text": "Ένα μικροσκοπικό εξωγήινο μωρό προσγειώνεται στη ζούγκλα και η πανίσχυρη φωνή του αναστατώνει τους πάντες. Ο Ρίλλας και τα αγόρια ζητούν τη βοήθεια του Αρχηγέα, και ο μικρός Φον βρίσκει μια νέα οικογένεια."
+  }
+};
+storyImages[50] = [
+  {
+    "after": 0,
+    "src": "story50/panels/web/s50p01.webp"
+  },
+  {
+    "after": 3,
+    "src": "story50/panels/web/s50p02.webp"
+  },
+  {
+    "after": 5,
+    "src": "story50/panels/web/s50p03.webp"
+  },
+  {
+    "after": 7,
+    "src": "story50/panels/web/s50p04.webp"
+  },
+  {
+    "after": 9,
+    "src": "story50/panels/web/s50p05.webp"
+  },
+  {
+    "after": 10,
+    "src": "story50/panels/web/s50p06.webp"
+  },
+  {
+    "after": 11,
+    "src": "story50/panels/web/s50p07.webp"
+  },
+  {
+    "after": 13,
+    "src": "story50/panels/web/s50p08.webp"
+  },
+  {
+    "after": 16,
+    "src": "story50/panels/web/s50p09.webp"
+  },
+  {
+    "after": 17,
+    "src": "story50/panels/web/s50p10.webp"
+  },
+  {
+    "after": 19,
+    "src": "story50/panels/web/s50p11.webp"
+  },
+  {
+    "after": 24,
+    "src": "story50/panels/web/s50p12.webp"
+  },
+  {
+    "after": 26,
+    "src": "story50/panels/web/s50p13.webp"
+  },
+  {
+    "after": 29,
+    "src": "story50/panels/web/s50p14.webp"
+  },
+  {
+    "after": 33,
+    "src": "story50/panels/web/s50p15.webp"
+  },
+  {
+    "after": 35,
+    "src": "story50/panels/web/s50p16.webp"
+  },
+  {
+    "after": 38,
+    "src": "story50/panels/web/s50p17.webp"
+  },
+  {
+    "after": 40,
+    "src": "story50/panels/web/s50p18.webp"
+  },
+  {
+    "after": 53,
+    "src": "story50/panels/web/s50p19.webp"
+  },
+  {
+    "after": 54,
+    "src": "story50/panels/web/s50p20.webp"
+  },
+  {
+    "after": 55,
+    "src": "story50/panels/web/s50p21.webp"
+  },
+  {
+    "after": 63,
+    "src": "story50/panels/web/s50p22.webp"
+  },
+  {
+    "after": 67,
+    "src": "story50/panels/web/s50p23.webp"
+  },
+  {
+    "after": 70,
+    "src": "story50/panels/web/s50p24.webp"
+  },
+  {
+    "after": 75,
+    "src": "story50/panels/web/s50p25.webp"
+  },
+  {
+    "after": 77,
+    "src": "story50/panels/web/s50p26.webp"
+  },
+  {
+    "after": 81,
+    "src": "story50/panels/web/s50p27.webp"
+  },
+  {
+    "after": 82,
+    "src": "story50/panels/web/s50p28.webp"
+  },
+  {
+    "after": 83,
+    "src": "story50/panels/web/s50p29.webp"
+  },
+  {
+    "after": 86,
+    "src": "story50/panels/web/s50p30.webp"
+  }
+];
+storyCardTextGr[50] = storyText[50].gr.text;
+characters.push({"id":25,"name":"Fon","role":"Alien Engineer","file":"story50/panels/web/s50p28.webp","unlocked":true,"desc":"A young alien from Foneas with an extraordinarily powerful voice. Arxigeas and Arxigeena welcome him into their family, and he grows into a talented engineer who dreams of finding his parents."});
+characterTextGr[25] = {"role":"Εξωγήινος Μηχανικός","desc":"Ο Φον είναι ένας μικρός εξωγήινος από τον Φωνέα με μια πανίσχυρη φωνή. Ο Αρχηγέας και η Αρχηγίνα τον υποδέχονται στην οικογένειά τους. Μεγαλώνει, γίνεται ταλαντούχος μηχανικός και ονειρεύεται να βρει τους γονείς του."};
