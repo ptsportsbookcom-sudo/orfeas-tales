@@ -56,6 +56,9 @@ jobs:
       - name: Test story puzzles
         run: node --test scripts/story-puzzles.test.js
 
+      - name: Test Story 51 release
+        run: node --test scripts/story51.test.js
+
       - name: Test Story 50 release
         run: node --test scripts/story50.test.js
 

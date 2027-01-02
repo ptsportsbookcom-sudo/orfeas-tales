@@ -4265,3 +4265,143 @@ storyImages[50] = [
 storyCardTextGr[50] = storyText[50].gr.text;
 characters.push({"id":25,"name":"Fon","role":"Alien Engineer","file":"story50/panels/web/s50p28.webp","unlocked":true,"desc":"A young alien from Foneas with an extraordinarily powerful voice. Arxigeas and Arxigeena welcome him into their family, and he grows into a talented engineer who dreams of finding his parents."});
 characterTextGr[25] = {"role":"Εξωγήινος Μηχανικός","desc":"Ο Φον είναι ένας μικρός εξωγήινος από τον Φωνέα με μια πανίσχυρη φωνή. Ο Αρχηγέας και η Αρχηγίνα τον υποδέχονται στην οικογένειά τους. Μεγαλώνει, γίνεται ταλαντούχος μηχανικός και ονειρεύεται να βρει τους γονείς του."};
+// Story 51 release
+audioFiles[51] = {
+  "en": "story51/story51_en.mp3?v=14adf83799b5",
+  "gr": "story51/story51_gr.m4a?v=7f218e26b10f"
+};
+storyText[51] = {
+  "en": {
+    "title": "The Great Labyrinth Challenge!",
+    "textFile": "story51/story51_en.txt?v=2f83440e9a09",
+    "text": "Two school bullies accept a labyrinth challenge. Theotokis and Aristotelis rely on patience, clever thinking and friendship, and discover that helping others matters more than winning."
+  },
+  "gr": {
+    "title": "Η Μεγάλη Πρόκληση του Λαβύρινθου!",
+    "textFile": "story51/story51_gr.txt?v=7bf56061ac80",
+    "text": "Δύο νταήδες του σχολείου δέχονται μια πρόκληση στον λαβύρινθο. Ο Θεοτόκης και ο Αριστοτέλης στηρίζονται στην υπομονή, την εξυπνάδα και τη φιλία και ανακαλύπτουν πως η καλοσύνη αξίζει περισσότερο από τη νίκη."
+  }
+};
+storyImages[51] = [
+  {
+    "after": 0,
+    "src": "story51/panels/web/s51p01.webp"
+  },
+  {
+    "after": 2,
+    "src": "story51/panels/web/s51p02.webp"
+  },
+  {
+    "after": 3,
+    "src": "story51/panels/web/s51p03.webp"
+  },
+  {
+    "after": 5,
+    "src": "story51/panels/web/s51p04.webp"
+  },
+  {
+    "after": 7,
+    "src": "story51/panels/web/s51p05.webp"
+  },
+  {
+    "after": 12,
+    "src": "story51/panels/web/s51p06.webp"
+  },
+  {
+    "after": 16,
+    "src": "story51/panels/web/s51p07.webp"
+  },
+  {
+    "after": 23,
+    "src": "story51/panels/web/s51p08.webp"
+  },
+  {
+    "after": 25,
+    "src": "story51/panels/web/s51p09.webp"
+  },
+  {
+    "after": 27,
+    "src": "story51/panels/web/s51p10.webp"
+  },
+  {
+    "after": 30,
+    "src": "story51/panels/web/s51p11.webp"
+  },
+  {
+    "after": 33,
+    "src": "story51/panels/web/s51p12.webp"
+  },
+  {
+    "after": 39,
+    "src": "story51/panels/web/s51p13.webp"
+  },
+  {
+    "after": 42,
+    "src": "story51/panels/web/s51p14.webp"
+  },
+  {
+    "after": 50,
+    "src": "story51/panels/web/s51p15.webp"
+  },
+  {
+    "after": 53,
+    "src": "story51/panels/web/s51p16.webp"
+  },
+  {
+    "after": 55,
+    "src": "story51/panels/web/s51p17.webp"
+  },
+  {
+    "after": 59,
+    "src": "story51/panels/web/s51p18.webp"
+  },
+  {
+    "after": 60,
+    "src": "story51/panels/web/s51p19.webp"
+  },
+  {
+    "after": 63,
+    "src": "story51/panels/web/s51p20.webp"
+  },
+  {
+    "after": 68,
+    "src": "story51/panels/web/s51p21.webp"
+  },
+  {
+    "after": 70,
+    "src": "story51/panels/web/s51p22.webp"
+  },
+  {
+    "after": 72,
+    "src": "story51/panels/web/s51p23.webp"
+  },
+  {
+    "after": 73,
+    "src": "story51/panels/web/s51p24.webp"
+  },
+  {
+    "after": 81,
+    "src": "story51/panels/web/s51p25.webp"
+  },
+  {
+    "after": 88,
+    "src": "story51/panels/web/s51p26.webp"
+  },
+  {
+    "after": 92,
+    "src": "story51/panels/web/s51p27.webp"
+  },
+  {
+    "after": 96,
+    "src": "story51/panels/web/s51p28.webp"
+  },
+  {
+    "after": 99,
+    "src": "story51/panels/web/s51p29.webp"
+  },
+  {
+    "after": 103,
+    "src": "story51/panels/web/s51p30.webp"
+  }
+];
+storyCardTextGr[51] = storyText[51].gr.text;

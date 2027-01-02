@@ -1,0 +1,13 @@
+# Story 51 — The Great Labyrinth Challenge!
+
+Adds the approved 106-block English and Greek story, all 30 supplied scenes, a normal newest-first card, text reading, the shared animated reader, and a fresh-entry puzzle. Existing stories and character data are preserved.
+
+English is the approved en-GB-HollieNeural MP3, SHA-256 14adf83799b59ea603fb32ff142c9937c94adf945a1caf60392047b8e8aac473, 762.543 seconds. All 106 source WAV and text hashes were verified to recover exact paragraph starts. Greek is the complete supplied voice memo, stream-copied to indexed M4A, SHA-256 7f218e26b10fb36762e3564baeaabed9939e65c95c86aad4e86d72d5317753df, about 618.709 seconds. Source AAC and M4A decode to identical PCM SHA-256 17fa5246033b3fea10fccd6cb32f43495653180dff92db9097c23a13bbf5b8f5. Greek scene cues use independently reviewed speech anchors, including a focused pass over the challenge and arrival. Narration, approved texts, voices, speed and pauses are unchanged.
+
+All 30 supplied masters are used in panel-plan order. P13 uses picture (14), P14 picture (13), and P16 onward skip extra picture (16), following the supplied panel map. Silent fast-start H.264 copies are 960×720 and retain native duration. WebP stills provide reading and motion-off fallbacks. Opening/middle/ending frames from every supplied clip were reviewed. Ordinary conversation, movement and reactions loop; unique handshakes, high-five, entry, torch reveal, obstacle discovery, rescue progression and departure finish and hold. Original source media is unchanged.
+
+New media/text/audio total 67,791,897 bytes. The measured complete dependency closure is about 2.032 GB; the reviewed build guard increases from 2.00 GB to 2.05 GB. This changes the repository build guard, not account billing or provider settings. Source masters and unused pictures are excluded from publication.
+
+Local checks: build/controller/puzzle regression tests, Story 51 tests, JavaScript syntax, approved paragraph hashes, full source and derived clip/still/audio decoding, and deep comparison of all prior story and character data. Chrome UI checks cover direct reader entry, skippable fresh puzzles, homepage totals/newest card, card-to-reader route, both narration playbacks, language scene retention, jump controls, final scene, pause and motion-off fallback. The in-app browser could not reach localhost; the approved native Chrome browser used a host-side review server.
+
+Limits: clips reviewed at sampled frames, narration sampled rather than listened end to end; no physical-phone or slowed Android test in this release. Shared player code and styles are copied from Story 50 with only story identifiers and jump labels changed. Hosted CI, preview and live checks are recorded in the release PR.
